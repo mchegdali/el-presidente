@@ -1,13 +1,20 @@
 'use client';
 
 import type { GameEvent } from '@el-presidente/game';
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { RiveAnnounce } from '@/components/rive';
+import { useCallback, useEffect, useState } from 'react';
+import { Announce } from '@/components/ui/Announce/Announce';
+import type { BurstKind } from '@/components/ui/Confetti/burst';
 import { ordinal } from '../cards';
-import styles from './EventBanner.module.css';
 
-/** `accent` : couleur du ruban dans l'annonce Rive, une par sorte d'événement. */
-type Banner = { key: number; title: string; text: string; tone: 'big' | 'small'; accent: string };
+/** `accent` : couleur du ruban, une par sorte d'événement ; `effect` : particules des grands moments. */
+type Banner = {
+  key: number;
+  title: string;
+  text: string;
+  tone: 'big' | 'small';
+  accent: string;
+  effect?: BurstKind;
+};
 
 const ACCENT = {
   cut: '#e0631a',
@@ -24,7 +31,14 @@ function describe(ev: GameEvent, nameOf: (seat: number) => string, roundNo: numb
   const who = 'player' in ev ? nameOf(ev.player) : '';
   switch (ev.type) {
     case 'cut':
-      return { key: ev.seq, title: '¡Corte!', text: `${who} coupe à 4 et relance`, tone: 'big', accent: ACCENT.cut };
+      return {
+        key: ev.seq,
+        title: '¡Corte!',
+        text: `${who} coupe à 4 et relance`,
+        tone: 'big',
+        accent: ACCENT.cut,
+        effect: 'sparks',
+      };
     case 'two':
       return {
         key: ev.seq,
@@ -32,6 +46,7 @@ function describe(ev: GameEvent, nameOf: (seat: number) => string, roundNo: numb
         text: `${who} ferme le pli avec un 2`,
         tone: 'big',
         accent: ACCENT.two,
+        effect: 'stars',
       };
     case 'won':
       return { key: ev.seq, title: 'Todos pasan', text: `${who} remporte le pli`, tone: 'small', accent: ACCENT.won };
@@ -42,6 +57,7 @@ function describe(ev: GameEvent, nameOf: (seat: number) => string, roundNo: numb
         text: `${who} termine ${ordinal(ev.position)}`,
         tone: ev.position === 1 ? 'big' : 'small',
         accent: ev.position === 1 ? ACCENT.president : ACCENT.out,
+        effect: ev.position === 1 ? 'big' : undefined,
       };
     case 'burned':
       return {
@@ -112,53 +128,27 @@ export function EventBanner({
   }
 
   const current = queue[0];
-  // Fin d'une annonce : par l'événement `done` du fichier Rive, ou au bout du délai (repli CSS,
-  // ou si l'événement se perd). Seule l'annonce encore affichée peut être retirée.
-  const currentKey = useRef<number | null>(null);
-  useEffect(() => {
-    currentKey.current = current?.key ?? null;
-  }, [current]);
-  const advance = useCallback((key: number | null) => {
-    if (key === null) return;
+  const advance = useCallback((key: number) => {
     setQueue((q) => (q[0]?.key === key ? q.slice(1) : q));
   }, []);
-  const onDone = useCallback(() => advance(currentKey.current), [advance]);
-  const [riveReady, setRiveReady] = useState(false);
+  const life = current?.tone === 'big' ? 2300 : 1800;
 
   useEffect(() => {
     if (!current) return;
-    const t = setTimeout(() => advance(current.key), current.tone === 'big' ? 2300 : 1800);
+    const t = setTimeout(() => advance(current.key), life);
     return () => clearTimeout(t);
-  }, [current, advance]);
+  }, [current, life, advance]);
 
+  if (!current) return null;
   return (
-    <>
-      <RiveAnnounce
-        className={styles.rive}
-        announcement={
-          current
-            ? {
-                key: current.key,
-                title: current.title,
-                text: current.text,
-                accent: current.accent,
-                big: current.tone === 'big',
-              }
-            : null
-        }
-        onDone={onDone}
-        onReady={setRiveReady}
-      />
-      {current && (
-        // Le texte reste dans la page pour les lecteurs d'écran ; à l'écran, Rive le joue.
-        <output
-          key={current.key}
-          className={riveReady ? 'visually-hidden' : `${styles.banner} ${styles[current.tone]}`}
-        >
-          <span className={`${styles.title} title-rye`}>{current.title}</span>
-          <span className={styles.text}>{current.text}</span>
-        </output>
-      )}
-    </>
+    <Announce
+      key={current.key}
+      title={current.title}
+      text={current.text}
+      accent={current.accent}
+      big={current.tone === 'big'}
+      life={life}
+      effect={current.effect}
+    />
   );
 }

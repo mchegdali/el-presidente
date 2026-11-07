@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { RiveConfetti } from '@/components/rive';
+import { Confetti } from '@/components/ui/Confetti/Confetti';
 import { Button } from '@/components/ui/Button/Button';
 import { Logo } from '@/components/ui/Decor/Decor';
 import styles from './InvitePanel.module.css';
@@ -129,7 +129,7 @@ export function InvitePanel({ code }: { code: string }) {
           <p className={styles.scan}>Scannez pour rejoindre</p>
         </div>
       )}
-      <RiveConfetti burst={burst} />
+      <Confetti burst={burst} />
     </section>
   );
 }

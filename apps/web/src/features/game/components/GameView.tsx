@@ -4,7 +4,7 @@ import type { GameView as Game } from '@el-presidente/game';
 import type { PlayerSnapshot } from '@el-presidente/game/protocol';
 import { parseCard } from '@el-presidente/game';
 import { Fragment, useEffect, useOptimistic, useRef, useState, useTransition } from 'react';
-import { RiveTurnRing } from '@/components/rive';
+import { TurnRing } from '@/components/ui/TurnRing/TurnRing';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
 import { Page } from '@/components/ui/Page/Page';
@@ -55,7 +55,7 @@ export function GameView() {
   const myGive = game.phase === 'exchange' ? game.exchanges.find((e) => e.from === me && !e.done) : undefined;
   const mustAct = myTurn || myGive !== undefined;
 
-  // Signal quand c'est à moi : vibration, et une onde part du chrono (Rive).
+  // Signal quand c'est à moi : vibration, et une onde part du chrono.
   const wasMyTurn = useRef(false);
   const [ping, setPing] = useState(0);
   useEffect(() => {
@@ -183,13 +183,12 @@ export function GameView() {
       <section className={`${styles.me} ${mustAct ? styles.meTurn : styles.meIdle}`}>
         <div className={styles.status}>
           {mustAct && clock && (
-            <RiveTurnRing
+            <TurnRing
               fraction={clock.fraction}
               seconds={clock.seconds}
               urgent={clock.seconds <= 10}
               ping={ping}
               size={56}
-              fallback={<span className={styles.ringFallback}>{clock.seconds}</span>}
             />
           )}
           <StatusLine game={game} me={me} myPlayer={myPlayer} nameOf={nameOf} clock={mustAct ? clock : null} ring />

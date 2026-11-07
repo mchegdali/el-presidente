@@ -164,5 +164,3 @@ infra/bench/proxies/certs
 *.db-wal
 *.db-shm
 
-# Moteur Rive copié depuis node_modules (apps/web/scripts/copy-rive-wasm.ts)
-apps/web/public/rive/*.wasm

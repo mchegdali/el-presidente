@@ -1,0 +1,110 @@
+@layer components {
+  .stage {
+    display: inline-grid;
+    place-items: center;
+    cursor: pointer;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+
+    & svg {
+      overflow: visible;
+    }
+  }
+
+  .shadow {
+    fill: rgb(0 0 0 / 0.3);
+  }
+
+  /* Articulations : chaque groupe pivote autour d'un point du dessin (unités du viewBox). */
+  .sway,
+  .crown,
+  .half {
+    transform-box: view-box;
+  }
+
+  .sway {
+    transform-origin: 60px 64px;
+    animation: sway 3.2s ease-in-out infinite alternate;
+  }
+
+  .crown {
+    transform-origin: 60px 52px;
+    animation: breathe 2.4s ease-in-out infinite alternate;
+  }
+
+  /* Le pointillé du bord et le zigzag du ruban défilent doucement. */
+  .stitch {
+    animation: stitch 2.4s linear infinite;
+  }
+
+  .zigzag {
+    stroke-dasharray: 6 2;
+    animation: stitch 1.6s linear infinite reverse;
+  }
+
+  /* Chaque moitié de moustache frémit vers le haut, de temps en temps. */
+  .left {
+    transform-origin: 58px 76px;
+    animation: twitchL 4.6s ease-in-out infinite;
+  }
+
+  .right {
+    transform-origin: 62px 76px;
+    animation: twitchR 4.6s ease-in-out 0.08s infinite;
+  }
+}
+
+@keyframes sway {
+  from {
+    transform: rotate(-3deg);
+  }
+  to {
+    transform: rotate(3deg) translateY(-1px);
+  }
+}
+
+@keyframes breathe {
+  to {
+    transform: scale(1.015, 1.045);
+  }
+}
+
+@keyframes stitch {
+  to {
+    stroke-dashoffset: -18;
+  }
+}
+
+@keyframes twitchL {
+  0%,
+  84%,
+  100% {
+    transform: none;
+  }
+  88% {
+    transform: rotate(10deg);
+  }
+  91% {
+    transform: rotate(2deg);
+  }
+  94% {
+    transform: rotate(8deg);
+  }
+}
+
+@keyframes twitchR {
+  0%,
+  84%,
+  100% {
+    transform: none;
+  }
+  88% {
+    transform: rotate(-10deg);
+  }
+  91% {
+    transform: rotate(-2deg);
+  }
+  94% {
+    transform: rotate(-8deg);
+  }
+}

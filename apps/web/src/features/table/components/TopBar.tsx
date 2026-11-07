@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
-import { RiveLoader } from '@/components/rive';
+import { Loader } from '@/components/ui/Loader/Loader';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { useConfirm } from '@/components/ui/Dialog/Dialog';
 import { Toast } from '@/components/ui/Toast/Toast';
@@ -66,7 +66,7 @@ export function TopBar({ title }: { title?: string }) {
 
   return (
     <div className={styles.topbar}>
-      {!conn.live && <Toast icon={<RiveLoader size={30} />}>Reconnexion…</Toast>}
+      {!conn.live && <Toast icon={<Loader size={30} />}>Reconnexion…</Toast>}
       <div className={styles.left}>
         <span className={`${styles.brand} title-rye`}>El Presidente</span>
         {title && <span className={styles.title}>{title}</span>}

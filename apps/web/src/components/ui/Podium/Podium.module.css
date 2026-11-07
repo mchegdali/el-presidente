@@ -1,0 +1,199 @@
+@layer components {
+  .podium {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: end;
+    gap: var(--s-2);
+    inline-size: min(100%, 440px);
+    margin: 0 auto var(--s-4);
+    padding-block-start: 64px;
+  }
+
+  .place {
+    position: relative;
+    display: grid;
+    justify-items: center;
+    gap: 4px;
+    min-inline-size: 0;
+  }
+
+  .head {
+    animation: pop 0.45s var(--ease-spring) both;
+  }
+
+  .name {
+    max-inline-size: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 800;
+    animation: pop 0.45s var(--ease-spring) both;
+  }
+
+  .step {
+    position: relative;
+    display: grid;
+    place-items: start center;
+    inline-size: 100%;
+    padding-block-start: 6px;
+    overflow: hidden;
+    background: var(--crema);
+    color: var(--cafe);
+    border: 3px solid var(--cafe);
+    border-radius: 10px 10px 0 0;
+    font-family: var(--font-slab);
+    font-size: 1.8rem;
+    transform-origin: bottom;
+    animation: rise 0.55s var(--ease-spring) both;
+  }
+
+  /* Séquence : le dernier d'abord, puis le 2e, puis le Président. */
+  .last {
+    --at: 0s;
+  }
+
+  .second {
+    --at: 0.25s;
+
+    & .step {
+      block-size: 78px;
+    }
+  }
+
+  .first {
+    --at: 0.6s;
+
+    & .step {
+      block-size: 116px;
+    }
+  }
+
+  .step,
+  .head,
+  .name,
+  .pit {
+    animation-delay: var(--at);
+  }
+
+  .head,
+  .name {
+    animation-delay: calc(var(--at) + 0.3s);
+  }
+
+  /* Marche d'or : un reflet la traverse une fois le Président couronné. */
+  .gold {
+    background: linear-gradient(var(--amarillo), #d99e00);
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 35%, rgb(255 255 255 / 0.7) 50%, transparent 65%) -150% 0 / 250%
+        100% no-repeat;
+      animation: shine 0.9s ease-in-out 1.45s both;
+    }
+  }
+
+  /* Le sombrero tombe : chute accélérée, deux rebonds amortis, puis il se pose. */
+  .hat {
+    position: absolute;
+    inset-block-end: calc(100% - 34px);
+    inline-size: 66px;
+    z-index: 1;
+    animation: drop 0.85s 1.05s both;
+  }
+
+  .first .head {
+    margin-block-start: 6px;
+  }
+
+  /* Le dernier : un trou s'ouvre, il s'y enfonce un peu et vacille. */
+  .pit {
+    inline-size: 90%;
+    block-size: 22px;
+    margin-block-start: -10px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #000 55%, #1b1033);
+    box-shadow: 0 0 0 3px var(--cafe);
+    animation: open 0.4s var(--ease-out) both;
+  }
+
+  .last .head {
+    animation:
+      pop 0.45s var(--ease-spring) calc(var(--at) + 0.3s) both,
+      wobble 2.2s ease-in-out 1.6s infinite;
+  }
+
+  .last .name {
+    opacity: 0.75;
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.3) translateY(20px);
+  }
+}
+
+@keyframes open {
+  from {
+    transform: scale(0, 0.2);
+  }
+}
+
+@keyframes drop {
+  0% {
+    opacity: 0;
+    transform: translateY(-160px) rotate(-30deg);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(0) rotate(0) scale(1.12, 0.86);
+    animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1);
+  }
+  68% {
+    transform: translateY(-24px) rotate(7deg);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  82% {
+    transform: translateY(0) rotate(-3deg) scale(1.05, 0.94);
+    animation-timing-function: cubic-bezier(0, 0.55, 0.45, 1);
+  }
+  91% {
+    transform: translateY(-7px) rotate(1deg);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotate(-4deg);
+  }
+}
+
+@keyframes shine {
+  to {
+    background-position: 250% 0;
+  }
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: translateY(8px) rotate(0);
+  }
+  25% {
+    transform: translateY(9px) rotate(-6deg);
+  }
+  75% {
+    transform: translateY(9px) rotate(6deg);
+  }
+}

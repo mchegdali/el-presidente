@@ -102,11 +102,6 @@
     margin: 8px 0 18px;
   }
 
-  .podiumStage {
-    inline-size: min(100%, 480px);
-    margin: calc(-1 * var(--s-3)) auto var(--s-3);
-  }
-
   .podium {
     list-style: none;
     padding: 0;

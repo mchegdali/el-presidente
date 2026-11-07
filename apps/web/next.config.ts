@@ -4,12 +4,11 @@ const API = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000';
 const WS = API.replace(/^http/, 'ws');
 
 // CSP : Next injecte des scripts en ligne (données RSC) dans des pages statiques, d'où
-// 'unsafe-inline' pour les scripts ; 'wasm-unsafe-eval' pour le moteur Rive (WebAssembly servi
-// par le site) ; tout le reste est verrouillé (connexions limitées à
+// 'unsafe-inline' pour les scripts ; tout le reste est verrouillé (connexions limitées à
 // l'API, pas d'iframe, pas d'objet, formulaires vers soi ou l'API seulement).
 const csp = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'",
+  "script-src 'self' 'unsafe-inline'",
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https://lh3.googleusercontent.com",
   "font-src 'self'",

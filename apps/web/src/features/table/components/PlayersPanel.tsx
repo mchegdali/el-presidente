@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { RiveConfetti } from '@/components/rive';
+import { Confetti } from '@/components/ui/Confetti/Confetti';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { useConfirm } from '@/components/ui/Dialog/Dialog';
 import { Panel } from '@/components/ui/Panel/Panel';
@@ -81,7 +81,7 @@ export function PlayersPanel() {
           </li>
         )}
       </ul>
-      <RiveConfetti burst={burst} />
+      <Confetti burst={burst} />
       {dialog}
     </Panel>
   );

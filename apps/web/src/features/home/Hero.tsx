@@ -1,14 +1,12 @@
 import type { CSSProperties } from 'react';
-import { RiveHero } from '@/components/rive';
-import { Logo } from '@/components/ui/Decor/Decor';
 import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
+import { Sombrero } from '@/components/ui/Sombrero/Sombrero';
 import styles from './Home.module.css';
 
 export function Hero() {
   return (
     <header className={styles.hero}>
-      {/* Sombrero animé (Rive) ; le logo SVG s'affiche d'abord, et reste si Rive ne charge pas. */}
-      <RiveHero className={styles.logo} fallback={<Logo size={150} />} />
+      <Sombrero size={170} className={styles.logo} />
       <h1 className={`${styles.title} title-rye`}>El Presidente</h1>
       <p className={styles.tagline}>
         Le jeu du Président, à la mexicaine. <span className={styles.andale}>¡Ándale!</span>

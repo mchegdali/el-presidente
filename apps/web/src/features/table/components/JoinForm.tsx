@@ -5,9 +5,9 @@ import Link from 'next/link';
 import { useActionState } from 'react';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
-import { RiveHero } from '@/components/rive';
+import { Sombrero } from '@/components/ui/Sombrero/Sombrero';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
-import { Logo, PapelPicado } from '@/components/ui/Decor/Decor';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
 import { Field } from '@/components/ui/Field/Field';
 import { Page } from '@/components/ui/Page/Page';
 import { Panel } from '@/components/ui/Panel/Panel';
@@ -31,7 +31,7 @@ export function JoinForm({ table, actions }: { table: TableSnapshot; actions: Ta
       <PapelPicado />
       <Page centered>
         <Panel as="form" narrow className={styles.join} action={join}>
-          <RiveHero className={styles.logo} fallback={<Logo size={90} />} />
+          <Sombrero size={110} className={styles.logo} />
           <h1 className="title-rye">¡Bienvenido!</h1>
           <p className={styles.invite}>
             On vous attend à la table <strong className={`code ${styles.code}`}>{table.code}</strong>

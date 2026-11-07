@@ -78,12 +78,16 @@
     font: inherit;
   }
 
+  /* Moins d'animations : chaque animation saute à son état final (les délais restent, pour
+     qu'une annonce s'affiche puis s'en aille) ; les boucles s'arrêtent. */
   @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
     *::after {
-      animation: none !important;
-      transition: none !important;
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
     }
   }
 }

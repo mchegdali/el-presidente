@@ -1,0 +1,96 @@
+@layer components {
+  .ring {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    inline-size: var(--size);
+    block-size: var(--size);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgb(0 0 0 / 0.45) 55%, transparent 56%);
+    --tone: var(--amarillo);
+  }
+
+  .svg {
+    position: absolute;
+    inset: 0;
+    rotate: -90deg;
+    overflow: visible;
+  }
+
+  .track,
+  .bar {
+    fill: none;
+    stroke-width: 6;
+  }
+
+  .track {
+    stroke: rgb(255 255 255 / 0.16);
+  }
+
+  /* L'arc est un tracé de longueur 1 : le décalage du pointillé suit le temps restant. */
+  .bar {
+    stroke: var(--tone);
+    stroke-linecap: round;
+    stroke-dasharray: 1;
+    transition:
+      stroke-dashoffset 1s linear,
+      stroke 0.3s ease;
+    filter: drop-shadow(0 0 3px var(--tone));
+  }
+
+  .secs {
+    font-family: var(--font-slab);
+    font-size: calc(var(--size) * 0.36);
+    color: var(--tone);
+    text-shadow: 0 2px 0 var(--cafe);
+    animation: tick 0.3s var(--ease-spring);
+  }
+
+  /* Dernières secondes : rose, et l'anneau bat comme un cœur. */
+  .urgent {
+    --tone: var(--rosa);
+    animation: heartbeat 1s ease-in-out infinite;
+  }
+
+  /* Onde du nouveau tour, qui s'élargit et s'efface. */
+  .wave {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 3px solid var(--amarillo);
+    pointer-events: none;
+    animation: wave 0.9s var(--ease-out) forwards;
+  }
+}
+
+@keyframes tick {
+  from {
+    scale: 1.35;
+  }
+}
+
+@keyframes heartbeat {
+  0%,
+  40%,
+  100% {
+    scale: 1;
+  }
+  15% {
+    scale: 1.12;
+  }
+  28% {
+    scale: 1.04;
+  }
+}
+
+@keyframes wave {
+  from {
+    scale: 1;
+    opacity: 1;
+  }
+  to {
+    scale: 1.9;
+    opacity: 0;
+  }
+}

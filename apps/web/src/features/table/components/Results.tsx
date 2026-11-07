@@ -1,10 +1,10 @@
 'use client';
 
-import { RivePodium } from '@/components/rive';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { PapelPicado } from '@/components/ui/Decor/Decor';
 import { Page } from '@/components/ui/Page/Page';
 import { Panel } from '@/components/ui/Panel/Panel';
+import { Podium } from '@/components/ui/Podium/Podium';
 import { Chat } from '../../chat/Chat';
 import { ordinal } from '../../game/cards';
 import { ROLE_INFO } from '../../game/roles';
@@ -34,12 +34,7 @@ export function Results() {
         <TopBar title={`Fin de la manche ${table.roundNo}`} />
         <h1 className={`${styles.resultsTitle} title-rye`}>¡Se acabó la ronda!</h1>
         {ranking.length >= 3 && (
-          <RivePodium
-            className={styles.podiumStage}
-            first={ranking[0]!.player.name}
-            second={ranking[1]!.player.name}
-            last={ranking.at(-1)!.player.name}
-          />
+          <Podium first={ranking[0]!.player} second={ranking[1]!.player} last={ranking.at(-1)!.player} />
         )}
 
         <ol className={styles.podium}>

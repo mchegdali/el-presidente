@@ -22,9 +22,7 @@
   }
 
   .logo {
-    inline-size: 200px;
     align-self: center;
-    margin-block: calc(-1 * var(--s-4)) calc(-1 * var(--s-3));
   }
 
   .invite {

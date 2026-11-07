@@ -1,0 +1,91 @@
+@layer components {
+  /* Un saut dure 0,6 s ; la couleur change à mi-saut, quand la carte est de profil. */
+  .loader {
+    --beat: 0.6s;
+    position: relative;
+    display: inline-grid;
+    place-items: end center;
+    inline-size: var(--size);
+    block-size: var(--size);
+  }
+
+  .card {
+    position: relative;
+    z-index: 1;
+    inline-size: 46%;
+    aspect-ratio: 5 / 7;
+    margin-block-end: 14%;
+    overflow: hidden;
+    background: var(--crema);
+    border: max(2px, calc(var(--size) * 0.03)) solid var(--cafe);
+    border-radius: 14%;
+    box-shadow: inset 0 0 0 calc(var(--size) * 0.025) var(--amarillo);
+    animation: hop var(--beat) infinite;
+  }
+
+  /* Bande des quatre couleurs, avancée d'un cran par saut (steps). */
+  .strip {
+    display: grid;
+    grid-auto-rows: 100%;
+    block-size: 100%;
+    font-size: calc(var(--size) * 0.3);
+    line-height: 1;
+    color: var(--cafe);
+    animation: suits calc(var(--beat) * 4) steps(4) calc(var(--beat) / -2) infinite;
+
+    & > span {
+      display: grid;
+      place-items: center;
+    }
+  }
+
+  .red {
+    color: var(--rosa);
+  }
+
+  .shadow {
+    position: absolute;
+    inset-block-end: 6%;
+    inline-size: 40%;
+    block-size: 7%;
+    border-radius: 50%;
+    background: rgb(0 0 0 / 0.35);
+    animation: shadow var(--beat) infinite;
+  }
+}
+
+@keyframes hop {
+  0%,
+  100% {
+    transform: translateY(0) scale(1.06, 0.92);
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1);
+  }
+  18% {
+    transform: translateY(-12%) scale(0.96, 1.05);
+  }
+  50% {
+    transform: translateY(-34%) scaleX(0) rotate(4deg);
+    animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4);
+  }
+  82% {
+    transform: translateY(-8%) scale(1);
+  }
+}
+
+@keyframes suits {
+  to {
+    transform: translateY(-400%);
+  }
+}
+
+@keyframes shadow {
+  0%,
+  100% {
+    scale: 1;
+    opacity: 1;
+  }
+  50% {
+    scale: 0.55;
+    opacity: 0.5;
+  }
+}

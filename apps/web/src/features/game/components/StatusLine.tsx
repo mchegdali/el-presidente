@@ -19,7 +19,7 @@ export function StatusLine({
   myPlayer: PlayerSnapshot | undefined;
   nameOf: (seat: number) => string;
   clock: Clock | null;
-  /** Le chrono circulaire (Rive) montre déjà les secondes : le texte reste pour les lecteurs d'écran. */
+  /** Le chrono circulaire montre déjà les secondes : le texte reste pour les lecteurs d'écran. */
   ring?: boolean;
 }) {
   const role = myPlayer?.role ? ROLE_INFO[myPlayer.role] : null;
