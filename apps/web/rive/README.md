@@ -25,8 +25,10 @@ bun run --cwd apps/web rive     # génère les .rml puis publie le .riv dans pub
   SVG, confettis calculés. **Modifier le générateur**, pas les `.rml`.
 - `rive apps/web/rive/presidente` ouvre l'aperçu en direct ; `--verify` vérifie sans rien
   écrire ; `--publish` construit le `.riv` (connexion `rive login` requise).
-- Tant que le projet n'est pas lié à un fichier de l'espace Rive (`rive push`), le `.riv`
-  publié porte le filigrane du forfait gratuit.
+- Le projet est lié au fichier Rive 2710663 (`push:` dans `rive.yaml`) : `rive push` y envoie
+  les scènes, ouvrables dans l'éditeur Rive. Sur le forfait gratuit, le `.riv` publié garde
+  l'écran d'accueil Rive (environ 3 s) ; il disparaît avec un forfait payant, après une
+  nouvelle publication.
 
 Polices : Rye et Alfa Slab One (SIL Open Font License, `presidente/fonts/OFL-*.txt`),
 embarquées telles quelles (noms réservés : pas de sous-ensemble).
