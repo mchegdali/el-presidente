@@ -1,0 +1,70 @@
+@layer components {
+  /* Le dialogue couvre l'écran : un bouton transparent fait le fond (un appui ferme). */
+  .sheet {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    inline-size: 100%;
+    block-size: 100dvh;
+    max-inline-size: none;
+    max-block-size: none;
+    color: var(--cafe);
+    overflow: visible;
+
+    &[open] {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    &::backdrop {
+      background: rgb(10 5 25 / 0.45);
+    }
+
+    &[open] .panel {
+      animation: rise var(--dur-med) var(--ease-out);
+    }
+  }
+
+  .backdrop {
+    position: absolute;
+    inset: 0;
+    border: 0;
+    background: transparent;
+    cursor: default;
+  }
+
+  .panel {
+    position: relative;
+    inline-size: min(560px, 100%);
+    transition: transform var(--dur-fast) var(--ease-out);
+  }
+
+  .handle {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline: 0;
+    block-size: 22px;
+    display: grid;
+    place-items: center;
+    z-index: 1;
+    cursor: grab;
+    touch-action: none;
+
+    & span {
+      inline-size: 44px;
+      block-size: 5px;
+      border-radius: 3px;
+      background: rgb(43 26 18 / 0.3);
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(40%);
+    opacity: 0.4;
+  }
+}

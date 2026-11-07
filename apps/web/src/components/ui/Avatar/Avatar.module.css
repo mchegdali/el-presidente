@@ -1,0 +1,44 @@
+@layer components {
+  .avatar {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    border-radius: 50%;
+    background: var(--seat);
+    color: #fff;
+    border: 2px solid var(--cafe);
+    box-shadow: var(--shadow-1);
+    font-family: var(--font-slab);
+    letter-spacing: 0.02em;
+    line-height: 1;
+    text-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
+  }
+
+  .sm {
+    inline-size: 26px;
+    block-size: 26px;
+    font-size: 0.65rem;
+  }
+
+  .md {
+    inline-size: 36px;
+    block-size: 36px;
+    font-size: 0.85rem;
+  }
+
+  .lg {
+    inline-size: 52px;
+    block-size: 52px;
+    font-size: 1.15rem;
+  }
+
+  .crown {
+    position: absolute;
+    inset-block-start: -0.9em;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    font-size: 0.95em;
+    text-shadow: none;
+  }
+}

@@ -1,0 +1,36 @@
+@layer components {
+  .footer {
+    margin-block: var(--s-6) var(--s-4);
+    padding-block-start: var(--s-4);
+    border-block-start: 2px dashed rgb(255 244 220 / 0.18);
+    text-align: center;
+
+    & nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: var(--s-2) var(--s-5);
+    }
+
+    & a {
+      color: var(--crema);
+      opacity: 0.8;
+      text-decoration: none;
+      padding: var(--s-1) var(--s-2);
+      border-radius: 6px;
+      transition: opacity var(--dur-fast);
+
+      &:hover {
+        opacity: 1;
+        text-decoration: underline;
+      }
+    }
+  }
+
+  .motto {
+    margin: var(--s-3) 0 0;
+    color: var(--amarillo);
+    opacity: 0.6;
+    font-size: var(--fs-sm);
+  }
+}

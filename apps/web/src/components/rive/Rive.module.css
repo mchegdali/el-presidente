@@ -1,0 +1,43 @@
+@layer components {
+  /* Scène Rive : le canevas se règle sur sa boîte ; le repli occupe la même place. */
+  .stage {
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+
+  .stage > * {
+    grid-area: 1 / 1;
+  }
+
+  .canvas {
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  /* Canevas monté mais invisible tant que le fichier n'est pas prêt (il doit exister pour se charger). */
+  .waiting {
+    inline-size: 100%;
+    block-size: 100%;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .fallback {
+    display: grid;
+    place-items: center;
+    inline-size: 100%;
+    block-size: 100%;
+  }
+
+  .overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .tap {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+}

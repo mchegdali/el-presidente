@@ -1,0 +1,64 @@
+@layer components {
+  .wrap {
+    position: relative;
+    display: block;
+  }
+
+  .boxes {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: var(--s-2);
+  }
+
+  .box {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 5;
+    max-block-size: 64px;
+    border-radius: 10px;
+    border: 2px solid rgb(43 26 18 / 0.35);
+    background: #fff;
+    color: var(--cafe);
+    font-family: var(--font-slab);
+    font-size: 1.6rem;
+    transition:
+      border-color var(--dur-fast),
+      transform var(--dur-fast) var(--ease-spring),
+      box-shadow var(--dur-fast);
+  }
+
+  .filled {
+    border-color: var(--cafe);
+    box-shadow: var(--shadow-1);
+    animation: tick var(--dur-fast) var(--ease-spring);
+  }
+
+  .current {
+    border-color: var(--rosa);
+    box-shadow: 0 0 0 3px rgb(214 36 110 / 0.25);
+  }
+
+  /* Le vrai champ couvre les cases, invisible ; c'est lui qui reçoit le focus et la saisie. */
+  .input {
+    position: absolute;
+    inset: 0;
+    inline-size: 100%;
+    opacity: 0;
+    font-size: 16px;
+    caret-color: transparent;
+    cursor: text;
+  }
+
+  .wrap:has(.input:focus-visible) .boxes {
+    outline: 3px solid var(--amarillo);
+    outline-offset: 4px;
+    border-radius: 12px;
+  }
+}
+
+@keyframes tick {
+  from {
+    transform: scale(0.85);
+  }
+}

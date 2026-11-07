@@ -1,0 +1,33 @@
+@layer components {
+  .toast {
+    position: fixed;
+    inset-block-start: max(10px, env(safe-area-inset-top));
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    z-index: 60;
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    padding: 6px 16px 6px 8px;
+    border-radius: 999px;
+    background: var(--crema);
+    color: var(--cafe);
+    border: 2px solid var(--cafe);
+    box-shadow: var(--shadow-3);
+    font-weight: 800;
+    pointer-events: none;
+    animation: drop var(--dur-med) var(--ease-spring);
+  }
+
+  .icon {
+    display: grid;
+    place-items: center;
+  }
+}
+
+@keyframes drop {
+  from {
+    opacity: 0;
+    translate: -50% -16px;
+  }
+}

@@ -1,0 +1,5 @@
+<!-- Généré par apps/web/rive/scenes.ts : modifier le générateur, pas ce fichier. -->
+<Rive version="1" kind="fragment">
+    <FontAsset file="fonts/Rye-Regular.ttf" name="Rye" id="0:100"/>
+    <FontAsset file="fonts/AlfaSlabOne-Regular.ttf" name="Alfa Slab One" id="0:101"/>
+</Rive>
