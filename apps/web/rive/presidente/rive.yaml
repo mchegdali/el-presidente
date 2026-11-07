@@ -5,3 +5,6 @@ output:
 logs:
   file: build/rive.log
   problems: build/problems.log
+push:
+  projectId: 2046822
+  fileId: 2710663
