@@ -11,12 +11,42 @@
     margin: 6px 0;
   }
 
+  .transfer {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgb(43 26 18 / 0.06);
+  }
+
   .mini {
     display: inline-flex;
     gap: 4px;
   }
 
+  /* Chaque carte glisse depuis le donneur, l'une après l'autre, avec un petit rebond. */
   .miniCard {
     --card-w: 46px;
+    animation: travel var(--dur-slow) var(--ease-spring) calc(150ms + var(--i, 0) * 120ms) both;
+  }
+
+  .arrow {
+    color: var(--rosa-dark);
+    font-size: 1.1rem;
+    animation: nudge 1.2s ease-in-out infinite;
+  }
+}
+
+@keyframes travel {
+  from {
+    opacity: 0;
+    transform: translateX(-48px) rotate(-18deg) scale(0.6);
+  }
+}
+
+@keyframes nudge {
+  50% {
+    transform: translateX(3px);
   }
 }

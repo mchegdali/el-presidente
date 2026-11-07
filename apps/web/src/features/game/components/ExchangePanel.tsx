@@ -1,5 +1,6 @@
 import type { GameView as Game } from '@el-presidente/game';
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
+import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { Panel } from '@/components/ui/Panel/Panel';
 import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import { sortCards } from '../cards';
@@ -13,15 +14,15 @@ export function ExchangePanel({ game, me, nameOf }: { game: Game; me: number; na
     if (e.from === me && e.done && e.cards) {
       lines.push(
         <div key={`g-${e.to}`} className={styles.line}>
-          Vous avez donné à {nameOf(e.to)} :
-          <MiniCards cards={e.cards} />
+          <span>Vous avez donné à {nameOf(e.to)} :</span>
+          <Transfer from={e.from} to={e.to} cards={e.cards} nameOf={nameOf} />
         </div>,
       );
     } else if (e.to === me && e.done && e.cards) {
       lines.push(
         <div key={`r-${e.from}`} className={styles.line}>
-          {nameOf(e.from)} vous a donné :
-          <MiniCards cards={e.cards} />
+          <span>{nameOf(e.from)} vous a donné :</span>
+          <Transfer from={e.from} to={e.to} cards={e.cards} nameOf={nameOf} />
         </div>,
       );
     } else if (e.to === me && !e.done) {
@@ -58,12 +59,30 @@ export function ExchangePanel({ game, me, nameOf }: { game: Game; me: number; na
   );
 }
 
-function MiniCards({ cards }: { cards: string[] }) {
+/** Les cartes passent d'un joueur à l'autre : elles partent de la pastille du donneur. */
+function Transfer({
+  from,
+  to,
+  cards,
+  nameOf,
+}: {
+  from: number;
+  to: number;
+  cards: string[];
+  nameOf: (seat: number) => string;
+}) {
   return (
-    <span className={styles.mini}>
-      {sortCards(cards).map((c) => (
-        <PlayingCard key={c} card={c} className={styles.miniCard} />
-      ))}
+    <span className={styles.transfer}>
+      <Avatar name={nameOf(from)} seat={from} size="sm" />
+      <span className={styles.mini}>
+        {sortCards(cards).map((c, i) => (
+          <PlayingCard key={c} card={c} className={styles.miniCard} style={{ '--i': i } as CSSProperties} />
+        ))}
+      </span>
+      <span className={styles.arrow} aria-hidden="true">
+        ➜
+      </span>
+      <Avatar name={nameOf(to)} seat={to} size="sm" />
     </span>
   );
 }
