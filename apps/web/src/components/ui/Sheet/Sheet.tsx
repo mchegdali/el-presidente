@@ -1,6 +1,8 @@
 'use client';
 
-import { type ReactNode, useEffect, useRef, useState } from 'react';
+import { m, useDragControls } from 'motion/react';
+import { type ReactNode, useEffect, useRef } from 'react';
+import { spring } from '../motion';
 import styles from './Sheet.module.css';
 
 type Props = {
@@ -11,12 +13,12 @@ type Props = {
 
 /**
  * Feuille qui monte du bas de l'écran, à mi-hauteur : la table reste visible au-dessus.
- * `<dialog>` natif (focus piégé, Échap) ; glisser la poignée vers le bas ferme aussi.
+ * `<dialog>` natif (focus piégé, Échap). La poignée se tire vers le bas : lâchée assez loin
+ * ou assez vite (lancer), la feuille se ferme ; sinon elle remonte en ressort.
  */
 export function Sheet({ label, onClose, children }: Props) {
   const ref = useRef<HTMLDialogElement>(null);
-  const start = useRef<number | null>(null);
-  const [drag, setDrag] = useState(0);
+  const controls = useDragControls();
 
   useEffect(() => {
     const el = ref.current;
@@ -34,34 +36,23 @@ export function Sheet({ label, onClose, children }: Props) {
       }}
     >
       <button type="button" className={styles.backdrop} aria-label={`Fermer : ${label}`} onClick={onClose} />
-      <div
+      <m.div
         className={styles.panel}
-        style={drag ? { transform: `translateY(${drag}px)`, transition: 'none' } : undefined}
+        drag="y"
+        dragListener={false}
+        dragControls={controls}
+        dragConstraints={{ top: 0, bottom: 0 }}
+        dragElastic={{ top: 0.05, bottom: 0.9 }}
+        dragTransition={{ bounceStiffness: spring.snappy.stiffness, bounceDamping: spring.snappy.damping }}
+        onDragEnd={(_, info) => {
+          if (info.offset.y > 110 || info.velocity.y > 600) onClose();
+        }}
       >
-        <div
-          className={styles.handle}
-          onPointerDown={(e) => {
-            start.current = e.clientY;
-            e.currentTarget.setPointerCapture(e.pointerId);
-          }}
-          onPointerMove={(e) => {
-            if (start.current !== null) setDrag(Math.max(0, e.clientY - start.current));
-          }}
-          onPointerUp={() => {
-            start.current = null;
-            if (drag > 80) onClose();
-            setDrag(0);
-          }}
-          onPointerCancel={() => {
-            start.current = null;
-            setDrag(0);
-          }}
-          aria-hidden="true"
-        >
+        <div className={styles.handle} onPointerDown={(e) => controls.start(e)} aria-hidden="true">
           <span />
         </div>
         {children}
-      </div>
+      </m.div>
     </dialog>
   );
 }

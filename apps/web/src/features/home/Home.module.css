@@ -41,6 +41,11 @@
     margin-block-start: var(--s-4);
   }
 
+  .fanSlot {
+    position: absolute;
+    inset: 0;
+  }
+
   .fanCard {
     --card-w: 92px;
     position: absolute;

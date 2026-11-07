@@ -1,10 +1,15 @@
-import confetti from 'canvas-confetti';
+import confetti, { create } from 'canvas-confetti';
 
 /** Couleurs de la fête (les mêmes que le papel picado). */
 export const FIESTA = ['#d6246e', '#f2b705', '#0fa3a3', '#e0631a', '#8e44ad', '#1f7a4d'];
 
 export type BurstKind = 'small' | 'big' | 'sparks' | 'stars';
 type Origin = Element | { x: number; y: number } | null | undefined;
+
+// Instance à nous, sans worker : la CSP n'autorise pas les workers `blob:`.
+let fire: confetti.CreateTypes | undefined;
+const shoot = (options: confetti.Options) =>
+  void (fire ??= create(undefined, { resize: true, useWorker: false, disableForReducedMotion: true }))(options);
 
 let star: confetti.Shape | undefined;
 const starShape = () =>
@@ -28,10 +33,10 @@ export function burst(from: Origin, kind: BurstKind = 'small', colors: string[] 
   const base = { origin: originOf(from), colors, disableForReducedMotion: true, zIndex: 90 };
   switch (kind) {
     case 'small':
-      void confetti({ ...base, particleCount: 46, spread: 75, startVelocity: 26, scalar: 0.8, ticks: 130 });
+      shoot({ ...base, particleCount: 46, spread: 75, startVelocity: 26, scalar: 0.8, ticks: 130 });
       break;
     case 'stars':
-      void confetti({
+      shoot({
         ...base,
         particleCount: 14,
         spread: 100,
@@ -44,7 +49,7 @@ export function burst(from: Origin, kind: BurstKind = 'small', colors: string[] 
       });
       break;
     case 'sparks':
-      void confetti({
+      shoot({
         ...base,
         particleCount: 70,
         spread: 360,
@@ -59,8 +64,8 @@ export function burst(from: Origin, kind: BurstKind = 'small', colors: string[] 
       break;
     case 'big':
       // Deux canons depuis les bords, puis une pluie d'étoiles au centre.
-      void confetti({ ...base, particleCount: 90, angle: 60, spread: 60, startVelocity: 55, origin: { x: 0, y: 0.8 } });
-      void confetti({
+      shoot({ ...base, particleCount: 90, angle: 60, spread: 60, startVelocity: 55, origin: { x: 0, y: 0.8 } });
+      shoot({
         ...base,
         particleCount: 90,
         angle: 120,

@@ -15,6 +15,7 @@ import { EmoteBar } from '../../emotes/Emotes';
 import { TopBar } from '../../table/components/TopBar';
 import { useTableContext } from '../../table/context';
 import { forcedRankOf, playableCards, rankOfText, selectionProblem, sortCards } from '../cards';
+import { rememberLaunch } from '../flight';
 import { arrangeHand, HAND_ORDER_LABELS, setHandOrder, useHandOrder } from '../hand-order';
 import { useCountdown, type Clock } from '../use-countdown';
 import { EventBanner } from './EventBanner';
@@ -121,6 +122,8 @@ export function GameView() {
     startTransition(async () => {
       setError(null);
       const cards = op === 'pass' ? [] : selection;
+      // Le vol jusqu'au pli part d'ici : place des cartes dans la main, avant qu'elles n'en sortent.
+      rememberLaunch(cards);
       removeFromHand(cards);
       const r =
         op === 'pass'
@@ -201,6 +204,7 @@ export function GameView() {
           onToggle={mustAct ? toggle : undefined}
           playable={myGive ? null : playable}
           active={mustAct}
+          onSwipeUp={myTurn && !pending && problem === null ? () => act('play') : undefined}
         />
         {shownHand.length > 1 && (
           <p className={styles.handTools}>
@@ -212,7 +216,11 @@ export function GameView() {
             >
               ↕ Tri : {HAND_ORDER_LABELS[order]}
             </button>
-            {myTurn && game.trickSize === 0 && <span className="muted small">Double appui : toute la valeur</span>}
+            {myTurn && selection.length > 0 && problem === null ? (
+              <span className="muted small">↑ Glissez vers le haut pour jouer</span>
+            ) : (
+              myTurn && game.trickSize === 0 && <span className="muted small">Double appui : toute la valeur</span>
+            )}
           </p>
         )}
         <div className={styles.actions}>

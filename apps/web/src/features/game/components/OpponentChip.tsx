@@ -34,12 +34,14 @@ export function OpponentChip({ player, game, isMe, acting, dim, clock, now, said
     position > 0 && styles.out,
     isMe && styles.me,
     dim && !acting && styles.dim,
+    player.role === 'president' && styles.president,
   ]
     .filter(Boolean)
     .join(' ');
   return (
     <div
       className={classes}
+      data-seat={player.seat}
       aria-current={acting ? 'true' : undefined}
       style={{ '--seat': seatColor(player.seat) } as CSSProperties}
     >

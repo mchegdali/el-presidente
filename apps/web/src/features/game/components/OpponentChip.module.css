@@ -20,6 +20,25 @@
     }
   }
 
+  /* Le Président : un reflet holographique tourne lentement sur sa pastille. */
+  .president::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    pointer-events: none;
+    background: conic-gradient(
+      from var(--holo, 0deg),
+      transparent 0 20%,
+      rgb(242 183 5 / 0.35) 28%,
+      rgb(255 255 255 / 0.4) 32%,
+      rgb(15 163 163 / 0.3) 38%,
+      transparent 46% 100%
+    );
+    mix-blend-mode: screen;
+    animation: holo 5s linear infinite;
+  }
+
   .me {
     border-style: dashed;
     border-color: rgb(242 183 5 / 0.6);
@@ -209,5 +228,17 @@
 @keyframes fade {
   to {
     opacity: 0;
+  }
+}
+
+@property --holo {
+  syntax: '<angle>';
+  inherits: false;
+  initial-value: 0deg;
+}
+
+@keyframes holo {
+  to {
+    --holo: 360deg;
   }
 }

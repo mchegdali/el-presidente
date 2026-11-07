@@ -39,7 +39,6 @@
   .panel {
     position: relative;
     inline-size: min(560px, 100%);
-    transition: transform var(--dur-fast) var(--ease-out);
   }
 
   .handle {
@@ -51,6 +50,7 @@
     place-items: center;
     z-index: 1;
     cursor: grab;
+    touch-action: none;
     touch-action: none;
 
     & span {

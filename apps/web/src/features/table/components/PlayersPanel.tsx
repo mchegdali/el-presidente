@@ -1,7 +1,9 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { AnimatePresence, m } from 'motion/react';
 import { Confetti } from '@/components/ui/Confetti/Confetti';
+import { spring } from '@/components/ui/motion';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { useConfirm } from '@/components/ui/Dialog/Dialog';
 import { Panel } from '@/components/ui/Panel/Panel';
@@ -42,43 +44,54 @@ export function PlayersPanel() {
         Los jugadores <span className={styles.count}>{count}/8</span>
       </h2>
       <ul className={styles.list}>
-        {table.players.map((p) => (
-          <li key={p.id} className={`${styles.seatRow} ${p.seat === me ? styles.me : ''}`}>
-            <Avatar name={p.name} seat={p.seat} crown={p.seat === table.hostSeat} />
-            <span className={styles.name}>
-              {p.name}
-              {p.seat === me && <em> (vous)</em>}
-            </span>
-            <span className={styles.tags}>
-              {p.seat === table.hostSeat && <Tag title="Créateur de la table">Hôte</Tag>}
-              {p.role && (
-                <Tag variant="role" title={ROLE_INFO[p.role].fr}>
-                  {ROLE_INFO[p.role].icon} {ROLE_INFO[p.role].fr}
-                </Tag>
+        {/* Un nouveau joueur arrive en ressort ; les autres se poussent (layout), le retiré s'efface. */}
+        <AnimatePresence initial={false}>
+          {table.players.map((p) => (
+            <m.li
+              key={p.id}
+              layout
+              initial={{ opacity: 0, scale: 0.6 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.8, x: -30 }}
+              transition={spring.bouncy}
+              className={`${styles.seatRow} ${p.seat === me ? styles.me : ''}`}
+            >
+              <Avatar name={p.name} seat={p.seat} crown={p.seat === table.hostSeat} />
+              <span className={styles.name}>
+                {p.name}
+                {p.seat === me && <em> (vous)</em>}
+              </span>
+              <span className={styles.tags}>
+                {p.seat === table.hostSeat && <Tag title="Créateur de la table">Hôte</Tag>}
+                {p.role && (
+                  <Tag variant="role" title={ROLE_INFO[p.role].fr}>
+                    {ROLE_INFO[p.role].icon} {ROLE_INFO[p.role].fr}
+                  </Tag>
+                )}
+              </span>
+              {isHost && p.seat !== me && (
+                <button
+                  type="button"
+                  className={styles.kick}
+                  onClick={() => void kick(p.id, p.name)}
+                  aria-label={`Retirer ${p.name}`}
+                  title={`Retirer ${p.name}`}
+                >
+                  ✕
+                </button>
               )}
-            </span>
-            {isHost && p.seat !== me && (
-              <button
-                type="button"
-                className={styles.kick}
-                onClick={() => void kick(p.id, p.name)}
-                aria-label={`Retirer ${p.name}`}
-                title={`Retirer ${p.name}`}
-              >
-                ✕
-              </button>
-            )}
-          </li>
-        ))}
+            </m.li>
+          ))}
+        </AnimatePresence>
         {count < SEATS && (
-          <li className={styles.free}>
+          <m.li layout transition={spring.soft} className={styles.free}>
             <span className={styles.freeDiscs} aria-hidden="true">
               {Array.from({ length: SEATS - count }, (_, i) => (
                 <span key={i} className={styles.freeDisc} />
               ))}
             </span>
             <span>{SEATS - count === 1 ? 'Une place libre' : `${SEATS - count} places libres`} : invitez vos amis</span>
-          </li>
+          </m.li>
         )}
       </ul>
       <Confetti burst={burst} />

@@ -4,16 +4,16 @@
     inline-size: 100%;
   }
 
-  .row {
+  .cards {
     position: relative;
   }
 
   /* Les cartes glissent à leur place quand la main change, et sont distribuées à l'arrivée. */
   .card {
     position: absolute;
-    inset-block-start: 0;
     transition:
       left var(--dur-med) var(--ease-out),
+      top var(--dur-med) var(--ease-out),
       transform var(--dur-fast) var(--ease-spring),
       filter var(--dur-fast) ease,
       box-shadow var(--dur-fast) ease;
@@ -34,6 +34,27 @@
   @media (hover: hover) {
     .active .playable:hover {
       transform: translateY(-14%) rotate(-1.5deg);
+    }
+  }
+
+  /* Une sélection est prête : on peut la glisser vers le haut pour la jouer. */
+  .swipe {
+    touch-action: pan-x pinch-zoom;
+  }
+
+  /* La sélection suit le doigt ; relâchée trop tôt, elle revient en ressort. */
+  .swipe [aria-pressed='true'] {
+    translate: 0 var(--lift, 0);
+    transition:
+      translate var(--dur-med) var(--ease-spring),
+      left var(--dur-med) var(--ease-out),
+      top var(--dur-med) var(--ease-out),
+      transform var(--dur-fast) var(--ease-spring);
+
+    &.dragging {
+      transition:
+        left var(--dur-med) var(--ease-out),
+        top var(--dur-med) var(--ease-out);
     }
   }
 

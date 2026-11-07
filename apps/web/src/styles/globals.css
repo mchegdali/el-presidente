@@ -158,3 +158,47 @@
     opacity: 1;
   }
 }
+
+/* Transitions de vue (React <ViewTransition>) : seul l'écran qui change bouge, la page
+   entière n'est pas fondue. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+}
+
+::view-transition-old(root) {
+  display: none;
+}
+
+/* D'un écran à l'autre (salon, partie, résultats) : l'ancien s'efface en reculant, le
+   nouveau monte en avant. */
+::view-transition-old(.screen-out) {
+  animation: vt-out 220ms var(--ease-out) both;
+}
+
+::view-transition-new(.screen-in) {
+  animation: vt-in 420ms var(--ease-spring) 60ms both;
+}
+
+@keyframes vt-out {
+  to {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+
+@keyframes vt-in {
+  from {
+    opacity: 0;
+    translate: 0 24px;
+    scale: 0.98;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 1ms !important;
+  }
+}

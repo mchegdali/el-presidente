@@ -100,12 +100,17 @@ type CardProps = {
   selected?: boolean;
   dimmed?: boolean;
   onClick?: () => void;
+  /**
+   * Toujours un bouton (désactivé sans `onClick`) : dans la main, la carte garde le même
+   * élément que l'on puisse jouer ou non, et ne se redistribue pas à chaque changement de tour.
+   */
+  button?: boolean;
   className?: string;
   style?: React.CSSProperties;
 };
 
 /** Carte à jouer (face si `card` est donné, sinon dos). */
-export function PlayingCard({ card, selected, dimmed, onClick, className = '', style }: CardProps) {
+export function PlayingCard({ card, selected, dimmed, onClick, button, className = '', style }: CardProps) {
   const classes = [
     styles.card,
     selected && styles.selected,
@@ -116,15 +121,23 @@ export function PlayingCard({ card, selected, dimmed, onClick, className = '', s
     .filter(Boolean)
     .join(' ');
   const content = card ? <CardFace card={card} /> : <CardBack />;
-  if (onClick) {
+  if (onClick || button) {
     return (
-      <button type="button" className={classes} style={style} onClick={onClick} aria-pressed={selected}>
+      <button
+        type="button"
+        className={classes}
+        style={style}
+        onClick={onClick}
+        disabled={!onClick}
+        aria-pressed={selected}
+        data-card={card}
+      >
         {content}
       </button>
     );
   }
   return (
-    <div className={classes} style={style}>
+    <div className={classes} style={style} data-card={card}>
       {content}
     </div>
   );

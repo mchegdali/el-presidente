@@ -1,9 +1,11 @@
 'use client';
 
+import { m } from 'motion/react';
 import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { PapelPicado } from '@/components/ui/Decor/Decor';
 import { Page } from '@/components/ui/Page/Page';
 import { Panel } from '@/components/ui/Panel/Panel';
+import { spring } from '@/components/ui/motion';
 import { Podium } from '@/components/ui/Podium/Podium';
 import { Chat } from '../../chat/Chat';
 import { ordinal } from '../../game/cards';
@@ -38,10 +40,17 @@ export function Results() {
         )}
 
         <ol className={styles.podium}>
-          {ranking.map(({ player, position }) => {
+          {ranking.map(({ player, position }, i) => {
             const role = ROLE_INFO[player.role ?? 'neutral'];
             return (
-              <li key={player.id} className={`${styles.row} ${styles[player.role ?? 'neutral']}`}>
+              // Le classement arrive ligne par ligne, une fois le podium joué.
+              <m.li
+                key={player.id}
+                initial={{ opacity: 0, x: -24 }}
+                animate={{ opacity: 1, x: 0 }}
+                transition={{ ...spring.soft, delay: (ranking.length >= 3 ? 1.7 : 0.2) + i * 0.08 }}
+                className={`${styles.row} ${styles[player.role ?? 'neutral']}`}
+              >
                 <span className={styles.pos}>{ordinal(position)}</span>
                 <Avatar name={player.name} seat={player.seat} size="sm" className={styles.rowAvatar} />
                 <span className={styles.icon} aria-hidden="true">
@@ -55,7 +64,7 @@ export function Results() {
                   <span className={styles.fr}>{role.fr}</span>
                   <span className={`${styles.es} title-rye`}>{role.es}</span>
                 </span>
-              </li>
+              </m.li>
             );
           })}
         </ol>
