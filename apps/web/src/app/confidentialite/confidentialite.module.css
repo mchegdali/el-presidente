@@ -1,16 +1,28 @@
 @layer components {
+  /* Une feuille de papier crème posée sur la nuit, colonne de lecture d'environ 68 caractères. */
   .doc {
-    max-width: 72ch;
-    margin-inline: auto;
-    line-height: 1.55;
+    max-inline-size: 68ch;
+    margin: var(--s-4) auto 0;
+    padding: var(--s-5) clamp(var(--s-4), 5vw, var(--s-6));
+    line-height: 1.6;
+    background: var(--crema);
+    color: var(--cafe);
+    border: 3px solid var(--cafe);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-3);
+    --muted: rgb(43 26 18 / 0.6);
 
     & h2 {
-      font-size: 1.3rem;
-      margin: 28px 0 8px;
+      font-family: var(--font-slab);
+      font-weight: 400;
+      font-size: var(--fs-lg);
+      color: var(--rosa-dark);
+      margin: var(--s-6) 0 var(--s-2);
+      scroll-margin-block-start: var(--s-4);
     }
 
     & a {
-      color: var(--crema);
+      color: var(--rosa-dark);
     }
 
     & ul {
@@ -23,18 +35,56 @@
   }
 
   .header {
-    margin-block-end: 16px;
+    margin-block-end: var(--s-4);
+    padding-block-end: var(--s-3);
+    border-block-end: 2px dashed rgb(43 26 18 / 0.2);
 
     & h1 {
-      font-size: 2.4rem;
-      margin: 8px 0 4px;
+      font-size: clamp(2rem, 8vw, 2.6rem);
+      margin: var(--s-2) 0 var(--s-1);
+      color: var(--cafe);
+    }
+
+    & p {
+      margin: 0;
     }
   }
 
-  .back {
-    color: var(--crema);
+  .header .back {
+    color: var(--cafe);
     text-decoration: none;
-    opacity: 0.8;
+    font-weight: 700;
+    opacity: 0.75;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+
+  /* Sommaire : des pastilles qui mènent aux sections. */
+  .toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--s-2);
+    margin-block-end: var(--s-4);
+
+    & a {
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 2px solid rgb(43 26 18 / 0.25);
+      color: var(--cafe);
+      text-decoration: none;
+      font-size: var(--fs-sm);
+      font-weight: 700;
+      transition:
+        background var(--dur-fast),
+        border-color var(--dur-fast);
+
+      &:hover {
+        background: var(--amarillo);
+        border-color: var(--cafe);
+      }
+    }
   }
 
   .table {
@@ -46,16 +96,21 @@
     & td {
       text-align: start;
       vertical-align: top;
-      padding: 8px;
-      border-block-end: 1px solid color-mix(in srgb, var(--crema) 25%, transparent);
+      padding: 10px 8px;
+      border-block-end: 1px solid rgb(43 26 18 / 0.15);
     }
 
     & th {
-      font-weight: 600;
+      font-weight: 700;
+      background: rgb(43 26 18 / 0.06);
+    }
+
+    & tbody tr:nth-child(2n) {
+      background: rgb(43 26 18 / 0.03);
     }
   }
 
-  /* Téléphones : une ligne du tableau devient un bloc. */
+  /* Téléphones : une ligne du tableau devient une fiche, chaque cellule avec son libellé. */
   @media (width < 600px) {
     .table {
       & thead {
@@ -67,19 +122,28 @@
         display: block;
       }
 
+      & tr {
+        margin-block-end: var(--s-3);
+        padding: var(--s-3);
+        border: 2px solid rgb(43 26 18 / 0.15);
+        border-radius: 10px;
+        background: #fff9ea !important;
+      }
+
       & td {
         border: 0;
         padding: 2px 0;
       }
 
       & td:first-child {
-        font-weight: 600;
-        padding-block-start: 12px;
+        font-weight: 700;
+        padding-block-end: 6px;
       }
 
-      & tr {
-        border-block-end: 1px solid color-mix(in srgb, var(--crema) 25%, transparent);
-        padding-block-end: 10px;
+      & td + td::before {
+        content: attr(data-label) ' : ';
+        font-weight: 700;
+        color: var(--rosa-dark);
       }
     }
   }

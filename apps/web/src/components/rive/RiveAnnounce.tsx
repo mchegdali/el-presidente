@@ -24,11 +24,9 @@ type Props = {
 
 /** Bandeau des grands moments (¡Corte!, ¡El Mero Mero!…), joué par le fichier Rive. */
 export default function RiveAnnounce({ announcement, onDone, onReady, className }: Props) {
-  const { vmi, RiveComponent, ready } = useRiveArtboard('Announce', {
-    onEvent: (name) => {
-      if (name === 'done') onDone();
-    },
-  });
+  const { vmi, RiveComponent, ready } = useRiveArtboard('Announce');
+  // Le fichier déclenche `done` à la fin de chaque annonce.
+  useViewModelInstanceTrigger('done', vmi, { onTrigger: onDone });
   const { setValue: setTitle } = useViewModelInstanceString('title', vmi);
   const { setValue: setText } = useViewModelInstanceString('text', vmi);
   const { setValue: setAccent } = useViewModelInstanceColor('accent', vmi);
@@ -49,5 +47,5 @@ export default function RiveAnnounce({ announcement, onDone, onReady, className 
     play();
   }, [ready, announcement, setTitle, setText, setAccent, setBig, play]);
 
-  return <RiveStage ready={ready} RiveComponent={RiveComponent} className={className} />;
+  return <RiveStage overlay ready={ready} RiveComponent={RiveComponent} className={className} />;
 }

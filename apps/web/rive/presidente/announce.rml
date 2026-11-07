@@ -2,8 +2,7 @@
 <Rive version="1" kind="fragment">
     <Artboard defaultStateMachineId="0:145" viewModelId="0:102" viewModelInstanceId="0:103" width="600" height="300" x="0" y="0" styleId="0:147" name="Announce" id="0:148">
         <LayoutComponentStyle name="Artboard Style" id="0:147"/>
-        <Event name="done" id="0:114"/>
-        <Node name="Root" x="300" y="150" opacity="0" id="0:110">
+        <Node name="Root" x="300" y="150" opacity="0" id="0:111">
             <Shape name="Piece 0" x="0" y="0" opacity="0" id="0:115">
                 <Rectangle width="11.2874" height="11.9217" cornerRadiusTL="1.5" name="Path"/>
                 <Fill name="Fill">
@@ -142,7 +141,7 @@
                     <DataBindContext sourcePathIds="0:102-0:105" propertyKey="268"/>
                 </TextValueRun>
             </Text>
-            <Node name="Ribbon" id="0:112">
+            <Node name="Ribbon" id="0:113">
                 <Shape name="Inner Border">
                     <Rectangle width="500" height="132" cornerRadiusTL="20" name="Path"/>
                     <Stroke thickness="2" name="Stroke">
@@ -153,7 +152,7 @@
                         </DashPath>
                     </Stroke>
                 </Shape>
-                <Shape name="Shine" x="0" y="-40" opacity="0.18" id="0:113">
+                <Shape name="Shine" x="0" y="-40" opacity="0.18" id="0:114">
                     <Rectangle width="500" height="40" cornerRadiusTL="18" name="Path"/>
                     <Fill name="Fill">
                         <SolidColor colorValue="FFFFF4DC" name="Color"/>
@@ -199,7 +198,7 @@
                     </Fill>
                 </Shape>
             </Node>
-            <Shape name="Burst" opacity="0" id="0:111">
+            <Shape name="Burst" opacity="0" id="0:112">
                 <Star width="520" height="520" points="18" innerRadius="0.62" name="Path"/>
                 <Fill name="Fill">
                     <RadialGradient startX="0" startY="0" endX="260" endY="0" name="Gradient">
@@ -290,30 +289,30 @@
                 <AnimationState animationId="0:138" x="160" y="0" reset="true" id="0:137"/>
                 <AnimationState animationId="0:139" x="400" y="-120" reset="true" id="0:142">
                     <StateTransition stateToId="0:137" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100">
-                        <StateMachineFireEvent eventId="0:114" occursValue="atStart"/>
+                        <StateMachineFireTrigger viewModelPathIds="0:102-0:110" occursValue="atStart"/>
                     </StateTransition>
                 </AnimationState>
                 <AnimationState animationId="0:140" x="400" y="0" reset="true" id="0:143">
                     <StateTransition stateToId="0:137" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100">
-                        <StateMachineFireEvent eventId="0:114" occursValue="atStart"/>
+                        <StateMachineFireTrigger viewModelPathIds="0:102-0:110" occursValue="atStart"/>
                     </StateTransition>
                 </AnimationState>
                 <AnimationState animationId="0:141" x="400" y="120" reset="true" id="0:144">
                     <StateTransition stateToId="0:137" enableExitTime="true" exitTimeIsPercetange="true" exitTime="100">
-                        <StateMachineFireEvent eventId="0:114" occursValue="atStart"/>
+                        <StateMachineFireTrigger viewModelPathIds="0:102-0:110" occursValue="atStart"/>
                     </StateTransition>
                 </AnimationState>
             </StateMachineLayer>
         </StateMachine>
         <LinearAnimation duration="1" name="Idle" id="0:138">
-            <KeyedObject objectId="0:110">
+            <KeyedObject objectId="0:111">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0" interpolationType="hold"/>
                 </KeyedProperty>
             </KeyedObject>
         </LinearAnimation>
         <LinearAnimation duration="96" name="Pop Small" id="0:139">
-            <KeyedObject objectId="0:110">
+            <KeyedObject objectId="0:111">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0" interpolationType="cubic">
                         <CubicEaseInterpolator x1="0.22" y1="1" x2="0.36" y2="1"/>
@@ -355,14 +354,14 @@
                     <KeyFrameDouble frame="96" value="0.92" interpolationType="linear"/>
                 </KeyedProperty>
             </KeyedObject>
-            <KeyedObject objectId="0:113">
+            <KeyedObject objectId="0:114">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0.18" interpolationType="linear"/>
                 </KeyedProperty>
             </KeyedObject>
         </LinearAnimation>
         <LinearAnimation duration="126" name="Pop Big" id="0:140">
-            <KeyedObject objectId="0:110">
+            <KeyedObject objectId="0:111">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0" interpolationType="cubic">
                         <CubicEaseInterpolator x1="0.22" y1="1" x2="0.36" y2="1"/>
@@ -424,7 +423,7 @@
                     <KeyFrameDouble frame="36" value="0" interpolationType="linear"/>
                 </KeyedProperty>
             </KeyedObject>
-            <KeyedObject objectId="0:111">
+            <KeyedObject objectId="0:112">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0" interpolationType="cubic">
                         <CubicEaseInterpolator x1="0.22" y1="1" x2="0.36" y2="1"/>
@@ -452,7 +451,7 @@
                     <KeyFrameDouble frame="24" value="1" interpolationType="linear"/>
                 </KeyedProperty>
             </KeyedObject>
-            <KeyedObject objectId="0:113">
+            <KeyedObject objectId="0:114">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0.18" interpolationType="linear"/>
                     <KeyFrameDouble frame="14" value="0.6" interpolationType="cubic">
@@ -1273,7 +1272,7 @@
             </KeyedObject>
         </LinearAnimation>
         <LinearAnimation duration="96" name="Pop Calm" id="0:141">
-            <KeyedObject objectId="0:110">
+            <KeyedObject objectId="0:111">
                 <KeyedProperty property="opacity">
                     <KeyFrameDouble frame="0" value="0" interpolationType="cubic">
                         <CubicEaseInterpolator x1="0.22" y1="1" x2="0.36" y2="1"/>
@@ -1294,6 +1293,7 @@
         <ViewModelPropertyBoolean name="big" id="0:107"/>
         <ViewModelPropertyBoolean name="calm" id="0:108"/>
         <ViewModelPropertyTrigger name="play" id="0:109"/>
+        <ViewModelPropertyTrigger name="done" id="0:110"/>
         <ViewModelInstance exports="true" name="Default" id="0:103">
             <ViewModelInstanceString propertyValue="¡Corte!" viewModelPropertyId="0:104"/>
             <ViewModelInstanceString propertyValue="Pancho coupe à 4 et relance" viewModelPropertyId="0:105"/>
@@ -1301,6 +1301,7 @@
             <ViewModelInstanceBoolean propertyValue="true" viewModelPropertyId="0:107"/>
             <ViewModelInstanceBoolean propertyValue="false" viewModelPropertyId="0:108"/>
             <ViewModelInstanceTrigger viewModelPropertyId="0:109"/>
+            <ViewModelInstanceTrigger viewModelPropertyId="0:110"/>
         </ViewModelInstance>
     </ViewModel>
 </Rive>

@@ -1,0 +1,70 @@
+@layer components {
+  .box {
+    text-align: center;
+
+    & h1 {
+      font-size: clamp(1.9rem, 8vw, 2.8rem);
+      margin: var(--s-4) 0 var(--s-2);
+      color: var(--amarillo);
+      text-shadow: 3px 3px 0 var(--cafe);
+    }
+
+    & p {
+      margin: 0 0 var(--s-5);
+    }
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+
+    & > * + * {
+      margin-inline-start: -24px;
+    }
+
+    & > :nth-child(1) {
+      rotate: -14deg;
+      translate: 0 10px;
+    }
+
+    & > :nth-child(3) {
+      rotate: 14deg;
+      translate: 0 10px;
+    }
+
+    & > :nth-child(2) {
+      animation: wobble 2.4s ease-in-out infinite alternate;
+    }
+  }
+
+  .card {
+    --card-w: 86px;
+  }
+
+  /* Lien en forme de bouton doré (même dessin que Button). */
+  .home {
+    display: inline-block;
+    padding: 12px 22px;
+    border: 2px solid var(--cafe);
+    border-radius: 999px;
+    background: var(--amarillo);
+    color: var(--cafe);
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 4px 0 var(--cafe);
+    transition: transform 0.08s;
+
+    &:active {
+      transform: translateY(3px);
+    }
+  }
+}
+
+@keyframes wobble {
+  from {
+    rotate: -4deg;
+  }
+  to {
+    rotate: 4deg;
+  }
+}

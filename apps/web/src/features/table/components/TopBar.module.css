@@ -56,9 +56,19 @@
     }
   }
 
+  .live:not(.on)::before {
+    animation: blink 0.8s ease-in-out infinite alternate;
+  }
+
   .on::before {
     background: var(--ok);
     box-shadow: 0 0 6px var(--ok);
+  }
+
+  .me {
+    @media (width <= 360px) {
+      display: none;
+    }
   }
 
   .menu {
@@ -75,9 +85,24 @@
     font-size: 1.3rem;
     line-height: 1;
     cursor: pointer;
+    transition:
+      background var(--dur-fast),
+      transform var(--dur-fast) var(--ease-spring);
+
+    &:hover {
+      background: rgb(255 244 220 / 0.1);
+    }
+  }
+
+  .toggleOn {
+    background: var(--crema);
+    color: var(--cafe);
+    transform: rotate(90deg);
   }
 
   .list {
+    animation: menuIn var(--dur-fast) var(--ease-out);
+    transform-origin: top right;
     position: absolute;
     inset-inline-end: 0;
     inset-block-start: 44px;
@@ -119,5 +144,18 @@
     font-size: 0.9rem;
     color: var(--cafe);
     --muted: var(--cafe);
+  }
+}
+
+@keyframes blink {
+  to {
+    opacity: 0.2;
+  }
+}
+
+@keyframes menuIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(-4px);
   }
 }

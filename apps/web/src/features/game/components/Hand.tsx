@@ -1,6 +1,6 @@
 'use client';
 
-import { useLayoutEffect, useRef, useState } from 'react';
+import { type CSSProperties, useLayoutEffect, useRef, useState } from 'react';
 import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import styles from './Hand.module.css';
 
@@ -77,7 +77,9 @@ export function Hand({ cards, selected, onToggle, playable, active = false, brea
                     dimmed={playable ? !playable.has(card) : false}
                     onClick={onToggle ? () => onToggle(card) : undefined}
                     className={`${styles.card} ${active && isPlayable && !selected.has(card) ? styles.playable : ''}`}
-                    style={{ left: left + i * step + shift, width: cardW, zIndex: i }}
+                    style={
+                      { left: left + i * step + shift, width: cardW, zIndex: i, '--i': r * perRow + i } as CSSProperties
+                    }
                   />
                 );
               })}

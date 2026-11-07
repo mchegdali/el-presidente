@@ -8,9 +8,16 @@
     position: relative;
   }
 
+  /* Les cartes glissent à leur place quand la main change, et sont distribuées à l'arrivée. */
   .card {
     position: absolute;
     inset-block-start: 0;
+    transition:
+      left var(--dur-med) var(--ease-out),
+      transform var(--dur-fast) var(--ease-spring),
+      filter var(--dur-fast) ease,
+      box-shadow var(--dur-fast) ease;
+    animation: deal var(--dur-slow) var(--ease-spring) calc(var(--i, 0) * 28ms) both;
   }
 
   /* Hors de son tour, la main s'efface ; à son tour, les cartes jouables ressortent. */
@@ -23,8 +30,23 @@
     transform: translateY(-6%);
   }
 
+  /* Survol (souris) : la carte jouable se soulève un peu plus, prête à partir. */
+  @media (hover: hover) {
+    .active .playable:hover {
+      transform: translateY(-14%) rotate(-1.5deg);
+    }
+  }
+
   .empty {
     text-align: center;
     padding: 20px 0;
+  }
+}
+
+@keyframes deal {
+  from {
+    opacity: 0;
+    translate: 0 40px;
+    rotate: 8deg;
   }
 }

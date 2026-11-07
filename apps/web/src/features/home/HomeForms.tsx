@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 import { useActionState, useEffect, useSyncExternalStore } from 'react';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
+import { CodeInput } from '@/components/ui/CodeInput/CodeInput';
 import { Field } from '@/components/ui/Field/Field';
 import { Panel } from '@/components/ui/Panel/Panel';
 import { api, read } from '@/lib/api';
@@ -35,7 +36,7 @@ export function HomeForms() {
     return null;
   }, null);
 
-  const [joinError, join] = useActionState(async (_prev: string | null, data: FormData) => {
+  const [joinError, join, joining] = useActionState(async (_prev: string | null, data: FormData) => {
     const code = String(data.get('code') ?? '')
       .trim()
       .toUpperCase();
@@ -48,12 +49,16 @@ export function HomeForms() {
     <>
       {notice && <Alert>{notice}</Alert>}
       <div className={styles.forms}>
-        <Panel as="form" className={styles.form} action={create}>
+        {/* L'action principale : créer sa table. */}
+        <Panel as="form" className={`${styles.form} ${styles.primary}`} action={create}>
+          <span className={styles.step} aria-hidden="true">
+            🌮
+          </span>
           <h2 className="title-rye">Nueva mesa</h2>
-          <p className="muted">Créez une table et invitez vos amis avec un lien.</p>
+          <p className="muted">Créez une table et invitez vos amis : un lien, un code ou un QR code suffit.</p>
           {createError && <Alert>{createError}</Alert>}
           {session.isPending ? (
-            <p className="muted">…</p>
+            <p className={`muted ${styles.pending}`}>Un momento…</p>
           ) : session.data ? (
             <>
               <Field
@@ -66,7 +71,7 @@ export function HomeForms() {
                 autoComplete="name"
                 required
               />
-              <Button type="submit" block disabled={creating}>
+              <Button type="submit" variant="gold" size="big" block disabled={creating}>
                 {creating ? 'Création…' : 'Créer une table'}
               </Button>
             </>
@@ -75,21 +80,13 @@ export function HomeForms() {
           )}
         </Panel>
 
-        <Panel as="form" className={styles.form} action={join}>
+        <Panel as="form" className={`${styles.form} ${styles.join}`} action={join}>
           <h2 className="title-rye">Unirse</h2>
-          <p className="muted">Vous avez reçu un code ? Rejoignez la table.</p>
+          <p className="muted">On vous a donné un code ? Entrez-le ici.</p>
           {joinError && <Alert>{joinError}</Alert>}
-          <Field
-            label="Code de la table"
-            name="code"
-            code
-            maxLength={5}
-            placeholder="ABCDE"
-            autoCapitalize="characters"
-            autoComplete="off"
-          />
-          <Button type="submit" variant="gold" block>
-            Rejoindre
+          <CodeInput name="code" label="Code de la table" />
+          <Button type="submit" variant="green" block disabled={joining}>
+            Rejoindre la table
           </Button>
         </Panel>
       </div>

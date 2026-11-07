@@ -1,0 +1,120 @@
+@layer components {
+  /* L'échelle des valeurs, de gauche à droite, le 2 en majesté. */
+  .order {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 var(--s-5);
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-slab);
+
+    & li {
+      display: grid;
+      place-items: center;
+      min-inline-size: 34px;
+      block-size: 34px;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: rgb(255 244 220 / 0.1);
+      border: 1px solid rgb(255 244 220 / 0.2);
+    }
+  }
+
+  .order .top {
+    background: var(--amarillo);
+    color: var(--cafe);
+    transform: scale(1.15);
+    box-shadow: 0 0 18px rgb(242 183 5 / 0.5);
+  }
+
+  .suit {
+    margin-block-end: var(--s-5);
+  }
+
+  .suitName {
+    font-family: var(--font-slab);
+    font-weight: 400;
+    font-size: var(--fs-lg);
+    margin: 0 0 var(--s-2);
+  }
+
+  .red {
+    color: #ff5c8a;
+  }
+
+  .black {
+    color: var(--crema);
+  }
+
+  /* Une couleur = une rangée qui défile, les cartes se chevauchent et se lèvent au survol. */
+  .row {
+    display: flex;
+    overflow-x: auto;
+    padding: var(--s-4) var(--s-2) var(--s-3);
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+
+    & > * + * {
+      margin-inline-start: -28px;
+    }
+  }
+
+  .card {
+    --card-w: 96px;
+    scroll-snap-align: start;
+
+    &:hover,
+    &:focus-visible {
+      transform: translateY(-10px) rotate(-2deg);
+      z-index: 1;
+    }
+  }
+
+  .zoom {
+    padding: 0;
+    border: 0;
+    background: transparent;
+    overflow: visible;
+
+    &::backdrop {
+      background: rgb(10 5 25 / 0.75);
+      backdrop-filter: blur(3px);
+    }
+
+    &[open] {
+      animation: flip var(--dur-slow) var(--ease-spring);
+    }
+  }
+
+  .zoomClose {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s-3);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--crema);
+    cursor: zoom-out;
+    font: inherit;
+  }
+
+  .big {
+    --card-w: min(70vw, 300px);
+  }
+
+  .caption {
+    font-family: var(--font-display);
+    font-size: var(--fs-xl);
+    color: var(--amarillo);
+  }
+}
+
+@keyframes flip {
+  from {
+    opacity: 0;
+    transform: perspective(800px) rotateY(80deg) scale(0.7);
+  }
+}

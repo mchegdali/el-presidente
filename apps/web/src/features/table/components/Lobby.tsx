@@ -28,14 +28,17 @@ export function Lobby() {
           <InvitePanel code={table.code} />
           <PlayersPanel />
         </div>
-        <Panel className={styles.settings}>
-          <TurnLimitSetting />
-          <NoTwoFinishSetting />
-          <PushToggle />
+        <Panel as="details" className={styles.settingsBox}>
+          <summary className="title-rye">Réglages de la table</summary>
+          <div className={styles.settings}>
+            <TurnLimitSetting />
+            <NoTwoFinishSetting />
+            <PushToggle />
+          </div>
         </Panel>
         <Chat />
-        <StartRound label="¡Vámonos! Distribuer les cartes" waiting="pour lancer la partie…" />
         <Rules />
+        <StartRound sticky label="¡Vámonos! Distribuer les cartes" waiting="pour lancer la partie…" />
       </Page>
     </>
   );

@@ -1,26 +1,96 @@
 @layer components {
   .rules {
+    margin-block: var(--s-5);
+  }
+
+  .heading {
+    margin: 0 0 var(--s-3);
+    font-size: var(--fs-xl);
+    color: var(--amarillo);
+    text-shadow: 2px 2px 0 var(--cafe);
+  }
+
+  /* Bande de cartes qui défile à l'horizontale, une règle par carte, avec arrêt sur chacune. */
+  .track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: min(78vw, 260px);
+    gap: var(--s-3);
+    margin: 0;
+    padding: var(--s-2) var(--s-1) var(--s-4);
+    list-style: none;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(255 244 220 / 0.3) transparent;
+  }
+
+  .rule {
+    position: relative;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
     background: var(--crema);
     color: var(--cafe);
     border: 3px solid var(--cafe);
     border-radius: var(--radius);
-    box-shadow: 0 6px 0 rgb(0 0 0 / 0.35);
-    padding: 18px;
-    --muted: rgb(43 26 18 / 0.65);
+    box-shadow: var(--shadow-2);
+    padding: var(--s-4);
+    --accent: var(--verde);
 
-    & summary {
-      cursor: pointer;
-      font-size: 1.2rem;
+    & h3 {
+      margin: var(--s-2) 0 var(--s-1);
+      font-family: var(--font-slab);
+      font-weight: 400;
+      font-size: var(--fs-lg);
+      color: var(--accent);
     }
 
-    & ul {
-      margin: 12px 0 0;
-      padding-inline-start: 20px;
-      line-height: 1.5;
+    & p {
+      margin: 0;
+      line-height: 1.45;
+      font-size: 0.95rem;
     }
+  }
 
-    & li + li {
-      margin-block-start: 4px;
+  .gold {
+    --accent: #b07d00;
+    background: #fff0c2;
+  }
+
+  .rosa {
+    --accent: var(--rosa-dark);
+    background: #ffe1ec;
+  }
+
+  .turquesa {
+    --accent: #0b7d7d;
+    background: #dcf5f3;
+  }
+
+  .num {
+    position: absolute;
+    inset-block-start: var(--s-2);
+    inset-inline-end: var(--s-3);
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: rgb(43 26 18 / 0.25);
+  }
+
+  .cards {
+    display: flex;
+    justify-content: center;
+    block-size: 84px;
+    padding-block-start: var(--s-2);
+
+    & > * + * {
+      margin-inline-start: -22px;
     }
+  }
+
+  .card {
+    --card-w: 54px;
+    transform-origin: 50% 110%;
   }
 }

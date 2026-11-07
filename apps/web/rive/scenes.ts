@@ -282,6 +282,8 @@ function announce() {
     ['big', 'Boolean', true],
     ['calm', 'Boolean', false],
     ['play', 'Trigger'],
+    // Déclenché par le fichier à la fin de chaque annonce : l'application passe à la suivante.
+    ['done', 'Trigger'],
   ]);
   const W = 600;
   const H = 300;
@@ -289,11 +291,9 @@ function announce() {
   const burst = id();
   const ribbon = id();
   const shine = id();
-  const done = id();
   const cf = confetti(18, 7, 250, 4);
 
   const content = [
-    h('Event', { name: 'done', id: done }),
     group(
       { x: W / 2, y: H / 2, opacity: 0, name: 'Root', id: root },
       cf.pieces,
@@ -389,7 +389,11 @@ function announce() {
   const sSmall = id();
   const sBig = id();
   const sCalm = id();
-  const backToIdle = () => afterEnd(idle, h('StateMachineFireEvent', { eventId: done, occursValue: 'atStart' }));
+  const backToIdle = () =>
+    afterEnd(
+      idle,
+      h('StateMachineFireTrigger', { viewModelPathIds: vm.path('done').join('-'), occursValue: 'atStart' }),
+    );
 
   const smId = id();
   const sm = h(

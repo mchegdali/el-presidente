@@ -4,9 +4,11 @@ import type { GameView as Game } from '@el-presidente/game';
 import type { PlayerSnapshot } from '@el-presidente/game/protocol';
 import { parseCard } from '@el-presidente/game';
 import { Fragment, useEffect, useOptimistic, useRef, useState, useTransition } from 'react';
+import { RiveTurnRing } from '@/components/rive';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
 import { Page } from '@/components/ui/Page/Page';
+import { Sheet } from '@/components/ui/Sheet/Sheet';
 import { Chat } from '../../chat/Chat';
 import { useChat, useUnread } from '../../chat/use-chat';
 import { EmoteBar } from '../../emotes/Emotes';
@@ -53,10 +55,14 @@ export function GameView() {
   const myGive = game.phase === 'exchange' ? game.exchanges.find((e) => e.from === me && !e.done) : undefined;
   const mustAct = myTurn || myGive !== undefined;
 
-  // Signal discret quand c'est à moi.
+  // Signal quand c'est à moi : vibration, et une onde part du chrono (Rive).
   const wasMyTurn = useRef(false);
+  const [ping, setPing] = useState(0);
   useEffect(() => {
-    if (mustAct && !wasMyTurn.current) navigator.vibrate?.(80);
+    if (mustAct && !wasMyTurn.current) {
+      navigator.vibrate?.(80);
+      setPing((n) => n + 1);
+    }
     wasMyTurn.current = mustAct;
     document.title = mustAct ? '🔔 À vous ! — El Presidente' : 'El Presidente';
     return () => {
@@ -129,6 +135,10 @@ export function GameView() {
   const messages = useChat();
   const unread = useUnread(messages, myPlayer?.id ?? '', myPlayer?.name, chatOpen);
   const now = conn.serverNow();
+  // Dernier message de chacun, arrivé depuis l'ouverture de la table : bulle au-dessus de sa pastille.
+  const [openedAt] = useState(() => conn.serverNow());
+  const lastSaid = new Map<string, { id: number | string; body: string }>();
+  for (const m of messages) if (m.p && m.at >= openedAt) lastSaid.set(m.p, { id: m.id, body: m.body });
   // Seuls les sièges de la manche jouent (un joueur arrivé entre-temps attend la suivante).
   const seats = players.slice(0, game.counts.length);
 
@@ -154,6 +164,7 @@ export function GameView() {
                 dim={mustAct && !acting}
                 clock={acting ? clock : null}
                 now={now}
+                said={p.seat === me ? undefined : lastSaid.get(p.id)}
               />
             </Fragment>
           );
@@ -162,7 +173,7 @@ export function GameView() {
 
       <section className={`${styles.frame} ${mustAct ? styles.frameMyTurn : ''}`}>
         <div className={styles.felt}>
-          <TrickArea game={game} nameOf={nameOf} />
+          <TrickArea game={game} nameOf={nameOf} me={me} />
           <EventBanner events={game.events} nameOf={nameOf} roundNo={game.roundNo} />
         </div>
       </section>
@@ -170,9 +181,18 @@ export function GameView() {
       {game.phase === 'exchange' && <ExchangePanel game={game} me={me} nameOf={nameOf} />}
 
       <section className={`${styles.me} ${mustAct ? styles.meTurn : styles.meIdle}`}>
-        {mustAct && clock && <Timer clock={clock} />}
         <div className={styles.status}>
-          <StatusLine game={game} me={me} myPlayer={myPlayer} nameOf={nameOf} clock={mustAct ? clock : null} />
+          {mustAct && clock && (
+            <RiveTurnRing
+              fraction={clock.fraction}
+              seconds={clock.seconds}
+              urgent={clock.seconds <= 10}
+              ping={ping}
+              size={56}
+              fallback={<span className={styles.ringFallback}>{clock.seconds}</span>}
+            />
+          )}
+          <StatusLine game={game} me={me} myPlayer={myPlayer} nameOf={nameOf} clock={mustAct ? clock : null} ring />
         </div>
         {error && <Alert className={styles.error}>{error}</Alert>}
         <Hand
@@ -227,26 +247,10 @@ export function GameView() {
       </section>
 
       {chatOpen && (
-        <div className={styles.drawer} role="dialog" aria-modal="true" aria-label="Chat">
-          <button
-            type="button"
-            className={styles.backdrop}
-            aria-label="Fermer le chat"
-            onClick={() => setChatOpen(false)}
-          />
-          <div className={styles.sheet}>
-            <Chat drawer onClose={() => setChatOpen(false)} />
-          </div>
-        </div>
+        <Sheet label="Chat" onClose={() => setChatOpen(false)}>
+          <Chat drawer onClose={() => setChatOpen(false)} />
+        </Sheet>
       )}
     </Page>
-  );
-}
-
-function Timer({ clock }: { clock: Clock }) {
-  return (
-    <div className={`${styles.timer} ${clock.seconds <= 10 ? styles.urgent : ''}`} aria-hidden="true">
-      <span style={{ transform: `scaleX(${clock.fraction})` }} />
-    </div>
   );
 }

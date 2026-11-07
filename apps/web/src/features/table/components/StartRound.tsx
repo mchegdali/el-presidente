@@ -7,7 +7,18 @@ import { useTableContext } from '../context';
 import styles from './Room.module.css';
 
 /** Lancement de la manche (hôte) ou attente (les autres). */
-export function StartRound({ label, waiting, children }: { label: string; waiting: string; children?: ReactNode }) {
+export function StartRound({
+  label,
+  waiting,
+  sticky = false,
+  children,
+}: {
+  label: string;
+  waiting: string;
+  /** Barre collée en bas de l'écran : l'action principale reste sous le pouce. */
+  sticky?: boolean;
+  children?: ReactNode;
+}) {
   const { table, isHost, actions } = useTableContext();
   const n = table.players.length;
   const host = table.players[table.hostSeat];
@@ -17,7 +28,7 @@ export function StartRound({ label, waiting, children }: { label: string; waitin
   }, null);
 
   return (
-    <div className={styles.start}>
+    <div className={sticky ? `${styles.start} ${styles.sticky}` : styles.start}>
       {error && <Alert>{error}</Alert>}
       {isHost ? (
         <form action={start}>
@@ -28,6 +39,11 @@ export function StartRound({ label, waiting, children }: { label: string; waitin
         </form>
       ) : (
         <p className={styles.waiting}>
+          <span className={styles.dots} aria-hidden="true">
+            <span />
+            <span />
+            <span />
+          </span>
           En attente de <strong>{host?.name ?? "l'hôte"}</strong> {waiting}
         </p>
       )}

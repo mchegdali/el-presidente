@@ -2,7 +2,6 @@
 
 import { useViewModelInstanceTrigger } from '@rive-app/react-canvas';
 import { useEffect } from 'react';
-import styles from './Rive.module.css';
 import { RiveStage } from './RiveStage';
 import { useRiveArtboard } from './use-rive-artboard';
 
@@ -16,11 +15,5 @@ export default function RiveConfetti({ burst, className }: { burst: number; clas
   useEffect(() => {
     if (ready && burst > 0) trigger();
   }, [ready, burst, trigger]);
-  return (
-    <RiveStage
-      ready={ready}
-      RiveComponent={RiveComponent}
-      className={[styles.overlay, className].filter(Boolean).join(' ')}
-    />
-  );
+  return <RiveStage overlay ready={ready} RiveComponent={RiveComponent} className={className} />;
 }

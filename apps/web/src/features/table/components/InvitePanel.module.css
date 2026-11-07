@@ -1,40 +1,189 @@
 @layer components {
-  .code {
+  /* Un billet : partie principale et talon (le QR), séparés par une ligne perforée. */
+  .ticket {
+    position: relative;
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    flex-wrap: wrap;
+    container: ticket / inline-size;
+    background: var(--crema);
+    color: var(--cafe);
+    border: 3px solid var(--cafe);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-2);
+    overflow: hidden;
+    --muted: rgb(43 26 18 / 0.65);
 
-    & strong {
-      font-family: var(--font-slab);
-      font-size: 2.6rem;
-      letter-spacing: 0.18em;
-      color: var(--rosa);
+    /* Bande de papel picado en haut du billet. */
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0 0 auto;
+      block-size: 8px;
+      background: repeating-linear-gradient(
+        90deg,
+        var(--rosa) 0 18px,
+        var(--amarillo) 18px 36px,
+        var(--turquesa) 36px 54px,
+        var(--naranja) 54px 72px
+      );
     }
   }
 
-  .url {
+  .main {
+    flex: 1 1 260px;
+    padding: var(--s-5) var(--s-4) var(--s-4);
     text-align: center;
-    font-size: 0.85rem;
+  }
+
+  .kicker {
+    margin: 0 0 var(--s-2);
+    font-size: var(--fs-lg);
+    color: var(--rosa-dark);
+  }
+
+  .code {
+    display: inline-flex;
+    gap: 6px;
+    padding: 4px;
+    border: 0;
+    background: none;
+    cursor: copy;
+    border-radius: 12px;
+  }
+
+  .tile {
+    display: grid;
+    place-items: center;
+    inline-size: clamp(40px, 11vw, 52px);
+    aspect-ratio: 4 / 5;
+    background: #fff;
+    border: 2px solid var(--cafe);
+    border-radius: 10px;
+    box-shadow: var(--shadow-1);
+    font-family: var(--font-slab);
+    font-size: clamp(1.6rem, 6vw, 2.1rem);
+    color: var(--rosa);
+    animation: flipIn var(--dur-slow) var(--ease-spring) both;
+    transition: transform var(--dur-fast) var(--ease-spring);
+  }
+
+  .code:hover .tile {
+    transform: translateY(-3px);
+  }
+
+  .code:active .tile {
+    transform: translateY(1px);
+  }
+
+  .hint {
+    margin: var(--s-1) 0 0;
+    font-size: var(--fs-sm);
+    font-weight: 700;
+    color: var(--muted);
+    min-block-size: 1.3em;
+  }
+
+  .url {
+    font-size: 0.8rem;
     word-break: break-all;
-    margin: 4px 0 12px;
-    opacity: 0.7;
+    margin: var(--s-1) 0 var(--s-3);
+    opacity: 0.6;
   }
 
   .actions {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 8px;
+    gap: var(--s-2);
+  }
+
+  /* Talon sous le billet quand la place manque, à côté (ligne perforée verticale) sinon. */
+  .stub {
+    flex: 1 1 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--s-2);
+    padding: var(--s-4);
+    border-block-start: 3px dashed rgb(43 26 18 / 0.3);
+    background: #f6e7c6;
+    animation: rise var(--dur-med) var(--ease-out);
+
+    @container ticket (width >= 620px) {
+      flex: 0 0 240px;
+      border-block-start: 0;
+      border-inline-start: 3px dashed rgb(43 26 18 / 0.3);
+    }
   }
 
   .qr {
-    inline-size: 200px;
-    margin: 14px auto 0;
+    position: relative;
+    inline-size: 180px;
+    aspect-ratio: 1;
+    padding: 8px;
+    background: var(--crema);
+    border: 3px solid var(--cafe);
+    border-radius: 12px;
+    box-shadow: var(--shadow-1);
+  }
 
-    & svg {
-      display: block;
-      inline-size: 100%;
-      block-size: auto;
-    }
+  .qrCode svg {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  /* Le sombrero au centre du QR (correction d'erreur H : jusqu'à 30 % masqués). */
+  .qrLogo {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    translate: -50% -50%;
+    display: grid;
+    place-items: center;
+    inline-size: 52px;
+    block-size: 52px;
+    border-radius: 50%;
+    background: var(--crema);
+    border: 2px solid var(--cafe);
+  }
+
+  .qrWait {
+    display: block;
+    inline-size: 100%;
+    block-size: 100%;
+    border-radius: 6px;
+    background: rgb(43 26 18 / 0.08);
+    animation: pulse 1s ease-in-out infinite alternate;
+  }
+
+  .scan {
+    margin: 0;
+    font-weight: 800;
+    font-size: var(--fs-sm);
+  }
+}
+
+@keyframes flipIn {
+  from {
+    opacity: 0;
+    transform: rotateX(90deg);
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
   }
 }

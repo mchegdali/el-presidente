@@ -11,13 +11,17 @@ type Props = {
   className?: string;
   style?: CSSProperties;
   onPointerDown?: () => void;
+  /** Posé sur tout son parent positionné (annonces, confettis), sans capter les clics. */
+  overlay?: boolean;
 };
 
 /** Boîte commune : canevas Rive décoratif (masqué aux lecteurs d'écran) et son repli. */
-export function RiveStage({ ready, RiveComponent, fallback, className, style, onPointerDown }: Props) {
+export function RiveStage({ ready, RiveComponent, fallback, className, style, onPointerDown, overlay }: Props) {
   return (
     <div
-      className={[styles.stage, onPointerDown && styles.tap, className].filter(Boolean).join(' ')}
+      className={[styles.stage, overlay && styles.overlay, onPointerDown && styles.tap, className]
+        .filter(Boolean)
+        .join(' ')}
       style={style}
       onPointerDown={onPointerDown}
       aria-hidden="true"

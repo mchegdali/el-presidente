@@ -12,12 +12,15 @@ export function StatusLine({
   myPlayer,
   nameOf,
   clock,
+  ring = false,
 }: {
   game: Game;
   me: number;
   myPlayer: PlayerSnapshot | undefined;
   nameOf: (seat: number) => string;
   clock: Clock | null;
+  /** Le chrono circulaire (Rive) montre déjà les secondes : le texte reste pour les lecteurs d'écran. */
+  ring?: boolean;
 }) {
   const role = myPlayer?.role ? ROLE_INFO[myPlayer.role] : null;
   const forced = forcedRankOf(game.trick, game.trickSize);
@@ -50,7 +53,11 @@ export function StatusLine({
       </span>
       <span className={styles.text}>{text}</span>
       {clock && (
-        <span className={clock.seconds <= 10 ? `${styles.clock} ${styles.clockUrgent}` : styles.clock}>
+        <span
+          className={
+            ring ? 'visually-hidden' : clock.seconds <= 10 ? `${styles.clock} ${styles.clockUrgent}` : styles.clock
+          }
+        >
           ⏱ {clock.seconds} s
         </span>
       )}

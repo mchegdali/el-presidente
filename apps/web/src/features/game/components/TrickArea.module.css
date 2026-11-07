@@ -43,9 +43,11 @@
     }
   }
 
+  /* Pli remporté : il glisse un peu vers le haut et s'efface, place au suivant. */
   .faded {
     opacity: 0.55;
     filter: saturate(0.7);
+    animation: sweep var(--dur-slow) var(--ease-out) 250ms both;
   }
 
   .play {
@@ -58,7 +60,15 @@
   }
 
   .top {
-    animation: drop 0.28s ease-out;
+    animation: drop 0.42s var(--ease-spring);
+  }
+
+  .fromMe {
+    --from: 0 90px;
+  }
+
+  .fromThem {
+    --from: 0 -70px;
   }
 
   .cards {
@@ -83,7 +93,9 @@
 
   .who {
     margin-block-start: 4px;
-    background: var(--cafe);
+    background: var(--seat, var(--cafe));
+    border: 2px solid var(--cafe);
+    text-shadow: 0 1px 0 rgb(0 0 0 / 0.35);
     border-radius: 999px;
     padding: 1px 10px;
     font-size: 0.8rem;
@@ -95,12 +107,30 @@
 @keyframes drop {
   from {
     opacity: 0;
-    translate: 0 -30px;
-    scale: 1.15;
+    translate: var(--from, 0 -30px);
+    scale: 1.2;
+    rotate: -8deg;
+  }
+  60% {
+    opacity: 1;
   }
   to {
     opacity: 1;
     translate: 0 0;
     scale: 1;
+    rotate: 0deg;
+  }
+}
+
+@keyframes sweep {
+  from {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+  to {
+    opacity: 0.55;
+    filter: saturate(0.7);
+    transform: translateY(-10px) scale(0.94);
   }
 }

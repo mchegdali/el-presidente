@@ -1,5 +1,5 @@
-import Link from 'next/link';
 import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Footer } from '@/components/ui/Footer/Footer';
 import { Page } from '@/components/ui/Page/Page';
 import { Hero } from '@/features/home/Hero';
 import { HomeForms } from '@/features/home/HomeForms';
@@ -14,11 +14,7 @@ export default function Home() {
         <Hero />
         <HomeForms />
         <Rules />
-        <p style={{ textAlign: 'center', margin: '18px 0' }}>
-          <Link href="/cartes">Voir toutes les cartes</Link>
-          {' · '}
-          <Link href="/confidentialite">Confidentialité</Link>
-        </p>
+        <Footer />
       </Page>
     </>
   );

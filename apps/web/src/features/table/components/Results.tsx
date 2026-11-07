@@ -1,5 +1,7 @@
 'use client';
 
+import { RivePodium } from '@/components/rive';
+import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { PapelPicado } from '@/components/ui/Decor/Decor';
 import { Page } from '@/components/ui/Page/Page';
 import { Panel } from '@/components/ui/Panel/Panel';
@@ -31,6 +33,14 @@ export function Results() {
       <Page className={styles.results}>
         <TopBar title={`Fin de la manche ${table.roundNo}`} />
         <h1 className={`${styles.resultsTitle} title-rye`}>¡Se acabó la ronda!</h1>
+        {ranking.length >= 3 && (
+          <RivePodium
+            className={styles.podiumStage}
+            first={ranking[0]!.player.name}
+            second={ranking[1]!.player.name}
+            last={ranking.at(-1)!.player.name}
+          />
+        )}
 
         <ol className={styles.podium}>
           {ranking.map(({ player, position }) => {
@@ -38,6 +48,7 @@ export function Results() {
             return (
               <li key={player.id} className={`${styles.row} ${styles[player.role ?? 'neutral']}`}>
                 <span className={styles.pos}>{ordinal(position)}</span>
+                <Avatar name={player.name} seat={player.seat} size="sm" className={styles.rowAvatar} />
                 <span className={styles.icon} aria-hidden="true">
                   {role.icon}
                 </span>
@@ -60,7 +71,7 @@ export function Results() {
           </p>
         )}
 
-        <StartRound label="¡Otra ronda! Rejouer" waiting="pour relancer une manche…">
+        <StartRound sticky label="¡Otra ronda! Rejouer" waiting="pour relancer une manche…">
           <p className="muted small">
             Au début de la manche, le Trou-du-cul donne ses 2 meilleures cartes au Président, qui lui en rend 2 de son
             choix.

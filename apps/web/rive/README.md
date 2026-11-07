@@ -3,14 +3,14 @@
 Les grands moments du jeu sont des plans de travail d'un seul fichier Rive,
 `public/rive/presidente.riv` :
 
-| Plan de travail | Où                                              | Modèle de vue                                                                           |
-| --------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------- |
-| `Hero`          | logo de l'accueil                               | `poke` (trigger), `calm`                                                                |
-| `Loader`        | attentes (connexion, reconnexion)               | `calm`                                                                                  |
-| `Announce`      | annonces sur le tapis (¡Corte!, 2, Président…)  | `title`, `text`, `accent` (couleur), `big`, `play` (trigger), `calm` ; événement `done` |
-| `TurnRing`      | chrono du tour                                  | `fraction` (1 → 0), `seconds`, `urgent`, `ping` (trigger), `calm`                       |
-| `Podium`        | fin de manche                                   | `first`, `second`, `last`, `play` (trigger), `calm`                                     |
-| `Confetti`      | petites fêtes (lien copié, arrivée d'un joueur) | `burst` (trigger), `calm`                                                               |
+| Plan de travail | Où                                              | Modèle de vue                                                                                                            |
+| --------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `Hero`          | logo de l'accueil                               | `poke` (trigger), `calm`                                                                                                 |
+| `Loader`        | attentes (connexion, reconnexion)               | `calm`                                                                                                                   |
+| `Announce`      | annonces sur le tapis (¡Corte!, 2, Président…)  | `title`, `text`, `accent` (couleur), `big`, `play` (trigger), `done` (trigger déclenché par le fichier à la fin), `calm` |
+| `TurnRing`      | chrono du tour                                  | `fraction` (1 → 0), `seconds`, `urgent`, `ping` (trigger), `calm`                                                        |
+| `Podium`        | fin de manche                                   | `first`, `second`, `last`, `play` (trigger), `calm`                                                                      |
+| `Confetti`      | petites fêtes (lien copié, arrivée d'un joueur) | `burst` (trigger), `calm`                                                                                                |
 
 `calm` est réglé par l'application selon `prefers-reduced-motion` : les animations se
 réduisent à un fondu.

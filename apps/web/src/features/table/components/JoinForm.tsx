@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { useActionState } from 'react';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
+import { RiveHero } from '@/components/rive';
+import { Avatar } from '@/components/ui/Avatar/Avatar';
 import { Logo, PapelPicado } from '@/components/ui/Decor/Decor';
 import { Field } from '@/components/ui/Field/Field';
 import { Page } from '@/components/ui/Page/Page';
@@ -29,12 +31,21 @@ export function JoinForm({ table, actions }: { table: TableSnapshot; actions: Ta
       <PapelPicado />
       <Page centered>
         <Panel as="form" narrow className={styles.join} action={join}>
-          <Logo size={80} />
+          <RiveHero className={styles.logo} fallback={<Logo size={90} />} />
           <h1 className="title-rye">¡Bienvenido!</h1>
-          <p>
-            Table <strong className="code">{table.code}</strong>
-            {table.players.length > 0 && <> — avec {table.players.map((p) => p.name).join(', ')}</>}
+          <p className={styles.invite}>
+            On vous attend à la table <strong className={`code ${styles.code}`}>{table.code}</strong>
           </p>
+          {table.players.length > 0 && (
+            <div className={styles.guests}>
+              <span className={styles.avatars} aria-hidden="true">
+                {table.players.map((p) => (
+                  <Avatar key={p.id} name={p.name} seat={p.seat} size="sm" crown={p.seat === table.hostSeat} />
+                ))}
+              </span>
+              <span>{table.players.map((p) => p.name).join(', ')}</span>
+            </div>
+          )}
           {inRound && (
             <Alert tone="notice">Une manche est en cours : vous pourrez entrer dès qu&apos;elle sera terminée.</Alert>
           )}

@@ -1,14 +1,6 @@
 'use client';
 
-import {
-  Alignment,
-  EventType,
-  Fit,
-  Layout,
-  type RiveEventPayload,
-  useRive,
-  useViewModelInstanceBoolean,
-} from '@rive-app/react-canvas';
+import { Alignment, Fit, Layout, useRive, useViewModelInstanceBoolean } from '@rive-app/react-canvas';
 import { useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import { loadRiveBytes } from './runtime';
 
@@ -28,18 +20,14 @@ export function useReducedMotion() {
   );
 }
 
-type Options = {
-  fit?: Fit;
-  /** Événements Rive reçus (par nom), par exemple `done` à la fin d'une annonce. */
-  onEvent?: (name: string) => void;
-};
+type Options = { fit?: Fit };
 
 /**
  * Un plan de travail du fichier, avec sa machine à états et son modèle de vue par défaut.
  * `ready` reste faux tant que le fichier n'est pas chargé : l'appelant affiche alors son
  * repli (SVG ou CSS), et le garde si Rive ne se charge pas.
  */
-export function useRiveArtboard(artboard: string, { fit = Fit.Contain, onEvent }: Options = {}) {
+export function useRiveArtboard(artboard: string, { fit = Fit.Contain }: Options = {}) {
   const [buffer, setBuffer] = useState<ArrayBuffer | null>(null);
   const [failed, setFailed] = useState(false);
 
@@ -60,7 +48,7 @@ export function useRiveArtboard(artboard: string, { fit = Fit.Contain, onEvent }
       ? {
           buffer,
           artboard,
-          stateMachines: 'State Machine',
+          stateMachine: 'State Machine',
           autoplay: true,
           autoBind: true,
           layout,
@@ -76,16 +64,6 @@ export function useRiveArtboard(artboard: string, { fit = Fit.Contain, onEvent }
   useEffect(() => {
     if (vmi) setCalm(reduced);
   }, [vmi, reduced, setCalm]);
-
-  useEffect(() => {
-    if (!rive || !onEvent) return;
-    const cb = (e: { data?: unknown }) => {
-      const name = (e.data as RiveEventPayload | undefined)?.name;
-      if (name) onEvent(name);
-    };
-    rive.on(EventType.RiveEvent, cb);
-    return () => rive.off(EventType.RiveEvent, cb);
-  }, [rive, onEvent]);
 
   return { rive, vmi, RiveComponent, ready: vmi !== null && !failed, failed };
 }

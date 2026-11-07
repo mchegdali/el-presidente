@@ -18,7 +18,17 @@
     justify-content: center;
   }
 
+  .loadingBox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--s-2);
+    min-block-size: 200px;
+    justify-content: flex-end;
+  }
+
   .loading {
+    margin: 0;
     font-size: 1.4rem;
     animation: pulse 1.2s ease-in-out infinite alternate;
   }

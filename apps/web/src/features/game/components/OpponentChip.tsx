@@ -1,6 +1,8 @@
 import type { GameView as Game } from '@el-presidente/game';
 import type { PlayerSnapshot } from '@el-presidente/game/protocol';
+import { type CSSProperties, useEffect, useState } from 'react';
 import { EmoteBubble } from '../../emotes/Emotes';
+import { seatColor } from '../../table/seat-color';
 import { exitPosition, isBurned, ordinal } from '../cards';
 import { ROLE_INFO } from '../roles';
 import type { Clock } from '../use-countdown';
@@ -15,9 +17,11 @@ type Props = {
   dim: boolean;
   clock: Clock | null;
   now: number;
+  /** Dernier message de chat de ce joueur, montré quelques secondes en bulle. */
+  said?: { id: number | string; body: string };
 };
 
-export function OpponentChip({ player, game, isMe, acting, dim, clock, now }: Props) {
+export function OpponentChip({ player, game, isMe, acting, dim, clock, now, said }: Props) {
   const position = exitPosition(game, player.seat);
   const burned = isBurned(game, player.seat);
   const lastAction = game.trick.findLast((t) => t.p === player.seat);
@@ -34,8 +38,13 @@ export function OpponentChip({ player, game, isMe, acting, dim, clock, now }: Pr
     .filter(Boolean)
     .join(' ');
   return (
-    <div className={classes} aria-current={acting ? 'true' : undefined}>
+    <div
+      className={classes}
+      aria-current={acting ? 'true' : undefined}
+      style={{ '--seat': seatColor(player.seat) } as CSSProperties}
+    >
       <EmoteBubble emote={player.emote} at={player.emoteAt} now={now} />
+      {said && <ChatBubble key={said.id} body={said.body} />}
       <div className={styles.name}>
         {role && (
           <span className={styles.role} title={role.fr}>
@@ -56,7 +65,11 @@ export function OpponentChip({ player, game, isMe, acting, dim, clock, now }: Pr
           </span>
         ) : (
           <span className={styles.cards} title={`${cards} cartes`}>
-            <span className={styles.back} aria-hidden="true" />×{cards}
+            <span className={styles.back} aria-hidden="true" />
+            {/* Le compte « saute » quand il baisse. */}
+            <span key={cards} className={styles.count}>
+              ×{cards}
+            </span>
           </span>
         )}
         {acting && (
@@ -70,5 +83,20 @@ export function OpponentChip({ player, game, isMe, acting, dim, clock, now }: Pr
         </span>
       )}
     </div>
+  );
+}
+
+/** Bulle de chat au-dessus du joueur, 4 secondes : on suit la conversation sans ouvrir le chat. */
+function ChatBubble({ body }: { body: string }) {
+  const [shown, setShown] = useState(true);
+  useEffect(() => {
+    const t = setTimeout(() => setShown(false), 4000);
+    return () => clearTimeout(t);
+  }, []);
+  if (!shown) return null;
+  return (
+    <span className={styles.said} aria-hidden="true">
+      {body.length > 60 ? `${body.slice(0, 57)}…` : body}
+    </span>
   );
 }

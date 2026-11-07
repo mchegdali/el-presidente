@@ -4,29 +4,42 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    margin: 8px 0 24px;
+    margin: var(--s-2) 0 var(--s-5);
+  }
+
+  .logo {
+    inline-size: min(300px, 78vw);
+    margin-block-end: calc(-1 * var(--s-4));
   }
 
   .title {
-    font-size: clamp(2.6rem, 11vw, 4.6rem);
-    margin: 6px 0 0;
+    font-size: var(--fs-hero);
+    margin: 0;
     color: var(--amarillo);
     text-shadow:
       3px 3px 0 var(--rosa),
       6px 6px 0 var(--cafe);
     line-height: 1.05;
+    animation: rise var(--dur-slow) var(--ease-out) both;
   }
 
   .tagline {
-    font-size: 1.1rem;
-    margin: 10px 0 0;
+    font-size: var(--fs-lg);
+    margin: var(--s-3) 0 0;
+    animation: rise var(--dur-slow) var(--ease-out) 80ms both;
   }
 
+  .andale {
+    font-family: var(--font-display);
+    color: var(--amarillo);
+  }
+
+  /* Éventail : les cartes sont distribuées l'une après l'autre, puis frémissent au survol. */
   .fan {
     position: relative;
     block-size: 150px;
     inline-size: 260px;
-    margin-block-start: 18px;
+    margin-block-start: var(--s-4);
   }
 
   .fanCard {
@@ -36,22 +49,64 @@
     inset-block-end: 0;
     translate: -50% 0;
     transform-origin: 50% 120%;
+    rotate: var(--rot);
+    animation: deal 520ms var(--ease-spring) calc(200ms + var(--i) * 90ms) both;
+    transition: translate var(--dur-fast) var(--ease-out);
+  }
+
+  .fan:hover .fanCard {
+    translate: -50% -8px;
   }
 
   .forms {
     display: grid;
-    gap: 18px;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    margin-block-end: 18px;
+    gap: var(--s-4);
+    grid-template-columns: 1fr;
+    margin-block-end: var(--s-4);
+
+    @media (width >= 760px) {
+      grid-template-columns: 3fr 2fr;
+      align-items: start;
+    }
   }
 
   .form {
     display: flex;
     flex-direction: column;
+    gap: var(--s-3);
 
-    & > button:last-child {
-      margin-block-start: auto;
+    & :is(h2, p) {
+      margin: 0;
     }
+  }
+
+  /* Le panneau principal porte un liseré doré et une ombre plus haute. */
+  .primary {
+    border-color: var(--cafe);
+    box-shadow:
+      0 0 0 4px var(--amarillo),
+      var(--shadow-3);
+
+    & h2 {
+      font-size: var(--fs-xl);
+    }
+  }
+
+  .step {
+    position: absolute;
+    inset-block-start: -18px;
+    inset-inline-end: 18px;
+    font-size: 2rem;
+    rotate: 12deg;
+    filter: drop-shadow(0 3px 0 rgb(0 0 0 / 0.3));
+  }
+
+  .join {
+    background: #f6e7c6;
+  }
+
+  .pending {
+    animation: pulse 1s ease-in-out infinite alternate;
   }
 
   .account {
@@ -66,9 +121,28 @@
     cursor: pointer;
     padding: 0;
   }
+}
 
-  .footer {
-    text-align: center;
-    margin: 18px 0;
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes deal {
+  from {
+    opacity: 0;
+    rotate: 0deg;
+    translate: -50% 60px;
+  }
+}
+
+@keyframes pulse {
+  from {
+    opacity: 0.4;
+  }
+  to {
+    opacity: 1;
   }
 }

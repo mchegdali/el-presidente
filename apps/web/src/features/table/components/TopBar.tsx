@@ -1,7 +1,11 @@
 'use client';
 
 import { useRouter } from 'next/navigation';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { RiveLoader } from '@/components/rive';
+import { Avatar } from '@/components/ui/Avatar/Avatar';
+import { useConfirm } from '@/components/ui/Dialog/Dialog';
+import { Toast } from '@/components/ui/Toast/Toast';
 import { authClient } from '@/lib/auth-client';
 import { KeepAccountButton } from '../../auth/SignIn';
 import { PushToggle } from '../../push/PushToggle';
@@ -11,27 +15,58 @@ import { TurnLimitSetting } from './TurnLimitSetting';
 import styles from './TopBar.module.css';
 
 export function TopBar({ title }: { title?: string }) {
-  const { table, conn, actions, isHost, inRound } = useTableContext();
+  const { table, me, conn, actions, isHost, inRound } = useTableContext();
   const router = useRouter();
   const [menu, setMenu] = useState(false);
+  const [confirm, dialog] = useConfirm();
   const guest = authClient.useSession().data?.user.isAnonymous === true;
+  const menuRef = useRef<HTMLDivElement>(null);
+  const myPlayer = table.players[me];
 
-  const cancelRound = () => {
+  // Le menu se ferme au clic à l'extérieur et avec Échap.
+  useEffect(() => {
+    if (!menu) return;
+    const onDown = (e: PointerEvent) => {
+      if (!menuRef.current?.contains(e.target as Node)) setMenu(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setMenu(false);
+    };
+    document.addEventListener('pointerdown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('pointerdown', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [menu]);
+
+  const cancelRound = async () => {
     setMenu(false);
-    if (window.confirm('Annuler la manche en cours pour tout le monde ?')) void actions.cancel();
+    const ok = await confirm({
+      title: 'Annuler la manche ?',
+      message: 'La manche en cours est annulée pour tout le monde ; chacun revient au salon.',
+      confirm: 'Annuler la manche',
+      cancel: 'Continuer à jouer',
+      danger: true,
+    });
+    if (ok) void actions.cancel();
   };
 
   const leave = async () => {
     setMenu(false);
-    const msg = inRound
-      ? 'Quitter la table ? La manche en cours sera annulée pour tout le monde.'
-      : 'Quitter la table ?';
-    if (!window.confirm(msg)) return;
-    if ((await actions.leave()).ok) router.push('/');
+    const ok = await confirm({
+      title: 'Quitter la table ?',
+      message: inRound ? 'La manche en cours sera annulée pour tout le monde.' : 'Vous pourrez revenir avec le lien.',
+      confirm: 'Quitter',
+      cancel: 'Rester',
+      danger: true,
+    });
+    if (ok && (await actions.leave()).ok) router.push('/');
   };
 
   return (
     <div className={styles.topbar}>
+      {!conn.live && <Toast icon={<RiveLoader size={30} />}>Reconnexion…</Toast>}
       <div className={styles.left}>
         <span className={`${styles.brand} title-rye`}>El Presidente</span>
         {title && <span className={styles.title}>{title}</span>}
@@ -41,12 +76,14 @@ export function TopBar({ title }: { title?: string }) {
           className={conn.live ? `${styles.live} ${styles.on}` : styles.live}
           title={conn.live ? 'Connecté en temps réel' : 'Reconnexion…'}
         >
+          <span className="visually-hidden">{conn.live ? 'En direct, table ' : 'Reconnexion, table '}</span>
           {table.code}
         </span>
-        <div className={styles.menu}>
+        {myPlayer && <Avatar name={myPlayer.name} seat={myPlayer.seat} size="sm" className={styles.me} />}
+        <div className={styles.menu} ref={menuRef}>
           <button
             type="button"
-            className={styles.toggle}
+            className={`${styles.toggle} ${menu ? styles.toggleOn : ''}`}
             onClick={() => setMenu((m) => !m)}
             aria-expanded={menu}
             aria-label="Menu"
@@ -63,18 +100,19 @@ export function TopBar({ title }: { title?: string }) {
                 </div>
               )}
               {isHost && inRound && (
-                <button type="button" role="menuitem" onClick={cancelRound}>
+                <button type="button" role="menuitem" onClick={() => void cancelRound()}>
                   Annuler la manche
                 </button>
               )}
               {guest && <KeepAccountButton />}
-              <button type="button" role="menuitem" onClick={leave}>
+              <button type="button" role="menuitem" onClick={() => void leave()}>
                 Quitter la table
               </button>
             </div>
           )}
         </div>
       </div>
+      {dialog}
     </div>
   );
 }

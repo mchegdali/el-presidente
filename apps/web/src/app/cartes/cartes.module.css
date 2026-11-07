@@ -1,10 +1,18 @@
 @layer components {
   .header {
-    margin-block-end: 16px;
+    margin-block: var(--s-4);
 
     & h1 {
-      font-size: 2.4rem;
-      margin: 8px 0 4px;
+      font-size: clamp(2.2rem, 9vw, 3.2rem);
+      margin: var(--s-2) 0 var(--s-1);
+      color: var(--amarillo);
+      text-shadow:
+        2px 2px 0 var(--rosa),
+        4px 4px 0 var(--cafe);
+    }
+
+    & p {
+      margin: 0;
     }
   }
 
@@ -12,16 +20,5 @@
     color: var(--crema);
     text-decoration: none;
     opacity: 0.8;
-  }
-
-  .row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin-block-end: 16px;
-  }
-
-  .card {
-    --card-w: 112px;
   }
 }
