@@ -18,6 +18,7 @@ import { kickPlayerRoute } from './features/tables/kick-player/route';
 import { leaveTableRoute } from './features/tables/leave-table/route';
 import { updateSettingsRoute } from './features/tables/update-settings/route';
 import { upgradeRoute } from './realtime/upgrade';
+import { originCheck } from './shared/origins';
 import type { Deps } from './shared/deps';
 import type { Env } from './shared/env';
 import { Forbidden, Unavailable } from './shared/errors';
@@ -40,7 +41,7 @@ export interface AppOptions {
 
 export function createApp(deps: Deps, auth: Auth, options: AppOptions) {
   const { env } = options;
-  const origins = [env.WEB_ORIGIN, env.API_ORIGIN];
+  const allowed = originCheck(env);
   const shedder = options.shedder ?? null;
 
   const base = new Hono<AppEnv>();
@@ -53,7 +54,7 @@ export function createApp(deps: Deps, auth: Auth, options: AppOptions) {
     .use(secureHeaders({ crossOriginResourcePolicy: 'same-site' }))
     .use(
       cors({
-        origin: env.WEB_ORIGIN,
+        origin: (origin) => (allowed(origin) ? origin : null),
         credentials: true,
         allowMethods: ['GET', 'POST', 'PATCH', 'DELETE'],
         allowHeaders: ['Content-Type'],
@@ -74,8 +75,7 @@ export function createApp(deps: Deps, auth: Auth, options: AppOptions) {
       // Requêtes qui modifient l'état : seulement depuis le site (protection CSRF).
       if (!SAFE.has(c.req.method)) {
         const origin = c.req.header('origin');
-        if (origin === undefined || !origins.includes(origin))
-          return fail(c, new Forbidden({ message: 'Origine refusée.' }));
+        if (!allowed(origin)) return fail(c, new Forbidden({ message: 'Origine refusée.' }));
         if (shedder?.shouldShed()) {
           metrics.shed++;
           return fail(c, new Unavailable({ message: 'Serveur saturé, réessayez dans un instant.', retryAfter: 2 }));
@@ -103,7 +103,7 @@ export function createApp(deps: Deps, auth: Auth, options: AppOptions) {
         .route('/', cancelRoundRoute(deps))
         .route('/', listMessagesRoute(deps))
         .route('/', reportMessageRoute(deps))
-        .route('/', upgradeRoute(deps, origins, shedder)),
+        .route('/', upgradeRoute(deps, allowed, shedder)),
     )
     .route('/push', pushRoutes(deps));
 

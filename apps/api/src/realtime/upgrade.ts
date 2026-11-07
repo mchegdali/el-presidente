@@ -10,11 +10,11 @@ import { metrics } from '../shared/metrics';
 import type { Shedder } from '../shared/shedding';
 import type { SocketContext } from './socket';
 
-export const upgradeRoute = (deps: Deps, allowedOrigins: readonly string[], shedder: Shedder | null) =>
+export const upgradeRoute = (deps: Deps, allowed: (origin: string | undefined) => boolean, shedder: Shedder | null) =>
   router().get('/:code/ws', async (c) => {
     if (c.req.header('upgrade')?.toLowerCase() !== 'websocket') return c.text('WebSocket attendu', 426);
     const origin = c.req.header('origin');
-    if (origin === undefined || !allowedOrigins.includes(origin)) {
+    if (!allowed(origin)) {
       return fail(c, new Forbidden({ message: 'Origine refusée.' }));
     }
     if (shedder?.shouldShed()) {

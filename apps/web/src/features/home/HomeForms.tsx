@@ -4,7 +4,7 @@ import { useRouter } from 'next/navigation';
 import { useActionState, useEffect, useSyncExternalStore } from 'react';
 import { Alert } from '@/components/ui/Alert/Alert';
 import { Button } from '@/components/ui/Button/Button';
-import { CodeInput } from '@/components/ui/CodeInput/CodeInput';
+import { CodeInput, normalizeCode } from '@/components/ui/CodeInput/CodeInput';
 import { Field } from '@/components/ui/Field/Field';
 import { Panel } from '@/components/ui/Panel/Panel';
 import { api, read } from '@/lib/api';
@@ -37,9 +37,7 @@ export function HomeForms() {
   }, null);
 
   const [joinError, join, joining] = useActionState(async (_prev: string | null, data: FormData) => {
-    const code = String(data.get('code') ?? '')
-      .trim()
-      .toUpperCase();
+    const code = normalizeCode(String(data.get('code') ?? ''));
     if (!CODE.test(code)) return 'Entrez le code de la table (5 caractères).';
     router.push(`/t/${code}`);
     return null;

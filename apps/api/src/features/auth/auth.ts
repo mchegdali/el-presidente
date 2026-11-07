@@ -4,6 +4,7 @@ import { betterAuth } from 'better-auth';
 import { drizzleAdapter } from 'better-auth/adapters/drizzle';
 import { anonymous, testUtils } from 'better-auth/plugins';
 import type { Env } from '../../shared/env';
+import { originCheck } from '../../shared/origins';
 
 export interface AuthHooks {
   /** Invité qui se connecte avec Google : ses données passent au compte Google. */
@@ -15,6 +16,7 @@ export const GUEST_NAME = 'Invité';
 
 export function createAuth(db: Database, env: Env, hooks: AuthHooks = {}) {
   const secure = env.API_ORIGIN.startsWith('https://');
+  const allowed = originCheck(env);
   return betterAuth({
     appName: 'El Presidente',
     baseURL: env.API_ORIGIN,
@@ -36,7 +38,11 @@ export function createAuth(db: Database, env: Env, hooks: AuthHooks = {}) {
         prompt: 'select_account',
       },
     },
-    trustedOrigins: [env.WEB_ORIGIN],
+    // Le site ; en développement, aussi le site ouvert depuis le réseau local (téléphone).
+    trustedOrigins: (request) => {
+      const origin = request?.headers.get('origin');
+      return allowed(origin) ? [env.WEB_ORIGIN, origin] : [env.WEB_ORIGIN];
+    },
     // En test seulement : une connexion sans Google qui passe par better-auth, pour éprouver le
     // rattachement d'un invité (le plugin `anonymous` réagit à toute connexion, Google compris).
     emailAndPassword: { enabled: env.NODE_ENV === 'test' },

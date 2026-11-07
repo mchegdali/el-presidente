@@ -2,6 +2,8 @@ import type { NextConfig } from 'next';
 
 const API = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000';
 const WS = API.replace(/^http/, 'ws');
+const DEV = process.env.NODE_ENV === 'development';
+const API_PORT = new URL(API).port || '80';
 
 // CSP : Next injecte des scripts en ligne (données RSC) dans des pages statiques, d'où
 // 'unsafe-inline' pour les scripts ; tout le reste est verrouillé (connexions limitées à
@@ -12,7 +14,8 @@ const csp = [
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' data: https://lh3.googleusercontent.com",
   "font-src 'self'",
-  `connect-src 'self' ${API} ${WS}`,
+  // En développement, l'API peut aussi être jointe par l'adresse du réseau local (téléphone).
+  `connect-src 'self' ${API} ${WS}${DEV ? ` http://*:${API_PORT} ws://*:${API_PORT}` : ''}`,
   "worker-src 'self'",
   "manifest-src 'self'",
   "frame-ancestors 'none'",
@@ -29,6 +32,8 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   // Pas de fichier AGENTS.md généré par `next dev`.
   agentRules: false,
+  // `next dev` ouvert depuis un téléphone du réseau local (rechargement à chaud compris).
+  allowedDevOrigins: ['192.168.*.*', '10.*.*.*', '172.*.*.*'],
   transpilePackages: ['@el-presidente/game'],
   async headers() {
     return [
