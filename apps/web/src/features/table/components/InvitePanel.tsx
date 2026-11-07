@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useState, useSyncExternalStore } from 'react';
-import { Button } from '@/components/Button/Button';
-import { Panel } from '@/components/Panel/Panel';
+import { Button } from '@/components/ui/Button/Button';
+import { Panel } from '@/components/ui/Panel/Panel';
 import styles from './InvitePanel.module.css';
 
 const noop = () => () => {};

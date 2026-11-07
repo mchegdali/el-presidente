@@ -1,6 +1,6 @@
 import Link from 'next/link';
-import { PapelPicado } from '@/components/Decor/Decor';
-import { Page } from '@/components/Page/Page';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Page } from '@/components/ui/Page/Page';
 import { Hero } from '@/features/home/Hero';
 import { HomeForms } from '@/features/home/HomeForms';
 import { Rules } from '@/features/rules/Rules';

@@ -1,7 +1,7 @@
 'use client';
 
 import { useLayoutEffect, useRef, useState } from 'react';
-import { PlayingCard } from '@/components/PlayingCard/PlayingCard';
+import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import styles from './Hand.module.css';
 
 type Props = {

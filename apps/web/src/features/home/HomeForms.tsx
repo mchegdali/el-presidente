@@ -2,10 +2,10 @@
 
 import { useRouter } from 'next/navigation';
 import { useActionState, useEffect, useSyncExternalStore } from 'react';
-import { Alert } from '@/components/Alert/Alert';
-import { Button } from '@/components/Button/Button';
-import { Field } from '@/components/Field/Field';
-import { Panel } from '@/components/Panel/Panel';
+import { Alert } from '@/components/ui/Alert/Alert';
+import { Button } from '@/components/ui/Button/Button';
+import { Field } from '@/components/ui/Field/Field';
+import { Panel } from '@/components/ui/Panel/Panel';
 import { api, read } from '@/lib/api';
 import { authClient } from '@/lib/auth-client';
 import { KeepAccountButton, SignInChoice } from '../auth/SignIn';

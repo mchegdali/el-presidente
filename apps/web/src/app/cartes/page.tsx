@@ -1,8 +1,8 @@
 import { RANKS } from '@el-presidente/game';
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Page } from '@/components/Page/Page';
-import { PlayingCard } from '@/components/PlayingCard/PlayingCard';
+import { Page } from '@/components/ui/Page/Page';
+import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import styles from './cartes.module.css';
 
 export const metadata: Metadata = { title: 'La baraja — El Presidente' };

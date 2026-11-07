@@ -1,7 +1,7 @@
 'use client';
 
-import { Panel } from '@/components/Panel/Panel';
-import { Tag } from '@/components/Tag/Tag';
+import { Panel } from '@/components/ui/Panel/Panel';
+import { Tag } from '@/components/ui/Tag/Tag';
 import { ROLE_INFO } from '../../game/roles';
 import { useTableContext } from '../context';
 import styles from './PlayersPanel.module.css';

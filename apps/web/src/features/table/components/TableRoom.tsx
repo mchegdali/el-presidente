@@ -1,7 +1,7 @@
 'use client';
 
-import { PapelPicado } from '@/components/Decor/Decor';
-import { Loading, Page } from '@/components/Page/Page';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Loading, Page } from '@/components/ui/Page/Page';
 import { useChat, useMentionBuzz } from '../../chat/use-chat';
 import { GameView } from '../../game/components/GameView';
 import { tableActions } from '../actions';

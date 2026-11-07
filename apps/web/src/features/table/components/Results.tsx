@@ -1,8 +1,8 @@
 'use client';
 
-import { PapelPicado } from '@/components/Decor/Decor';
-import { Page } from '@/components/Page/Page';
-import { Panel } from '@/components/Panel/Panel';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Page } from '@/components/ui/Page/Page';
+import { Panel } from '@/components/ui/Panel/Panel';
 import { Chat } from '../../chat/Chat';
 import { ordinal } from '../../game/cards';
 import { ROLE_INFO } from '../../game/roles';

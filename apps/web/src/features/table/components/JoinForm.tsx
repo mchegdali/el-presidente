@@ -3,12 +3,12 @@
 import type { TableSnapshot } from '@el-presidente/game/protocol';
 import Link from 'next/link';
 import { useActionState } from 'react';
-import { Alert } from '@/components/Alert/Alert';
-import { Button } from '@/components/Button/Button';
-import { Logo, PapelPicado } from '@/components/Decor/Decor';
-import { Field } from '@/components/Field/Field';
-import { Page } from '@/components/Page/Page';
-import { Panel } from '@/components/Panel/Panel';
+import { Alert } from '@/components/ui/Alert/Alert';
+import { Button } from '@/components/ui/Button/Button';
+import { Logo, PapelPicado } from '@/components/ui/Decor/Decor';
+import { Field } from '@/components/ui/Field/Field';
+import { Page } from '@/components/ui/Page/Page';
+import { Panel } from '@/components/ui/Panel/Panel';
 import { authClient } from '@/lib/auth-client';
 import { SignInChoice } from '../../auth/SignIn';
 import type { TableActions } from '../actions';

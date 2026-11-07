@@ -1,7 +1,7 @@
 'use client';
 
 import { useActionState } from 'react';
-import { Select } from '@/components/Field/Field';
+import { Select } from '@/components/ui/Field/Field';
 import { useTableContext } from '../context';
 import styles from './TurnLimitSetting.module.css';
 

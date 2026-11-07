@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Page } from '@/components/Page/Page';
+import { Page } from '@/components/ui/Page/Page';
 import styles from './confidentialite.module.css';
 
 export const metadata: Metadata = { title: 'Confidentialité — El Presidente' };

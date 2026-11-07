@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { PapelPicado } from '@/components/Decor/Decor';
-import { Loading, Page } from '@/components/Page/Page';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Loading, Page } from '@/components/ui/Page/Page';
 import { TableRoom } from '@/features/table/components/TableRoom';
 import { earlySocketScript } from '@/features/table/connection/early-socket';
 import { API_WS_URL } from '@/lib/config';

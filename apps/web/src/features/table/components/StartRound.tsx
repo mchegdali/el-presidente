@@ -1,8 +1,8 @@
 'use client';
 
 import { useActionState, type ReactNode } from 'react';
-import { Alert } from '@/components/Alert/Alert';
-import { Button } from '@/components/Button/Button';
+import { Alert } from '@/components/ui/Alert/Alert';
+import { Button } from '@/components/ui/Button/Button';
 import { useTableContext } from '../context';
 import styles from './Room.module.css';
 

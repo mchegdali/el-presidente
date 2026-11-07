@@ -1,7 +1,7 @@
 import type { GameView as Game } from '@el-presidente/game';
 import type { ReactNode } from 'react';
-import { Panel } from '@/components/Panel/Panel';
-import { PlayingCard } from '@/components/PlayingCard/PlayingCard';
+import { Panel } from '@/components/ui/Panel/Panel';
+import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import { sortCards } from '../cards';
 import styles from './ExchangePanel.module.css';
 

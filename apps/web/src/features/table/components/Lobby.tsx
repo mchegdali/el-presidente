@@ -1,9 +1,9 @@
 'use client';
 
-import { Alert } from '@/components/Alert/Alert';
-import { PapelPicado } from '@/components/Decor/Decor';
-import { Page } from '@/components/Page/Page';
-import { Panel } from '@/components/Panel/Panel';
+import { Alert } from '@/components/ui/Alert/Alert';
+import { PapelPicado } from '@/components/ui/Decor/Decor';
+import { Page } from '@/components/ui/Page/Page';
+import { Panel } from '@/components/ui/Panel/Panel';
 import { Chat } from '../../chat/Chat';
 import { PushToggle } from '../../push/PushToggle';
 import { Rules } from '../../rules/Rules';

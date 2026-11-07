@@ -1,5 +1,5 @@
-import { Logo } from '@/components/Decor/Decor';
-import { PlayingCard } from '@/components/PlayingCard/PlayingCard';
+import { Logo } from '@/components/ui/Decor/Decor';
+import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import styles from './Home.module.css';
 
 export function Hero() {

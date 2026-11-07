@@ -1,8 +1,8 @@
 'use client';
 
 import { useEffect, useState, useTransition } from 'react';
-import { Alert } from '@/components/Alert/Alert';
-import { Button } from '@/components/Button/Button';
+import { Alert } from '@/components/ui/Alert/Alert';
+import { Button } from '@/components/ui/Button/Button';
 import { enablePush, pushStatus, type PushStatus } from './push-client';
 import styles from './PushToggle.module.css';
 

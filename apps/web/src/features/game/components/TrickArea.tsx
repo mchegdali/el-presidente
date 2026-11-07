@@ -1,5 +1,5 @@
 import type { GameView as Game, TrickEntryView } from '@el-presidente/game';
-import { PlayingCard } from '@/components/PlayingCard/PlayingCard';
+import { PlayingCard } from '@/components/ui/PlayingCard/PlayingCard';
 import { FORMAT_LABELS, forcedRankOf, rankLabel } from '../cards';
 import styles from './TrickArea.module.css';
 

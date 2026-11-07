@@ -3,7 +3,7 @@ import '@fontsource/alfa-slab-one/latin-400.css';
 import '../styles/globals.css';
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
-import CardDefs from '@/components/PlayingCard/CardDefs';
+import CardDefs from '@/components/ui/PlayingCard/CardDefs';
 import { API_URL } from '@/lib/config';
 import { Providers } from '@/lib/query-client';
 
