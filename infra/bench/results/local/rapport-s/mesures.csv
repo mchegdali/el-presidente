@@ -1,0 +1,121 @@
+question;scénario;point;config;vm;bloc;essai;état;raisons;mesure;valeur
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;fanoutP50;0.3445
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;fanoutP99;0.5775
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;ackP50;0.3105
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;fanoutP50;0.3165
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;fanoutP99;0.5935
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;ackP50;0.2765
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;fanoutP50;0.207
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;fanoutP99;0.2965
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;ackP50;0.171
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;fanoutP50;0.174
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;fanoutP99;0.2625
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;ackP50;0.148
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;fanoutP50;0.3425
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;fanoutP99;0.4985
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;ackP50;0.3465
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;fanoutP50;0.3085
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;fanoutP99;0.4545
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;ackP50;0.243
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;fanoutP50;0.3865
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;fanoutP99;0.4765
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;ackP50;0.3205
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;fanoutP50;0.3625
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;fanoutP99;0.5615
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;ackP50;0.2865
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;fanoutP50;0.3365
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;fanoutP99;0.4365
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;ackP50;0.3405
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;fanoutP50;0.3125
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;fanoutP99;0.3925
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;ackP50;0.236
+Q2;stair;{"tables":100,"rate":600};direct;local;1;1;mesure;sonde : boucle d'événements p99 1.252 ms;fanoutP50;0.301
+Q2;stair;{"tables":100,"rate":600};direct;local;1;1;mesure;sonde : boucle d'événements p99 1.252 ms;fanoutP99;0.666
+Q2;stair;{"tables":100,"rate":600};direct;local;1;1;mesure;sonde : boucle d'événements p99 1.252 ms;ackP50;0.269
+Q2;stair;{"tables":500,"rate":600};direct;local;1;1;valide;;fanoutP50;0.397
+Q2;stair;{"tables":500,"rate":600};direct;local;1;1;valide;;fanoutP99;0.79
+Q2;stair;{"tables":500,"rate":600};direct;local;1;1;valide;;ackP50;0.279
+Q2;stair;{"tables":1000,"rate":600};direct;local;1;1;valide;;fanoutP50;0.263
+Q2;stair;{"tables":1000,"rate":600};direct;local;1;1;valide;;fanoutP99;0.371
+Q2;stair;{"tables":1000,"rate":600};direct;local;1;1;valide;;ackP50;0.242
+Q2;stair;{"tables":1500,"rate":600};direct;local;1;1;valide;;fanoutP50;0.271
+Q2;stair;{"tables":1500,"rate":600};direct;local;1;1;valide;;fanoutP99;0.407
+Q2;stair;{"tables":1500,"rate":600};direct;local;1;1;valide;;ackP50;0.252
+Q2;stair;{"tables":100,"rate":600};pingora-http;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;fanoutP50;0.546
+Q2;stair;{"tables":100,"rate":600};pingora-http;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;fanoutP99;1.324
+Q2;stair;{"tables":100,"rate":600};pingora-http;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;ackP50;0.538
+Q2;stair;{"tables":500,"rate":600};pingora-http;local;1;1;valide;;fanoutP50;0.574
+Q2;stair;{"tables":500,"rate":600};pingora-http;local;1;1;valide;;fanoutP99;1.676
+Q2;stair;{"tables":500,"rate":600};pingora-http;local;1;1;valide;;ackP50;0.542
+Q2;stair;{"tables":1000,"rate":600};pingora-http;local;1;1;valide;;fanoutP50;0.493
+Q2;stair;{"tables":1000,"rate":600};pingora-http;local;1;1;valide;;fanoutP99;0.934
+Q2;stair;{"tables":1000,"rate":600};pingora-http;local;1;1;valide;;ackP50;0.51
+Q2;stair;{"tables":1500,"rate":600};pingora-http;local;1;1;valide;;fanoutP50;0.457
+Q2;stair;{"tables":1500,"rate":600};pingora-http;local;1;1;valide;;fanoutP99;0.705
+Q2;stair;{"tables":1500,"rate":600};pingora-http;local;1;1;valide;;ackP50;0.461
+Q2;stair;{"tables":100,"rate":600};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.324 ms;fanoutP50;0.518
+Q2;stair;{"tables":100,"rate":600};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.324 ms;fanoutP99;0.942
+Q2;stair;{"tables":100,"rate":600};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.324 ms;ackP50;0.55
+Q2;stair;{"tables":500,"rate":600};caddy-prod;local;1;1;valide;;fanoutP50;0.479
+Q2;stair;{"tables":500,"rate":600};caddy-prod;local;1;1;valide;;fanoutP99;0.862
+Q2;stair;{"tables":500,"rate":600};caddy-prod;local;1;1;valide;;ackP50;0.489
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;fanoutP50;0.487
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;fanoutP99;1.196
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;ackP50;0.499
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;local;1;1;valide;;fanoutP50;0.518
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;local;1;1;valide;;fanoutP99;0.805
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;local;1;1;valide;;ackP50;0.455
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;fanoutP50;0.449
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;fanoutP99;1.196
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;ackP50;0.471
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;local;1;1;mesure;mise en place en retard / sonde : boucle d'événements p99 1.436 ms;fanoutP50;0.465
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;local;1;1;mesure;mise en place en retard / sonde : boucle d'événements p99 1.436 ms;fanoutP99;1.148
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;local;1;1;mesure;mise en place en retard / sonde : boucle d'événements p99 1.436 ms;ackP50;0.493
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;fanoutP50;0.461
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;fanoutP99;1.002
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;ackP50;0.491
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;local;1;1;valide;;fanoutP50;0.429
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;local;1;1;valide;;fanoutP99;0.95
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;local;1;1;valide;;ackP50;0.457
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;fanoutP50;0.443
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;fanoutP99;0.922
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;ackP50;0.473
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;local;1;1;mesure;mise en place en retard;fanoutP50;0.443
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;local;1;1;mesure;mise en place en retard;fanoutP99;0.902
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;local;1;1;mesure;mise en place en retard;ackP50;0.475
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;local;1;1;valide;;fanoutP50;0.435
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;local;1;1;valide;;fanoutP99;0.878
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;local;1;1;valide;;ackP50;0.459
+Q2;knee;{"tables":250,"rate":1000};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;fanoutP50;0.445
+Q2;knee;{"tables":250,"rate":1000};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;fanoutP99;0.694
+Q2;knee;{"tables":250,"rate":1000};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;ackP50;0.445
+Q2;knee;{"tables":250,"rate":1500};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.22 ms;fanoutP50;0.451
+Q2;knee;{"tables":250,"rate":1500};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.22 ms;fanoutP99;1.164
+Q2;knee;{"tables":250,"rate":1500};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.22 ms;ackP50;0.447
+Q2;knee;{"tables":250,"rate":2000};pingora-http;local;1;1;valide;;fanoutP50;0.421
+Q2;knee;{"tables":250,"rate":2000};pingora-http;local;1;1;valide;;fanoutP99;1.372
+Q2;knee;{"tables":250,"rate":2000};pingora-http;local;1;1;valide;;ackP50;0.425
+Q2;knee;{"tables":250,"rate":2300};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;fanoutP50;0.417
+Q2;knee;{"tables":250,"rate":2300};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;fanoutP99;0.946
+Q2;knee;{"tables":250,"rate":2300};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;ackP50;0.421
+Q2;knee;{"tables":250,"rate":2600};pingora-http;local;1;1;valide;;fanoutP50;0.429
+Q2;knee;{"tables":250,"rate":2600};pingora-http;local;1;1;valide;;fanoutP99;0.922
+Q2;knee;{"tables":250,"rate":2600};pingora-http;local;1;1;valide;;ackP50;0.433
+Q2;knee;{"tables":250,"rate":2900};pingora-http;local;1;1;valide;;fanoutP50;0.425
+Q2;knee;{"tables":250,"rate":2900};pingora-http;local;1;1;valide;;fanoutP99;0.838
+Q2;knee;{"tables":250,"rate":2900};pingora-http;local;1;1;valide;;ackP50;0.433
+Q2;knee;{"tables":250,"rate":3200};pingora-http;local;1;1;valide;;fanoutP50;0.421
+Q2;knee;{"tables":250,"rate":3200};pingora-http;local;1;1;valide;;fanoutP99;0.826
+Q2;knee;{"tables":250,"rate":3200};pingora-http;local;1;1;valide;;ackP50;0.429
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.188 ms;fanoutP50;0.491
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.188 ms;fanoutP99;0.962
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;local;1;1;mesure;sonde : boucle d'événements p99 1.188 ms;ackP50;0.495
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.26 ms;fanoutP50;0.479
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.26 ms;fanoutP99;0.942
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.26 ms;ackP50;0.514
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;local;1;1;valide;;tlsP50;0.8546455
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;local;1;1;valide;;tlsP99;1.0934347799999997
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;local;1;1;valide;;tlsP50;0.688324
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;local;1;1;valide;;tlsP99;0.94337
+Q2;storm;{"connections":2000,"windowS":2};direct;local;1;1;valide;;tlsP50;0
+Q2;storm;{"connections":2000,"windowS":2};direct;local;1;1;valide;;tlsP99;0

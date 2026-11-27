@@ -1,0 +1,5 @@
+# Pingora du banc (bench-pingora-http et bench-pingora-relay). Gabarit : remplacé par run.ts.
+# Témoin du 04/11 (688873b) : threads 2, work_stealing true (aussi la valeur par défaut).
+version: 1
+threads: 2
+work_stealing: true

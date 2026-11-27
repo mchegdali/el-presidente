@@ -1,0 +1,37 @@
+# HAProxy du banc. Gabarit : nombre de fils remplacé par run.ts (matrix.ts).
+# Réglages communs : TLS 1.3, X25519 puis P-256, AES-128-GCM en tête (ordre du serveur par
+# défaut), keep-alive vers l'API, pas de regroupement des petits envois, pas de journal,
+# X-Real-IP et X-Real-Port posés (valeurs du client écrasées).
+global
+    nbthread 2
+    maxconn 30000
+    ssl-default-bind-options ssl-min-ver TLSv1.3
+    ssl-default-bind-ciphersuites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256
+    ssl-default-bind-curves X25519:P-256
+    tune.bufsize 16384
+
+defaults
+    mode http
+    option http-keep-alive
+    option http-no-delay
+    http-reuse always
+    timeout connect 3s
+    timeout client 30s
+    timeout server 30s
+    timeout http-request 10s
+    timeout http-keep-alive 60s
+    # WebSocket établie : délai d'inactivité du tunnel (l'API envoie des pings).
+    timeout tunnel 1h
+    timeout client-fin 5s
+
+frontend public
+    bind :443 ssl crt /certs/bench.pem alpn h2,http/1.1 shards by-thread
+    backlog 4096
+    http-request set-header X-Real-IP %[src]
+    http-request set-header X-Real-Port %[src_port]
+    http-request del-header X-Forwarded-For
+    http-request deny status 404 if { path /metrics }
+    default_backend api
+
+backend api
+    server bun /run/presidente/api.sock maxconn 20000

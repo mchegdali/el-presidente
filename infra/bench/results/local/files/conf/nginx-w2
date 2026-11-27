@@ -1,0 +1,59 @@
+# nginx du banc. Gabarit : nombre de workers remplacé par run.ts (matrix.ts).
+# Réglages communs : TLS 1.3, X25519 puis P-256, AES-128-GCM en tête, ordre du serveur,
+# keep-alive vers l'API, réponses relayées au fil de l'eau, pas de journal d'accès,
+# X-Real-IP et X-Real-Port posés (valeurs du client écrasées).
+# Banc seulement : workers root pour ouvrir la socket de l'API, comme les autres proxys du banc.
+user root;
+worker_processes 2;
+worker_rlimit_nofile 65536;
+error_log stderr warn;
+pid /tmp/nginx.pid;
+
+events {
+    worker_connections 32768;
+}
+
+http {
+    access_log off;
+    server_tokens off;
+
+    upstream api {
+        server unix:/run/presidente/api.sock;
+        keepalive 64;
+    }
+
+    map $http_upgrade $connection_upgrade {
+        default upgrade;
+        ''      '';
+    }
+
+    server {
+        listen 443 ssl reuseport backlog=4096;
+        http2 on;
+        ssl_certificate     /certs/bench.crt;
+        ssl_certificate_key /certs/bench.key;
+        ssl_protocols TLSv1.3;
+        ssl_ecdh_curve X25519:prime256v1;
+        ssl_conf_command Ciphersuites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256;
+        ssl_prefer_server_ciphers on;
+
+        location = /metrics { return 404; }
+
+        location / {
+            proxy_pass http://api;
+            proxy_http_version 1.1;
+            proxy_set_header Upgrade $http_upgrade;
+            proxy_set_header Connection $connection_upgrade;
+            proxy_set_header Host $host;
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header X-Real-Port $remote_port;
+            proxy_set_header X-Forwarded-For "";
+            proxy_connect_timeout 3s;
+            # WebSocket inactive : l'API envoie un ping toutes les ~60 s (idleTimeout 120 s).
+            proxy_read_timeout 1h;
+            proxy_send_timeout 30s;
+            proxy_buffering off;
+            proxy_request_buffering off;
+        }
+    }
+}

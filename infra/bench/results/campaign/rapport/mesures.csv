@@ -1,0 +1,1296 @@
+question;scénario;point;config;vm;bloc;essai;état;raisons;mesure;valeur
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;1;1;valide;;fanoutP50;0.6335
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;1;1;valide;;fanoutP99;2.7755
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;1;1;valide;;ackP50;0.5895
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;1;1;valide;;cpuPerMoveMs;0.8332509443770577
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;1;1;valide;;proxyCpuPerMoveMs;0.31118566666666664
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;1;1;valide;;fanoutP50;0.6735
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;1;1;valide;;fanoutP99;3.3035
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;1;1;valide;;ackP50;0.5615
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;1;1;valide;;cpuPerMoveMs;0.38118772841575854
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;1;1;valide;;proxyCpuPerMoveMs;0.19937926666666667
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;1;1;valide;;fanoutP50;0.7135
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;1;1;valide;;fanoutP99;2.8395
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;1;1;valide;;ackP50;0.6535
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;1;1;valide;;cpuPerMoveMs;1.1605544640908099
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;1;1;valide;;proxyCpuPerMoveMs;0.421324
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;1;1;valide;;fanoutP50;0.7335
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;1;1;valide;;fanoutP99;2.9355
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;1;1;valide;;ackP50;0.6015
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;1;1;valide;;cpuPerMoveMs;0.39868776699029124
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;1;1;valide;;proxyCpuPerMoveMs;0.20126961666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;1;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;1;1;valide;;fanoutP99;2.5195
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;1;1;valide;;ackP50;0.6135
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;1;1;valide;;cpuPerMoveMs;0.912096323777403
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;1;1;valide;;proxyCpuPerMoveMs;0.31043813333333337
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;1;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;1;1;valide;;fanoutP99;2.8715
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;1;1;valide;;ackP50;0.5895
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;1;1;valide;;cpuPerMoveMs;0.3553764645950077
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;1;1;valide;;proxyCpuPerMoveMs;0.2041574
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;1;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;1;1;valide;;fanoutP99;2.6635
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;1;1;valide;;ackP50;0.5975
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;1;1;valide;;cpuPerMoveMs;0.7752181055368433
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;1;1;valide;;proxyCpuPerMoveMs;0.3147226
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;1;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;1;1;valide;;fanoutP99;3.3515
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;1;1;valide;;ackP50;0.5215
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;1;1;valide;;cpuPerMoveMs;0.3864829893786803
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;1;1;valide;;proxyCpuPerMoveMs;0.19184915
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;1;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;1;1;valide;;fanoutP99;2.5675
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;1;1;valide;;ackP50;0.6615
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;1;1;valide;;cpuPerMoveMs;0.9593153103448276
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;1;1;valide;;proxyCpuPerMoveMs;0.40930646666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;1;1;valide;;fanoutP50;0.7175
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;1;1;valide;;fanoutP99;2.9355
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;1;1;valide;;ackP50;0.6015
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;1;1;valide;;cpuPerMoveMs;0.3330003741250302
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;1;1;valide;;proxyCpuPerMoveMs;0.20936895
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;1;1;valide;;fanoutP50;0.6055
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;1;1;valide;;fanoutP99;2.6315
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;1;1;valide;;ackP50;0.5615
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;1;1;valide;;cpuPerMoveMs;0.8231259996567704
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;1;1;valide;;proxyCpuPerMoveMs;0.27222186666666665
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;1;1;valide;;fanoutP50;0.6415
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;1;1;valide;;fanoutP99;3.2075
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;1;1;valide;;ackP50;0.5455
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;1;1;valide;;cpuPerMoveMs;0.3303577158395649
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;1;1;valide;;proxyCpuPerMoveMs;0.18614185
+Q1;micro;{"tables":100,"rate":1000};direct;q1;1;1;valide;;fanoutP50;0.4385
+Q1;micro;{"tables":100,"rate":1000};direct;q1;1;1;valide;;fanoutP99;2.1035
+Q1;micro;{"tables":100,"rate":1000};direct;q1;1;1;valide;;ackP50;0.4065
+Q1;micro;{"tables":100,"rate":1000};direct;q1;1;1;valide;;cpuPerMoveMs;0.4648078617417824
+Q1;micro;{"tables":100,"rate":4000};direct;q1;1;1;valide;;fanoutP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};direct;q1;1;1;valide;;fanoutP99;2.3595
+Q1;micro;{"tables":100,"rate":4000};direct;q1;1;1;valide;;ackP50;0.3325
+Q1;micro;{"tables":100,"rate":4000};direct;q1;1;1;valide;;cpuPerMoveMs;0.1869804770766368
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;1;1;valide;;fanoutP50;0.5615
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;1;1;valide;;fanoutP99;2.0355
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;1;1;valide;;ackP50;0.5215
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;1;1;valide;;cpuPerMoveMs;0.8168639338615227
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;1;1;valide;;proxyCpuPerMoveMs;0.29383706666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;1;1;valide;;fanoutP50;0.6735
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;1;1;valide;;fanoutP99;2.7915
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;1;1;valide;;ackP50;0.5655
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;1;1;valide;;cpuPerMoveMs;0.3326165192827315
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;1;1;valide;;proxyCpuPerMoveMs;0.19524919999999998
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;1;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;1;1;valide;;fanoutP99;2.5995
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;1;1;valide;;ackP50;0.6295
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;1;1;valide;;cpuPerMoveMs;0.9699141310043669
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;1;1;valide;;proxyCpuPerMoveMs;0.43993293333333333
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;1;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;1;1;valide;;fanoutP99;2.6795
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;1;1;valide;;ackP50;0.6015
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;1;1;valide;;cpuPerMoveMs;0.40578324545987116
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;1;1;valide;;proxyCpuPerMoveMs;0.19856243333333332
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;1;1;valide;;fanoutP50;0.6175
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;1;1;valide;;fanoutP99;2.2155
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;1;1;valide;;ackP50;0.5735
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;1;1;valide;;cpuPerMoveMs;0.9732893489148581
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;1;1;valide;;proxyCpuPerMoveMs;0.29911113333333333
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;1;1;valide;;fanoutP50;0.7015
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;1;1;valide;;fanoutP99;2.8555
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;1;1;valide;;ackP50;0.5815
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;1;1;valide;;cpuPerMoveMs;0.39382601491300745
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;1;1;valide;;proxyCpuPerMoveMs;0.19376778333333333
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;1;1;valide;;fanoutP50;0.6855
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;1;1;valide;;fanoutP99;3.0795
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;1;1;valide;;ackP50;0.6055
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;1;1;valide;;cpuPerMoveMs;1.112504044722131
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;1;1;valide;;proxyCpuPerMoveMs;0.41795646666666664
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;1;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;1;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;1;1;valide;;ackP50;0.5575
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;1;1;valide;;cpuPerMoveMs;0.3374066552706553
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;1;1;valide;;proxyCpuPerMoveMs;0.193881
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;1;1;valide;;fanoutP50;0.6335
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;1;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;1;1;valide;;ackP50;0.5975
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;1;1;valide;;cpuPerMoveMs;0.772876320028638
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;1;1;valide;;proxyCpuPerMoveMs;0.34239486666666663
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;1;1;valide;;fanoutP50;0.6615
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;1;1;valide;;fanoutP99;3.4475
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;1;1;valide;;ackP50;0.5375
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;1;1;valide;;cpuPerMoveMs;0.40990171428571426
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;1;1;valide;;proxyCpuPerMoveMs;0.18723328333333333
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;1;1;valide;;fanoutP50;0.6895
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;1;1;valide;;fanoutP99;2.6795
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;1;1;valide;;ackP50;0.6415
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;1;1;valide;;cpuPerMoveMs;1.145824813153961
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;1;1;valide;;proxyCpuPerMoveMs;0.4597426
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;1;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;1;1;valide;;fanoutP99;2.6475
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;1;1;valide;;ackP50;0.5065
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;1;1;valide;;cpuPerMoveMs;0.38983659211927585
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;1;1;valide;;proxyCpuPerMoveMs;0.18147398333333334
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;2;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;2;1;valide;;fanoutP99;2.5835
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;2;1;valide;;ackP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;2;1;valide;;cpuPerMoveMs;1.1331862190037305
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;2;1;valide;;proxyCpuPerMoveMs;0.4357793333333333
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;2;1;valide;;fanoutP50;0.6495
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;2;1;valide;;fanoutP99;2.7115
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;2;1;valide;;ackP50;0.5815
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;2;1;valide;;cpuPerMoveMs;0.3382790931989924
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;2;1;valide;;proxyCpuPerMoveMs;0.20275318333333334
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;2;1;valide;;fanoutP50;0.6415
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;2;1;valide;;fanoutP99;2.8075
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;2;1;valide;;ackP50;0.5855
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;2;1;valide;;cpuPerMoveMs;0.9551587290894802
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;2;1;valide;;proxyCpuPerMoveMs;0.3248242
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;2;1;valide;;fanoutP50;0.6575
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;2;1;valide;;fanoutP99;3.2235
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;2;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;2;1;valide;;cpuPerMoveMs;0.3296622699945345
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;2;1;valide;;proxyCpuPerMoveMs;0.19255953333333334
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;2;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;2;1;valide;;fanoutP99;2.5355
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;2;1;valide;;ackP50;0.6255
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;2;1;valide;;cpuPerMoveMs;0.9861325034578147
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;2;1;valide;;proxyCpuPerMoveMs;0.4302199333333333
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;2;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;2;1;valide;;fanoutP99;2.7275
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;2;1;valide;;ackP50;0.5535
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;2;1;valide;;cpuPerMoveMs;0.3360440649828057
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;2;1;valide;;proxyCpuPerMoveMs;0.1956259833333333
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;2;2;valide;;fanoutP50;0.5855
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;2;2;valide;;fanoutP99;2.4075
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;2;2;valide;;ackP50;0.5375
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;2;2;valide;;cpuPerMoveMs;1.014772345846781
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;2;2;valide;;proxyCpuPerMoveMs;0.40904419999999997
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;2;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;2;1;valide;;fanoutP99;2.7755
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;2;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;2;1;valide;;cpuPerMoveMs;0.33974535868728156
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;2;1;valide;;proxyCpuPerMoveMs;0.19779715
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;2;1;valide;;fanoutP50;0.6495
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;2;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;2;1;valide;;ackP50;0.6015
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;2;1;valide;;cpuPerMoveMs;0.8388906206896553
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;2;1;valide;;proxyCpuPerMoveMs;0.30996226666666665
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;2;1;valide;;fanoutP50;0.6615
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;2;1;valide;;fanoutP99;3.0475
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;2;1;valide;;ackP50;0.5535
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;2;1;valide;;cpuPerMoveMs;0.3332709237973606
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;2;1;valide;;proxyCpuPerMoveMs;0.19194998333333332
+Q1;micro;{"tables":100,"rate":1000};direct;q1;2;1;valide;;fanoutP50;0.4865
+Q1;micro;{"tables":100,"rate":1000};direct;q1;2;1;valide;;fanoutP99;1.9795
+Q1;micro;{"tables":100,"rate":1000};direct;q1;2;1;valide;;ackP50;0.4445
+Q1;micro;{"tables":100,"rate":1000};direct;q1;2;1;valide;;cpuPerMoveMs;0.6317795289265169
+Q1;micro;{"tables":100,"rate":4000};direct;q1;2;1;valide;;fanoutP50;0.5495
+Q1;micro;{"tables":100,"rate":4000};direct;q1;2;1;valide;;fanoutP99;2.4235
+Q1;micro;{"tables":100,"rate":4000};direct;q1;2;1;valide;;ackP50;0.3305
+Q1;micro;{"tables":100,"rate":4000};direct;q1;2;1;valide;;cpuPerMoveMs;0.19343435534591197
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;2;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;2;1;valide;;fanoutP99;2.9355
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;2;1;valide;;ackP50;0.6335
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;2;1;valide;;cpuPerMoveMs;1.036732518828452
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;2;1;valide;;proxyCpuPerMoveMs;0.3656407333333333
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;2;1;valide;;fanoutP50;0.6415
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;2;1;valide;;fanoutP99;3.2555
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;2;1;valide;;ackP50;0.5375
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;2;1;valide;;cpuPerMoveMs;0.3526821792618629
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;2;1;valide;;proxyCpuPerMoveMs;0.1935785
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;2;1;valide;;fanoutP50;0.7335
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;2;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;2;1;valide;;ackP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;2;1;valide;;cpuPerMoveMs;1.027926764689313
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;2;1;valide;;proxyCpuPerMoveMs;0.3972170666666667
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;2;1;valide;;fanoutP50;0.6495
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;2;1;valide;;fanoutP99;3.1755
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;2;1;valide;;ackP50;0.5455
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;2;1;valide;;cpuPerMoveMs;0.3507565763384005
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;2;1;valide;;proxyCpuPerMoveMs;0.17448371666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;2;1;valide;;fanoutP50;0.6415
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;2;1;valide;;fanoutP99;2.6635
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;2;1;valide;;ackP50;0.5975
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;2;1;valide;;cpuPerMoveMs;0.9573656076651538
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;2;1;valide;;proxyCpuPerMoveMs;0.32538520000000004
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;2;1;valide;;fanoutP50;0.6895
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;2;1;valide;;fanoutP99;2.8555
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;2;1;valide;;ackP50;0.5855
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;2;1;valide;;cpuPerMoveMs;0.34081404399323184
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;2;1;valide;;proxyCpuPerMoveMs;0.20471426666666667
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;2;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;2;1;valide;;fanoutP99;2.3595
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;2;1;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;2;1;valide;;cpuPerMoveMs;0.9858429374793252
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;2;1;valide;;proxyCpuPerMoveMs;0.29184533333333335
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;2;1;valide;;fanoutP50;0.6575
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;2;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;2;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;2;1;valide;;cpuPerMoveMs;0.3446930105612911
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;2;1;valide;;proxyCpuPerMoveMs;0.19067228333333333
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;2;1;valide;;fanoutP50;0.6095
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;2;1;valide;;fanoutP99;2.6315
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;2;1;valide;;ackP50;0.5655
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;2;1;valide;;cpuPerMoveMs;0.8700799454297409
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;2;1;valide;;proxyCpuPerMoveMs;0.27290353333333334
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;2;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;2;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;2;1;valide;;ackP50;0.5175
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;2;1;valide;;cpuPerMoveMs;0.32209982986997204
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;2;1;valide;;proxyCpuPerMoveMs;0.1855584
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;2;1;valide;;fanoutP50;0.6575
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;2;1;valide;;fanoutP99;2.6155
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;2;1;valide;;ackP50;0.6095
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;2;1;valide;;cpuPerMoveMs;0.9921026991441739
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;2;1;valide;;proxyCpuPerMoveMs;0.2875584666666667
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;2;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;2;1;valide;;fanoutP99;2.5995
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;2;1;valide;;ackP50;0.5375
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;2;1;valide;;cpuPerMoveMs;0.392263750612045
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;2;1;valide;;proxyCpuPerMoveMs;0.18818438333333334
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;2;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;2;1;valide;;fanoutP99;2.7595
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;2;1;valide;;ackP50;0.6415
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;2;1;valide;;cpuPerMoveMs;1.1497005812987875
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;2;1;valide;;proxyCpuPerMoveMs;0.45023186666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;2;1;valide;;fanoutP50;0.6375
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;2;1;valide;;fanoutP99;2.8235
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;2;1;valide;;ackP50;0.5105
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;2;1;valide;;cpuPerMoveMs;0.3344940497024851
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;2;1;valide;;proxyCpuPerMoveMs;0.18539063333333333
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;3;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;3;1;valide;;fanoutP99;2.8715
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;3;1;valide;;ackP50;0.6455
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;3;1;valide;;cpuPerMoveMs;1.059593558987841
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;3;1;valide;;proxyCpuPerMoveMs;0.358283
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;3;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;3;1;valide;;fanoutP99;3.2395
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;3;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;3;1;valide;;cpuPerMoveMs;0.33599715803928587
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;3;1;valide;;proxyCpuPerMoveMs;0.19822068333333334
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;3;1;valide;;fanoutP50;0.6815
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;3;1;valide;;fanoutP99;2.8075
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;3;1;valide;;ackP50;0.6135
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;3;1;valide;;cpuPerMoveMs;0.8818160943828139
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;3;1;valide;;proxyCpuPerMoveMs;0.40138979999999996
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;3;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;3;1;valide;;fanoutP99;3.0955
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;3;1;valide;;ackP50;0.5255
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;3;1;valide;;cpuPerMoveMs;0.38424864951768484
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;3;1;valide;;proxyCpuPerMoveMs;0.18276805000000002
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;3;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;3;1;valide;;fanoutP99;2.5355
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;3;1;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;3;1;valide;;cpuPerMoveMs;0.9176562358276644
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;3;1;valide;;proxyCpuPerMoveMs;0.4427603333333333
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;3;1;valide;;fanoutP50;0.7055
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;3;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;3;1;valide;;ackP50;0.6415
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;3;1;valide;;cpuPerMoveMs;0.32987264266470734
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;3;1;valide;;proxyCpuPerMoveMs;0.19818761666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;3;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;3;1;valide;;fanoutP99;2.5355
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;3;1;valide;;ackP50;0.6295
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;3;1;valide;;cpuPerMoveMs;0.8629719304492315
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;3;1;valide;;proxyCpuPerMoveMs;0.39321426666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;3;1;valide;;fanoutP50;0.6895
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;3;1;valide;;fanoutP99;2.8875
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;3;1;valide;;ackP50;0.5655
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;3;1;valide;;cpuPerMoveMs;0.38635822973644945
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;3;1;valide;;proxyCpuPerMoveMs;0.20309115
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;3;1;valide;;fanoutP50;0.5535
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;3;1;valide;;fanoutP99;2.5195
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;3;1;valide;;ackP50;0.4945
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;3;1;valide;;cpuPerMoveMs;0.8392425127412242
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;3;1;valide;;proxyCpuPerMoveMs;0.2759275333333333
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;3;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;3;1;valide;;fanoutP99;3.3035
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;3;1;valide;;ackP50;0.5175
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;3;1;valide;;cpuPerMoveMs;0.3588509142053446
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;3;1;valide;;proxyCpuPerMoveMs;0.1898164833333333
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;3;1;valide;;fanoutP50;0.6335
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;3;1;valide;;fanoutP99;2.5835
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;3;1;valide;;ackP50;0.5975
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;3;1;valide;;cpuPerMoveMs;0.9002913505311078
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;3;1;valide;;proxyCpuPerMoveMs;0.2866952
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;3;1;valide;;fanoutP50;0.6735
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;3;1;valide;;fanoutP99;2.7595
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;3;1;valide;;ackP50;0.5495
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;3;1;valide;;cpuPerMoveMs;0.4015061887156406
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;3;1;valide;;proxyCpuPerMoveMs;0.17841548333333335
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;3;1;valide;;fanoutP50;0.6375
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;3;1;valide;;fanoutP99;2.4875
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;3;1;valide;;ackP50;0.5935
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;3;1;valide;;cpuPerMoveMs;1.0022501271420674
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;3;1;valide;;proxyCpuPerMoveMs;0.3313259333333333
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;3;1;valide;;fanoutP50;0.7095
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;3;1;valide;;fanoutP99;2.9835
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;3;1;valide;;ackP50;0.5895
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;3;1;valide;;cpuPerMoveMs;0.35074979170440135
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;3;1;valide;;proxyCpuPerMoveMs;0.20614491666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;3;2;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;3;2;valide;;fanoutP99;2.4235
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;3;2;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;3;2;valide;;cpuPerMoveMs;0.9992699029126213
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;3;2;valide;;proxyCpuPerMoveMs;0.4483975333333333
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;3;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;3;1;valide;;fanoutP99;2.8875
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;3;1;valide;;ackP50;0.5295
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;3;1;valide;;cpuPerMoveMs;0.3152679392520559
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;3;1;valide;;proxyCpuPerMoveMs;0.19773516666666668
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;3;1;valide;;fanoutP50;0.6295
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;3;1;valide;;fanoutP99;2.5355
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;3;1;valide;;ackP50;0.5935
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;3;1;valide;;cpuPerMoveMs;0.7561285789566133
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;3;1;valide;;proxyCpuPerMoveMs;0.2820160666666667
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;3;1;valide;;fanoutP50;0.6775
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;3;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;3;1;valide;;ackP50;0.5575
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;3;1;valide;;cpuPerMoveMs;0.3988005287508262
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;3;1;valide;;proxyCpuPerMoveMs;0.19304343333333332
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;3;1;valide;;fanoutP50;0.6615
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;3;1;valide;;fanoutP99;2.8235
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;3;1;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;3;1;valide;;cpuPerMoveMs;1.0210505867014343
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;3;1;valide;;proxyCpuPerMoveMs;0.32199846666666665
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;3;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;3;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;3;1;valide;;ackP50;0.5615
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;3;1;valide;;cpuPerMoveMs;0.33729463192865883
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;3;1;valide;;proxyCpuPerMoveMs;0.20440506666666666
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;3;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;3;1;valide;;fanoutP99;2.4075
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;3;1;valide;;ackP50;0.6255
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;3;1;valide;;cpuPerMoveMs;0.9097293823634417
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;3;1;valide;;proxyCpuPerMoveMs;0.40893080000000004
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;3;1;valide;;fanoutP50;0.6735
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;3;1;valide;;fanoutP99;2.7595
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;3;1;valide;;ackP50;0.5375
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;3;1;valide;;cpuPerMoveMs;0.38356670556203815
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;3;1;valide;;proxyCpuPerMoveMs;0.19303791666666667
+Q1;micro;{"tables":100,"rate":1000};direct;q1;3;1;valide;;fanoutP50;0.4565
+Q1;micro;{"tables":100,"rate":1000};direct;q1;3;1;valide;;fanoutP99;2.0115
+Q1;micro;{"tables":100,"rate":1000};direct;q1;3;1;valide;;ackP50;0.4265
+Q1;micro;{"tables":100,"rate":1000};direct;q1;3;1;valide;;cpuPerMoveMs;0.6207594212323201
+Q1;micro;{"tables":100,"rate":4000};direct;q1;3;1;valide;;fanoutP50;0.5695
+Q1;micro;{"tables":100,"rate":4000};direct;q1;3;1;valide;;fanoutP99;2.5675
+Q1;micro;{"tables":100,"rate":4000};direct;q1;3;1;valide;;ackP50;0.3405
+Q1;micro;{"tables":100,"rate":4000};direct;q1;3;1;valide;;cpuPerMoveMs;0.1818692687915459
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;3;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;3;1;valide;;fanoutP99;2.7435
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;3;1;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;3;1;valide;;cpuPerMoveMs;0.9243592814371256
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;3;1;valide;;proxyCpuPerMoveMs;0.31716206666666663
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;3;1;valide;;fanoutP50;0.6815
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;3;1;valide;;fanoutP99;3.1275
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;3;1;valide;;ackP50;0.5655
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;3;1;valide;;cpuPerMoveMs;0.3375761056105611
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;3;1;valide;;proxyCpuPerMoveMs;0.1891133
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;4;1;valide;;fanoutP50;0.7015
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;4;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;4;1;valide;;ackP50;0.6375
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;4;1;valide;;cpuPerMoveMs;0.91680083667422
+Q1;micro;{"tables":100,"rate":1000};pingora-http-nows;q1;4;1;valide;;proxyCpuPerMoveMs;0.3993534
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;4;1;valide;;fanoutP50;0.6895
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;4;1;valide;;fanoutP99;3.1595
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;4;1;valide;;ackP50;0.5575
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;4;1;valide;;cpuPerMoveMs;0.38788034459066645
+Q1;micro;{"tables":100,"rate":4000};pingora-http-nows;q1;4;1;valide;;proxyCpuPerMoveMs;0.17244535
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;4;1;valide;;fanoutP50;0.6575
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;4;1;valide;;fanoutP99;2.8075
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;4;1;valide;;ackP50;0.6095
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;4;1;valide;;cpuPerMoveMs;0.7799521343096981
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;q1;4;1;valide;;proxyCpuPerMoveMs;0.33890593333333335
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;4;1;valide;;fanoutP50;0.6335
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;4;1;valide;;fanoutP99;3.3675
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;4;1;valide;;ackP50;0.5255
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;4;1;valide;;cpuPerMoveMs;0.359466054409981
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;q1;4;1;valide;;proxyCpuPerMoveMs;0.19710901666666666
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;4;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;4;1;valide;;fanoutP99;2.4875
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;4;1;valide;;ackP50;0.6175
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;4;1;valide;;cpuPerMoveMs;1.009019016165479
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;q1;4;1;valide;;proxyCpuPerMoveMs;0.43858139999999995
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;4;1;valide;;fanoutP50;0.6735
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;4;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;4;1;valide;;ackP50;0.6055
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;4;1;valide;;cpuPerMoveMs;0.33702211730524784
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;q1;4;1;valide;;proxyCpuPerMoveMs;0.20352214999999999
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;4;1;valide;;fanoutP50;0.6175
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;4;1;valide;;fanoutP99;2.5515
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;4;1;valide;;ackP50;0.5815
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;4;1;valide;;cpuPerMoveMs;0.7473992168031327
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;q1;4;1;valide;;proxyCpuPerMoveMs;0.28058086666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;4;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;4;1;valide;;fanoutP99;2.6475
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;4;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;4;1;valide;;cpuPerMoveMs;0.39824809943954276
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;q1;4;1;valide;;proxyCpuPerMoveMs;0.19010923333333332
+Q1;micro;{"tables":100,"rate":1000};direct;q1;4;1;valide;;fanoutP50;0.4445
+Q1;micro;{"tables":100,"rate":1000};direct;q1;4;1;valide;;fanoutP99;1.7795
+Q1;micro;{"tables":100,"rate":1000};direct;q1;4;1;valide;;ackP50;0.4145
+Q1;micro;{"tables":100,"rate":1000};direct;q1;4;1;valide;;cpuPerMoveMs;0.47684743136264107
+Q1;micro;{"tables":100,"rate":4000};direct;q1;4;1;valide;;fanoutP50;0.5735
+Q1;micro;{"tables":100,"rate":4000};direct;q1;4;1;valide;;fanoutP99;2.3755
+Q1;micro;{"tables":100,"rate":4000};direct;q1;4;1;valide;;ackP50;0.3405
+Q1;micro;{"tables":100,"rate":4000};direct;q1;4;1;valide;;cpuPerMoveMs;0.18596775591673795
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;4;1;valide;;fanoutP50;0.5695
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;4;1;valide;;fanoutP99;2.5675
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;4;1;valide;;ackP50;0.5105
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;4;1;valide;;cpuPerMoveMs;0.8805221168764006
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;q1;4;1;valide;;proxyCpuPerMoveMs;0.31456253333333334
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;4;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;4;1;valide;;fanoutP99;3.2555
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;4;1;valide;;ackP50;0.5695
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;4;1;valide;;cpuPerMoveMs;0.4148718187660669
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;q1;4;1;valide;;proxyCpuPerMoveMs;0.1943149
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;4;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;4;1;valide;;fanoutP99;2.7435
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;4;1;valide;;ackP50;0.6095
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;4;1;valide;;cpuPerMoveMs;0.8948926979773739
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-nows;q1;4;1;valide;;proxyCpuPerMoveMs;0.32049113333333334
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;4;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;4;1;valide;;fanoutP99;3.3675
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;4;1;valide;;ackP50;0.5255
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;4;1;valide;;cpuPerMoveMs;0.4107303126994256
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-nows;q1;4;1;valide;;proxyCpuPerMoveMs;0.18990655
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;4;1;valide;;fanoutP50;0.6295
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;4;1;valide;;fanoutP99;2.7435
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;4;1;valide;;ackP50;0.5815
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;4;1;valide;;cpuPerMoveMs;0.9789488647581442
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-ct2;q1;4;1;valide;;proxyCpuPerMoveMs;0.2720384666666667
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;4;1;valide;;fanoutP50;0.6535
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;4;1;valide;;fanoutP99;2.9835
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;4;1;valide;;ackP50;0.5215
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;4;1;valide;;cpuPerMoveMs;0.3213551832075124
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-ct2;q1;4;1;valide;;proxyCpuPerMoveMs;0.1864786
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;4;1;valide;;fanoutP50;0.5855
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;4;1;valide;;fanoutP99;2.4075
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;4;1;valide;;ackP50;0.5495
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;4;1;valide;;cpuPerMoveMs;0.7749785122050211
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;q1;4;1;valide;;proxyCpuPerMoveMs;0.28329913333333334
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;4;1;valide;;fanoutP50;0.6775
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;4;1;valide;;fanoutP99;2.7275
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;4;1;valide;;ackP50;0.5415
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;4;1;valide;;cpuPerMoveMs;0.41216098669263224
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;q1;4;1;valide;;proxyCpuPerMoveMs;0.19349386666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;4;1;valide;;fanoutP50;0.6055
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;4;1;valide;;fanoutP99;2.3595
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;4;1;valide;;ackP50;0.5655
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;4;1;valide;;cpuPerMoveMs;0.9736089587163631
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;q1;4;1;valide;;proxyCpuPerMoveMs;0.32470886666666665
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;4;1;valide;;fanoutP50;0.6935
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;4;1;valide;;fanoutP99;2.8075
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;4;1;valide;;ackP50;0.5695
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;4;1;valide;;cpuPerMoveMs;0.4211033215091906
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;q1;4;1;valide;;proxyCpuPerMoveMs;0.20035371666666665
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;4;1;valide;;fanoutP50;0.6695
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;4;1;valide;;fanoutP99;2.6315
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;4;1;valide;;ackP50;0.6215
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;4;1;valide;;cpuPerMoveMs;1.0736952124072827
+Q1;micro;{"tables":100,"rate":1000};pingora-http-boringssl;q1;4;1;valide;;proxyCpuPerMoveMs;0.4228756
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;4;1;valide;;fanoutP50;0.6655
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;4;1;valide;;fanoutP99;2.7755
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;4;1;valide;;ackP50;0.5335
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;4;1;valide;;cpuPerMoveMs;0.34775544151477616
+Q1;micro;{"tables":100,"rate":4000};pingora-http-boringssl;q1;4;1;valide;;proxyCpuPerMoveMs;0.20063908333333333
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;4;1;valide;;fanoutP50;0.6295
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;4;1;valide;;fanoutP99;2.2955
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;4;1;valide;;ackP50;0.5855
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;4;1;valide;;cpuPerMoveMs;1.0925948514851487
+Q1;micro;{"tables":100,"rate":1000};pingora-http-rustls;q1;4;1;valide;;proxyCpuPerMoveMs;0.4027538
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;4;1;valide;;fanoutP50;0.6455
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;4;1;valide;;fanoutP99;2.7275
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;4;1;valide;;ackP50;0.5135
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;4;1;valide;;cpuPerMoveMs;0.4103214304949642
+Q1;micro;{"tables":100,"rate":4000};pingora-http-rustls;q1;4;1;valide;;proxyCpuPerMoveMs;0.20369230000000002
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;4;1;valide;;fanoutP50;0.7055
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;4;1;valide;;fanoutP99;2.7275
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;4;1;valide;;ackP50;0.6495
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;4;1;valide;;cpuPerMoveMs;1.1503924147758415
+Q1;micro;{"tables":100,"rate":1000};pingora-http;q1;4;1;valide;;proxyCpuPerMoveMs;0.4418572
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;4;1;valide;;fanoutP50;0.6495
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;4;1;valide;;fanoutP99;2.6955
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;4;1;valide;;ackP50;0.5215
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;4;1;valide;;cpuPerMoveMs;0.36880912530351795
+Q1;micro;{"tables":100,"rate":4000};pingora-http;q1;4;1;valide;;proxyCpuPerMoveMs;0.20000103333333333
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.732
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP99;11.488
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-1;1;1;valide;;ackP50;1.508
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;2.092749027969098
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;37.92218794666667
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.188
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP99;19.904
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-1;1;1;valide;;ackP50;1.108
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;2.0826627414246843
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;95.41003572602739
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.652
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP99;5.36
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-1;1;1;valide;;ackP50;1.436
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;1.890690520242756
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;166.6879277948718
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.196
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-1;1;1;valide;;fanoutP99;5.936
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-1;1;1;valide;;ackP50;1.132
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;1.992642480231565
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;238.4589080547945
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-1;1;1;valide;;fanoutP50;1.98
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-1;1;1;valide;;fanoutP99;16.032
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-1;1;1;valide;;ackP50;1.772
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-1;1;1;valide;;cpuPerMoveMs;2.1756229333537083
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-1;1;1;valide;;proxyMemMb;60.094685405405414
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 53 erreurs HTTP / 1984 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 53 erreurs HTTP / 1984 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 53 erreurs HTTP / 1984 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 53 erreurs HTTP / 1984 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 51 erreurs HTTP / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 51 erreurs HTTP / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 51 erreurs HTTP / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 51 erreurs HTTP / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EA92Z) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":100,"rate":600};direct;q2-1;1;1;valide;;fanoutP50;1.364
+Q2;stair;{"tables":100,"rate":600};direct;q2-1;1;1;valide;;fanoutP99;13.152
+Q2;stair;{"tables":100,"rate":600};direct;q2-1;1;1;valide;;ackP50;1.244
+Q2;stair;{"tables":100,"rate":600};direct;q2-1;1;1;valide;;cpuPerMoveMs;1.9009072503567654
+Q2;stair;{"tables":500,"rate":600};direct;q2-1;1;1;valide;;fanoutP50;0.882
+Q2;stair;{"tables":500,"rate":600};direct;q2-1;1;1;valide;;fanoutP99;8.736
+Q2;stair;{"tables":500,"rate":600};direct;q2-1;1;1;valide;;ackP50;0.858
+Q2;stair;{"tables":500,"rate":600};direct;q2-1;1;1;valide;;cpuPerMoveMs;1.696188183848549
+Q2;stair;{"tables":1000,"rate":600};direct;q2-1;1;1;valide;;fanoutP50;1.06
+Q2;stair;{"tables":1000,"rate":600};direct;q2-1;1;1;valide;;fanoutP99;8.992
+Q2;stair;{"tables":1000,"rate":600};direct;q2-1;1;1;valide;;ackP50;1.028
+Q2;stair;{"tables":1000,"rate":600};direct;q2-1;1;1;valide;;cpuPerMoveMs;1.7004789201920127
+Q2;stair;{"tables":1500,"rate":600};direct;q2-1;1;1;valide;;fanoutP50;0.774
+Q2;stair;{"tables":1500,"rate":600};direct;q2-1;1;1;valide;;fanoutP99;3.96
+Q2;stair;{"tables":1500,"rate":600};direct;q2-1;1;1;valide;;ackP50;0.754
+Q2;stair;{"tables":1500,"rate":600};direct;q2-1;1;1;valide;;cpuPerMoveMs;1.7803931751785456
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-1;1;1;valide;;fanoutP50;1.924
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-1;1;1;valide;;fanoutP99;18.752
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-1;1;1;valide;;ackP50;1.78
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-1;1;1;valide;;cpuPerMoveMs;2.2062380942279547
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-1;1;1;valide;;proxyMemMb;76.38467682191781
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-1;1;1;serveur;1 erreurs HTTP;fanoutP50;1.372
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-1;1;1;serveur;1 erreurs HTTP;fanoutP99;22.592
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-1;1;1;serveur;1 erreurs HTTP;ackP50;1.348
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-1;1;1;serveur;1 erreurs HTTP;cpuPerMoveMs;3.3487779502878237
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-1;1;1;serveur;1 erreurs HTTP;proxyMemMb;230.11468608955224
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 44 erreurs HTTP / 2420 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 44 erreurs HTTP / 2420 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 44 erreurs HTTP / 2420 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 44 erreurs HTTP / 2420 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table A59GK) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 29 erreurs HTTP / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-1;1;1;valide;;fanoutP50;1.892
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-1;1;1;valide;;fanoutP99;32.319
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-1;1;1;valide;;ackP50;1.684
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;2.133204730965645
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-1;1;1;valide;;proxyMemMb;59.673239436619724
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-1;1;1;valide;;fanoutP50;1.132
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-1;1;1;valide;;fanoutP99;7.44
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-1;1;1;valide;;ackP50;1.084
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;1.8586637182654873
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-1;1;1;valide;;proxyMemMb;163.47912084210526
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 % / 3617 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 % / 3617 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 % / 3617 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 % / 3617 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 % / 3617 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);proxyMemMb;46.01971651764706
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 %;fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 %;fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 %;ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 %;cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-1;1;1;serveur;étape interrompue : Error: WebSocket refusée (table YJHQ6) : 426 WebSocket attendu / débit délivré 0.00 %;proxyMemMb;46.01856
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.308
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-1;1;1;valide;;fanoutP99;21.184
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-1;1;1;valide;;ackP50;1.196
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;1.3522768930395654
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;59.414979254237295
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-1;1;1;serveur;débit délivré 99.80 %;fanoutP50;2.648
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-1;1;1;serveur;débit délivré 99.80 %;fanoutP99;107.264
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-1;1;1;serveur;débit délivré 99.80 %;ackP50;2.184
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-1;1;1;serveur;débit délivré 99.80 %;cpuPerMoveMs;1.1115797307159714
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-1;1;1;serveur;débit délivré 99.80 %;proxyMemMb;59.491956771929836
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.27 %;fanoutP50;8.288
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.27 %;fanoutP99;137.728
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.27 %;ackP50;6.8
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.27 %;cpuPerMoveMs;0.9189003476448082
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.27 %;proxyMemMb;59.33392457142857
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.82 %;fanoutP50;7.92
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.82 %;fanoutP99;108.8
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.82 %;ackP50;6.352
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.82 %;cpuPerMoveMs;0.790627073206816
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-1;1;1;serveur;débit délivré 98.82 %;proxyMemMb;59.3195073015873
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.28 % / 6 erreurs HTTP;fanoutP50;26.56
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.28 % / 6 erreurs HTTP;fanoutP99;197.12
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.28 % / 6 erreurs HTTP;ackP50;21.184
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.28 % / 6 erreurs HTTP;cpuPerMoveMs;0.8071916286600612
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.28 % / 6 erreurs HTTP;proxyMemMb;59.41360993103448
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.77 % / 3 erreurs HTTP;fanoutP50;28.992
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.77 % / 3 erreurs HTTP;fanoutP99;140.8
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.77 % / 3 erreurs HTTP;ackP50;23.104
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.77 % / 3 erreurs HTTP;cpuPerMoveMs;0.7263613685421434
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-1;1;1;serveur;débit délivré 91.77 % / 3 erreurs HTTP;proxyMemMb;59.44905656140351
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-1;1;1;serveur;débit délivré 89.91 % / 3 erreurs HTTP;fanoutP50;27.84
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-1;1;1;serveur;débit délivré 89.91 % / 3 erreurs HTTP;fanoutP99;125.696
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-1;1;1;serveur;débit délivré 89.91 % / 3 erreurs HTTP;ackP50;21.824
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-1;1;1;serveur;débit délivré 89.91 % / 3 erreurs HTTP;cpuPerMoveMs;0.6595039264159404
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-1;1;1;serveur;débit délivré 89.91 % / 3 erreurs HTTP;proxyMemMb;59.457007483870974
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-1;1;1;valide;;fanoutP50;1.436
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-1;1;1;valide;;fanoutP99;16.352
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-1;1;1;valide;;ackP50;1.356
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-1;1;1;valide;;cpuPerMoveMs;1.3857371593426406
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-1;1;1;valide;;proxyMemMb;157.26744732203392
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-1;1;1;valide;;fanoutP50;1.9
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-1;1;1;valide;;fanoutP99;83.2
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-1;1;1;valide;;ackP50;1.724
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-1;1;1;valide;;cpuPerMoveMs;1.0678300624949422
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-1;1;1;valide;;proxyMemMb;168.67862562711866
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-1;1;1;serveur;débit délivré 97.94 %;fanoutP50;15.328
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-1;1;1;serveur;débit délivré 97.94 %;fanoutP99;142.848
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-1;1;1;serveur;débit délivré 97.94 %;ackP50;12
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-1;1;1;serveur;débit délivré 97.94 %;cpuPerMoveMs;0.9457453897016661
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-1;1;1;serveur;débit délivré 97.94 %;proxyMemMb;171.06597958620688
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-1;1;1;serveur;débit délivré 98.96 %;fanoutP50;16.16
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-1;1;1;serveur;débit délivré 98.96 %;fanoutP99;105.728
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-1;1;1;serveur;débit délivré 98.96 %;ackP50;12.832
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-1;1;1;serveur;débit délivré 98.96 %;cpuPerMoveMs;0.7979283784870235
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-1;1;1;serveur;débit délivré 98.96 %;proxyMemMb;171.335612852459
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-1;1;1;serveur;débit délivré 89.69 %;fanoutP50;39.04
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-1;1;1;serveur;débit délivré 89.69 %;fanoutP99;156.16
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-1;1;1;serveur;débit délivré 89.69 %;ackP50;29.376
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-1;1;1;serveur;débit délivré 89.69 %;cpuPerMoveMs;0.813333230628802
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-1;1;1;serveur;débit délivré 89.69 %;proxyMemMb;171.74571115789473
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-1;1;1;serveur;débit délivré 81.84 %;fanoutP50;45.44
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-1;1;1;serveur;débit délivré 81.84 %;fanoutP99;164.352
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-1;1;1;serveur;débit délivré 81.84 %;ackP50;34.432
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-1;1;1;serveur;débit délivré 81.84 %;cpuPerMoveMs;0.807112576283378
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-1;1;1;serveur;débit délivré 81.84 %;proxyMemMb;171.92042192592592
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-1;1;1;serveur;débit délivré 78.27 % / 1 erreurs HTTP;fanoutP50;48.768
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-1;1;1;serveur;débit délivré 78.27 % / 1 erreurs HTTP;fanoutP99;147.968
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-1;1;1;serveur;débit délivré 78.27 % / 1 erreurs HTTP;ackP50;36.48
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-1;1;1;serveur;débit délivré 78.27 % / 1 erreurs HTTP;cpuPerMoveMs;0.7644967234785925
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-1;1;1;serveur;débit délivré 78.27 % / 1 erreurs HTTP;proxyMemMb;172.20099792592592
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-1;1;1;valide;;fanoutP50;1.868
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-1;1;1;valide;;fanoutP99;60.288
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-1;1;1;valide;;ackP50;1.668
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-1;1;1;valide;;cpuPerMoveMs;1.5284088172609063
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-1;1;1;valide;;proxyMemMb;137.88825599999998
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-1;1;1;serveur;débit délivré 99.19 % / 2 erreurs HTTP;fanoutP50;6.992
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-1;1;1;serveur;débit délivré 99.19 % / 2 erreurs HTTP;fanoutP99;150.016
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-1;1;1;serveur;débit délivré 99.19 % / 2 erreurs HTTP;ackP50;5.712
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-1;1;1;serveur;débit délivré 99.19 % / 2 erreurs HTTP;cpuPerMoveMs;1.2101851647354989
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-1;1;1;serveur;débit délivré 99.19 % / 2 erreurs HTTP;proxyMemMb;140.60137992982456
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-1;1;1;serveur;débit délivré 94.24 % / 10 erreurs HTTP;fanoutP50;27.456
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-1;1;1;serveur;débit délivré 94.24 % / 10 erreurs HTTP;fanoutP99;185.856
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-1;1;1;serveur;débit délivré 94.24 % / 10 erreurs HTTP;ackP50;22.464
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-1;1;1;serveur;débit délivré 94.24 % / 10 erreurs HTTP;cpuPerMoveMs;1.017109951309893
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-1;1;1;serveur;débit délivré 94.24 % / 10 erreurs HTTP;proxyMemMb;142.37776457142857
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-1;1;1;serveur;débit délivré 96.42 % / 1 erreurs HTTP;fanoutP50;24.384
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-1;1;1;serveur;débit délivré 96.42 % / 1 erreurs HTTP;fanoutP99;130.815
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-1;1;1;serveur;débit délivré 96.42 % / 1 erreurs HTTP;ackP50;19.648
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-1;1;1;serveur;débit délivré 96.42 % / 1 erreurs HTTP;cpuPerMoveMs;0.8647527495801443
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-1;1;1;serveur;débit délivré 96.42 % / 1 erreurs HTTP;proxyMemMb;143.13451519999998
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-1;1;1;serveur;débit délivré 92.15 % / 8 erreurs HTTP;fanoutP50;29.504
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-1;1;1;serveur;débit délivré 92.15 % / 8 erreurs HTTP;fanoutP99;153.088
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-1;1;1;serveur;débit délivré 92.15 % / 8 erreurs HTTP;ackP50;24
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-1;1;1;serveur;débit délivré 92.15 % / 8 erreurs HTTP;cpuPerMoveMs;0.7986298578963794
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-1;1;1;serveur;débit délivré 92.15 % / 8 erreurs HTTP;proxyMemMb;145.29706666666667
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-1;1;1;serveur;débit délivré 76.70 % / 23 erreurs HTTP;fanoutP50;54.912
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-1;1;1;serveur;débit délivré 76.70 % / 23 erreurs HTTP;fanoutP99;176.64
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-1;1;1;serveur;débit délivré 76.70 % / 23 erreurs HTTP;ackP50;44.16
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-1;1;1;serveur;débit délivré 76.70 % / 23 erreurs HTTP;cpuPerMoveMs;0.8927439325312461
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-1;1;1;serveur;débit délivré 76.70 % / 23 erreurs HTTP;proxyMemMb;145.4708310943396
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-1;1;1;serveur;débit délivré 79.14 % / 24 erreurs HTTP;fanoutP50;42.368
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-1;1;1;serveur;débit délivré 79.14 % / 24 erreurs HTTP;fanoutP99;169.472
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-1;1;1;serveur;débit délivré 79.14 % / 24 erreurs HTTP;ackP50;34.176
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-1;1;1;serveur;débit délivré 79.14 % / 24 erreurs HTTP;cpuPerMoveMs;0.7723098162921662
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-1;1;1;serveur;débit délivré 79.14 % / 24 erreurs HTTP;proxyMemMb;146.1912701754386
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-1;1;1;valide;;fanoutP50;1.332
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-1;1;1;valide;;fanoutP99;64.64
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-1;1;1;valide;;ackP50;1.196
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;1.375789503750293
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-1;1;1;valide;;proxyMemMb;98.56541257142858
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-1;1;1;valide;;fanoutP50;1.708
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-1;1;1;valide;;fanoutP99;40.064
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-1;1;1;valide;;ackP50;1.532
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;1.0441758603217448
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-1;1;1;valide;;proxyMemMb;98.62981164912281
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-1;1;1;valide;;fanoutP50;2.568
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-1;1;1;valide;;fanoutP99;62.08
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-1;1;1;valide;;ackP50;2.216
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;0.8352710159030449
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-1;1;1;valide;;proxyMemMb;98.6263753442623
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-1;1;1;serveur;débit délivré 99.25 %;fanoutP50;9.632
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-1;1;1;serveur;débit délivré 99.25 %;fanoutP99;99.072
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-1;1;1;serveur;débit délivré 99.25 %;ackP50;7.6
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-1;1;1;serveur;débit délivré 99.25 %;cpuPerMoveMs;0.8116853475317106
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-1;1;1;serveur;débit délivré 99.25 %;proxyMemMb;98.46672922033898
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-1;1;1;serveur;débit délivré 98.51 % / 1 erreurs HTTP;fanoutP50;10.912
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-1;1;1;serveur;débit délivré 98.51 % / 1 erreurs HTTP;fanoutP99;100.096
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-1;1;1;serveur;débit délivré 98.51 % / 1 erreurs HTTP;ackP50;8.928
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-1;1;1;serveur;débit délivré 98.51 % / 1 erreurs HTTP;cpuPerMoveMs;0.714440786028333
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-1;1;1;serveur;débit délivré 98.51 % / 1 erreurs HTTP;proxyMemMb;98.51705914754098
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-1;1;1;serveur;débit délivré 93.21 % / 1 erreurs HTTP;fanoutP50;29.376
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-1;1;1;serveur;débit délivré 93.21 % / 1 erreurs HTTP;fanoutP99;120.576
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-1;1;1;serveur;débit délivré 93.21 % / 1 erreurs HTTP;ackP50;23.232
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-1;1;1;serveur;débit délivré 93.21 % / 1 erreurs HTTP;cpuPerMoveMs;0.7023883329062233
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-1;1;1;serveur;débit délivré 93.21 % / 1 erreurs HTTP;proxyMemMb;98.61374234482759
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-1;1;1;serveur;débit délivré 81.25 % / 3 erreurs HTTP;fanoutP50;43.392
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-1;1;1;serveur;débit délivré 81.25 % / 3 erreurs HTTP;fanoutP99;156.16
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-1;1;1;serveur;débit délivré 81.25 % / 3 erreurs HTTP;ackP50;34.432
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-1;1;1;serveur;débit délivré 81.25 % / 3 erreurs HTTP;cpuPerMoveMs;0.7447213101737302
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-1;1;1;serveur;débit délivré 81.25 % / 3 erreurs HTTP;proxyMemMb;98.6936413090909
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-1;1;1;valide;;fanoutP50;1.252
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-1;1;1;valide;;fanoutP99;11.744
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-1;1;1;valide;;ackP50;1.212
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-1;1;1;valide;;cpuPerMoveMs;2.1432006147232707
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-1;1;1;valide;;proxyMemMb;63.265414736842104
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-1;1;1;valide;;fanoutP50;1.044
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-1;1;1;valide;;fanoutP99;10.72
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-1;1;1;valide;;ackP50;1.036
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-1;1;1;valide;;cpuPerMoveMs;2.0398228553024267
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-1;1;1;valide;;proxyMemMb;80.28525529113925
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-1;1;1;valide;;fanoutP50;1.084
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-1;1;1;valide;;fanoutP99;14.048
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-1;1;1;valide;;ackP50;1.022
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-1;1;1;valide;;cpuPerMoveMs;2.0387208969509625
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-1;1;1;valide;;proxyMemMb;60.25820513103448
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-1;1;1;valide;;fanoutP50;1.1
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-1;1;1;valide;;fanoutP99;20.8
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-1;1;1;valide;;ackP50;1.018
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-1;1;1;valide;;cpuPerMoveMs;2.0788058015567072
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-1;1;1;valide;;proxyMemMb;37.85893523287671
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-1;1;1;valide;;tlsP50;161.1829505
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-1;1;1;valide;;tlsP99;568.7942203
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-1;1;1;valide;;tlsP50;46.8244045
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-1;1;1;valide;;tlsP99;115.18778219
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-1;1;1;valide;;tlsP50;135.932169
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-1;1;1;valide;;tlsP99;336.683992
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-1;1;1;valide;;tlsP50;0
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-1;1;1;valide;;tlsP99;0
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-1;1;1;valide;;tlsP50;8.1625765
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-1;1;1;valide;;tlsP99;130.19429843999998
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-2;1;1;valide;;fanoutP50;1.78
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-2;1;1;valide;;fanoutP99;11.168
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-2;1;1;valide;;ackP50;1.596
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-2;1;1;valide;;cpuPerMoveMs;2.101675621410827
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-2;1;1;valide;;proxyMemMb;60.30750989473684
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table ZZ64A) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 50 erreurs HTTP / 2000 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table ZZ64A) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 50 erreurs HTTP / 2000 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table ZZ64A) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 50 erreurs HTTP / 2000 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table ZZ64A) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 50 erreurs HTTP / 2000 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 2 erreurs HTTP / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 2 erreurs HTTP / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 2 erreurs HTTP / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 2 erreurs HTTP / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-2;1;1;serveur;étape interrompue : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP50;1.692
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP99;9.952
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-2;1;1;valide;;ackP50;1.468
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;2.0150495550287197
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;38.28238628571428
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP50;1.164
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP99;7.728
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-2;1;1;valide;;ackP50;1.108
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;1.9231591098848246
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;95.33216085333333
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP50;1.812
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP99;50.816
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-2;1;1;valide;;ackP50;1.62
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;2.223865802911315
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;166.865541260274
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP50;1.22
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-2;1;1;valide;;fanoutP99;4.72
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-2;1;1;valide;;ackP50;1.188
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;2.0044085523022486
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;238.52043377777778
+Q2;stair;{"tables":100,"rate":600};direct;q2-2;1;1;valide;;fanoutP50;1.204
+Q2;stair;{"tables":100,"rate":600};direct;q2-2;1;1;valide;;fanoutP99;11.36
+Q2;stair;{"tables":100,"rate":600};direct;q2-2;1;1;valide;;ackP50;1.092
+Q2;stair;{"tables":100,"rate":600};direct;q2-2;1;1;valide;;cpuPerMoveMs;1.8465569891206157
+Q2;stair;{"tables":500,"rate":600};direct;q2-2;1;1;valide;;fanoutP50;0.762
+Q2;stair;{"tables":500,"rate":600};direct;q2-2;1;1;valide;;fanoutP99;8.672
+Q2;stair;{"tables":500,"rate":600};direct;q2-2;1;1;valide;;ackP50;0.742
+Q2;stair;{"tables":500,"rate":600};direct;q2-2;1;1;valide;;cpuPerMoveMs;1.6792474054076458
+Q2;stair;{"tables":1000,"rate":600};direct;q2-2;1;1;valide;;fanoutP50;1.076
+Q2;stair;{"tables":1000,"rate":600};direct;q2-2;1;1;valide;;fanoutP99;13.92
+Q2;stair;{"tables":1000,"rate":600};direct;q2-2;1;1;valide;;ackP50;0.994
+Q2;stair;{"tables":1000,"rate":600};direct;q2-2;1;1;valide;;cpuPerMoveMs;1.6654968853087326
+Q2;stair;{"tables":1500,"rate":600};direct;q2-2;1;1;valide;;fanoutP50;0.794
+Q2;stair;{"tables":1500,"rate":600};direct;q2-2;1;1;valide;;fanoutP99;7.024
+Q2;stair;{"tables":1500,"rate":600};direct;q2-2;1;1;valide;;ackP50;0.766
+Q2;stair;{"tables":1500,"rate":600};direct;q2-2;1;1;valide;;cpuPerMoveMs;1.7187951037077032
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-2;1;1;valide;;fanoutP50;1.668
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-2;1;1;valide;;fanoutP99;9.696
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-2;1;1;valide;;ackP50;1.468
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-2;1;1;valide;;cpuPerMoveMs;1.9776144743273798
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-2;1;1;valide;;proxyMemMb;59.90644696103896
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-2;1;1;valide;;fanoutP50;1.108
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-2;1;1;valide;;fanoutP99;7.472
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-2;1;1;valide;;ackP50;1.076
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-2;1;1;valide;;cpuPerMoveMs;1.9281997392897667
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-2;1;1;valide;;proxyMemMb;164.3721289142857
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 % / 3604 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 % / 3604 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 % / 3604 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 % / 3604 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 % / 3604 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);proxyMemMb;46.297088
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 %;fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 %;fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 %;ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 %;cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table EKLBN) : 426 WebSocket attendu / débit délivré 0.00 %;proxyMemMb;46.297088
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-2;1;1;valide;;fanoutP50;1.636
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-2;1;1;valide;;fanoutP99;20.416
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-2;1;1;valide;;ackP50;1.524
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-2;1;1;valide;;cpuPerMoveMs;2.047409770183887
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-2;1;1;valide;;proxyMemMb;74.32213557894737
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-2;1;1;valide;;fanoutP50;1.9
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-2;1;1;valide;;fanoutP99;23.488
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-2;1;1;valide;;ackP50;1.948
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-2;1;1;valide;;cpuPerMoveMs;3.340249256084541
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-2;1;1;valide;;proxyMemMb;231.49913408955226
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 2 erreurs HTTP / 2396 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 2 erreurs HTTP / 2396 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 2 erreurs HTTP / 2396 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 2 erreurs HTTP / 2396 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-2;1;1;serveur;étape interrompue : Error: WebSocket refusée (table JDZ9R) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-2;1;1;valide;;fanoutP50;1.452
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-2;1;1;valide;;fanoutP99;63.104
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-2;1;1;valide;;ackP50;1.404
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-2;1;1;valide;;cpuPerMoveMs;1.4524338981099012
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-2;1;1;valide;;proxyMemMb;161.7906834285714
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-2;1;1;serveur;1 erreurs HTTP;fanoutP50;5.488
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-2;1;1;serveur;1 erreurs HTTP;fanoutP99;109.312
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-2;1;1;serveur;1 erreurs HTTP;ackP50;4.656
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-2;1;1;serveur;1 erreurs HTTP;cpuPerMoveMs;1.1590086881003148
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-2;1;1;serveur;1 erreurs HTTP;proxyMemMb;161.94764800000002
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-2;1;1;serveur;débit délivré 95.79 %;fanoutP50;19.776
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-2;1;1;serveur;débit délivré 95.79 %;fanoutP99;176.64
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-2;1;1;serveur;débit délivré 95.79 %;ackP50;15.008
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-2;1;1;serveur;débit délivré 95.79 %;cpuPerMoveMs;0.9930156606905501
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-2;1;1;serveur;débit délivré 95.79 %;proxyMemMb;169.79074327272727
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-2;1;1;serveur;débit délivré 94.21 % / 1 erreurs HTTP;fanoutP50;27.2
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-2;1;1;serveur;débit délivré 94.21 % / 1 erreurs HTTP;fanoutP99;161.28
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-2;1;1;serveur;débit délivré 94.21 % / 1 erreurs HTTP;ackP50;21.44
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-2;1;1;serveur;débit délivré 94.21 % / 1 erreurs HTTP;cpuPerMoveMs;0.8600769767547513
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-2;1;1;serveur;débit délivré 94.21 % / 1 erreurs HTTP;proxyMemMb;171.37813661538462
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-2;1;1;serveur;débit délivré 91.84 %;fanoutP50;32.704
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-2;1;1;serveur;débit délivré 91.84 %;fanoutP99;151.04
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-2;1;1;serveur;débit délivré 91.84 %;ackP50;25.664
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-2;1;1;serveur;débit délivré 91.84 %;cpuPerMoveMs;0.8086579166545881
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-2;1;1;serveur;débit délivré 91.84 %;proxyMemMb;172.34906074074075
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-2;1;1;serveur;débit délivré 85.56 %;fanoutP50;38.528
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-2;1;1;serveur;débit délivré 85.56 %;fanoutP99;144.896
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-2;1;1;serveur;débit délivré 85.56 %;ackP50;30.016
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-2;1;1;serveur;débit délivré 85.56 %;cpuPerMoveMs;0.7728974153307312
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-2;1;1;serveur;débit délivré 85.56 %;proxyMemMb;172.94848
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-2;1;1;serveur;débit délivré 79.13 % / 3 erreurs HTTP;fanoutP50;44.416
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-2;1;1;serveur;débit délivré 79.13 % / 3 erreurs HTTP;fanoutP99;158.208
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-2;1;1;serveur;débit délivré 79.13 % / 3 erreurs HTTP;ackP50;33.408
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-2;1;1;serveur;débit délivré 79.13 % / 3 erreurs HTTP;cpuPerMoveMs;0.7580010552731375
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-2;1;1;serveur;débit délivré 79.13 % / 3 erreurs HTTP;proxyMemMb;173.2811282962963
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-2;1;1;valide;;fanoutP50;1.812
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-2;1;1;valide;;fanoutP99;64.64
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-2;1;1;valide;;ackP50;1.66
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-2;1;1;valide;;cpuPerMoveMs;1.5352307686459747
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-2;1;1;valide;;proxyMemMb;139.12533178181818
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-2;1;1;valide;;fanoutP50;4.528
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-2;1;1;valide;;fanoutP99;107.264
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-2;1;1;valide;;ackP50;3.736
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-2;1;1;valide;;cpuPerMoveMs;1.159553547220967
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-2;1;1;valide;;proxyMemMb;141.8035918596491
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-2;1;1;serveur;débit délivré 97.49 % / 6 erreurs HTTP;fanoutP50;17.984
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-2;1;1;serveur;débit délivré 97.49 % / 6 erreurs HTTP;fanoutP99;143.872
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-2;1;1;serveur;débit délivré 97.49 % / 6 erreurs HTTP;ackP50;14.816
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-2;1;1;serveur;débit délivré 97.49 % / 6 erreurs HTTP;cpuPerMoveMs;0.9540445812303086
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-2;1;1;serveur;débit délivré 97.49 % / 6 erreurs HTTP;proxyMemMb;143.62821973333334
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-2;1;1;serveur;débit délivré 92.49 % / 9 erreurs HTTP;fanoutP50;38.784
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-2;1;1;serveur;débit délivré 92.49 % / 9 erreurs HTTP;fanoutP99;158.208
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-2;1;1;serveur;débit délivré 92.49 % / 9 erreurs HTTP;ackP50;30.912
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-2;1;1;serveur;débit délivré 92.49 % / 9 erreurs HTTP;cpuPerMoveMs;0.9019834868068274
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-2;1;1;serveur;débit délivré 92.49 % / 9 erreurs HTTP;proxyMemMb;144.42517942857143
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-2;1;1;serveur;débit délivré 92.07 % / 12 erreurs HTTP;fanoutP50;32.191
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-2;1;1;serveur;débit délivré 92.07 % / 12 erreurs HTTP;fanoutP99;144.896
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-2;1;1;serveur;débit délivré 92.07 % / 12 erreurs HTTP;ackP50;25.664
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-2;1;1;serveur;débit délivré 92.07 % / 12 erreurs HTTP;cpuPerMoveMs;0.8109358879860057
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-2;1;1;serveur;débit délivré 92.07 % / 12 erreurs HTTP;proxyMemMb;146.50299733333333
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-2;1;1;serveur;débit délivré 84.38 % / 15 erreurs HTTP;fanoutP50;41.344
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-2;1;1;serveur;débit délivré 84.38 % / 15 erreurs HTTP;fanoutP99;157.184
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-2;1;1;serveur;débit délivré 84.38 % / 15 erreurs HTTP;ackP50;33.152
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-2;1;1;serveur;débit délivré 84.38 % / 15 erreurs HTTP;cpuPerMoveMs;0.8049489383599656
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-2;1;1;serveur;débit délivré 84.38 % / 15 erreurs HTTP;proxyMemMb;146.63006589830508
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-2;1;1;serveur;débit délivré 70.39 % / 33 erreurs HTTP;fanoutP50;60.288
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-2;1;1;serveur;débit délivré 70.39 % / 33 erreurs HTTP;fanoutP99;194.048
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-2;1;1;serveur;débit délivré 70.39 % / 33 erreurs HTTP;ackP50;49.792
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-2;1;1;serveur;débit délivré 70.39 % / 33 erreurs HTTP;cpuPerMoveMs;0.8789118319995481
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-2;1;1;serveur;débit délivré 70.39 % / 33 erreurs HTTP;proxyMemMb;147.69453176470589
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-2;1;1;valide;;fanoutP50;2.043
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-2;1;1;valide;;fanoutP99;69.888
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-2;1;1;valide;;ackP50;1.852
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;1.5767080878777942
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;59.433779200000004
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-2;1;1;serveur;débit délivré 99.01 %;fanoutP50;8.288
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-2;1;1;serveur;débit délivré 99.01 %;fanoutP99;154.112
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-2;1;1;serveur;débit délivré 99.01 %;ackP50;6.672
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-2;1;1;serveur;débit délivré 99.01 %;cpuPerMoveMs;1.216867910852729
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-2;1;1;serveur;débit délivré 99.01 %;proxyMemMb;59.516272640000004
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-2;1;1;serveur;débit délivré 94.19 % / 3 erreurs HTTP;fanoutP50;26.432
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-2;1;1;serveur;débit délivré 94.19 % / 3 erreurs HTTP;fanoutP99;174.592
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-2;1;1;serveur;débit délivré 94.19 % / 3 erreurs HTTP;ackP50;21.056
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-2;1;1;serveur;débit délivré 94.19 % / 3 erreurs HTTP;cpuPerMoveMs;1.0135950106097258
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-2;1;1;serveur;débit délivré 94.19 % / 3 erreurs HTTP;proxyMemMb;59.393365333333335
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-2;1;1;serveur;débit délivré 90.81 % / 5 erreurs HTTP;fanoutP50;40.576
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-2;1;1;serveur;débit délivré 90.81 % / 5 erreurs HTTP;fanoutP99;173.568
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-2;1;1;serveur;débit délivré 90.81 % / 5 erreurs HTTP;ackP50;32.319
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-2;1;1;serveur;débit délivré 90.81 % / 5 erreurs HTTP;cpuPerMoveMs;0.9383575800271464
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-2;1;1;serveur;débit délivré 90.81 % / 5 erreurs HTTP;proxyMemMb;59.42437415384615
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-2;1;1;serveur;débit délivré 84.88 % / 1 erreurs HTTP;fanoutP50;45.696
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-2;1;1;serveur;débit délivré 84.88 % / 1 erreurs HTTP;fanoutP99;173.568
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-2;1;1;serveur;débit délivré 84.88 % / 1 erreurs HTTP;ackP50;35.968
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-2;1;1;serveur;débit délivré 84.88 % / 1 erreurs HTTP;cpuPerMoveMs;0.8862869704812133
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-2;1;1;serveur;débit délivré 84.88 % / 1 erreurs HTTP;proxyMemMb;59.46333222641509
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-2;1;1;serveur;débit délivré 82.37 % / 4 erreurs HTTP;fanoutP50;45.696
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-2;1;1;serveur;débit délivré 82.37 % / 4 erreurs HTTP;fanoutP99;172.544
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-2;1;1;serveur;débit délivré 82.37 % / 4 erreurs HTTP;ackP50;35.968
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-2;1;1;serveur;débit délivré 82.37 % / 4 erreurs HTTP;cpuPerMoveMs;0.8221191845679018
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-2;1;1;serveur;débit délivré 82.37 % / 4 erreurs HTTP;proxyMemMb;59.47414341818182
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-2;1;1;serveur;débit délivré 79.34 % / 5 erreurs HTTP;fanoutP50;46.464
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-2;1;1;serveur;débit délivré 79.34 % / 5 erreurs HTTP;fanoutP99;169.472
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-2;1;1;serveur;débit délivré 79.34 % / 5 erreurs HTTP;ackP50;37.248
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-2;1;1;serveur;débit délivré 79.34 % / 5 erreurs HTTP;cpuPerMoveMs;0.7682199056910096
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-2;1;1;serveur;débit délivré 79.34 % / 5 erreurs HTTP;proxyMemMb;59.50706725925926
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-2;1;1;valide;;fanoutP50;1.556
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-2;1;1;valide;;fanoutP99;27.072
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-2;1;1;valide;;ackP50;1.396
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-2;1;1;valide;;cpuPerMoveMs;1.4478943226184782
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-2;1;1;valide;;proxyMemMb;98.910208
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-2;1;1;valide;;fanoutP50;2.328
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-2;1;1;valide;;fanoutP99;86.784
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-2;1;1;valide;;ackP50;2.011
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-2;1;1;valide;;cpuPerMoveMs;1.1169507313999907
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-2;1;1;valide;;proxyMemMb;98.98594676363636
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-2;1;1;serveur;débit délivré 98.92 %;fanoutP50;12.32
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-2;1;1;serveur;débit délivré 98.92 %;fanoutP99;123.136
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-2;1;1;serveur;débit délivré 98.92 %;ackP50;10.4
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-2;1;1;serveur;débit délivré 98.92 %;cpuPerMoveMs;0.9215493827486051
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-2;1;1;serveur;débit délivré 98.92 %;proxyMemMb;99.1931194385965
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-2;1;1;serveur;débit délivré 95.72 % / 1 erreurs HTTP;fanoutP50;19.904
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-2;1;1;serveur;débit délivré 95.72 % / 1 erreurs HTTP;fanoutP99;134.656
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-2;1;1;serveur;débit délivré 95.72 % / 1 erreurs HTTP;ackP50;15.584
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-2;1;1;serveur;débit délivré 95.72 % / 1 erreurs HTTP;cpuPerMoveMs;0.8454984707490075
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-2;1;1;serveur;débit délivré 95.72 % / 1 erreurs HTTP;proxyMemMb;99.04731621052632
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-2;1;1;serveur;débit délivré 96.32 % / 1 erreurs HTTP;fanoutP50;14.944
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-2;1;1;serveur;débit délivré 96.32 % / 1 erreurs HTTP;fanoutP99;125.184
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-2;1;1;serveur;débit délivré 96.32 % / 1 erreurs HTTP;ackP50;11.936
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-2;1;1;serveur;débit délivré 96.32 % / 1 erreurs HTTP;cpuPerMoveMs;0.7490631975046292
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-2;1;1;serveur;débit délivré 96.32 % / 1 erreurs HTTP;proxyMemMb;99.0424099310345
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-2;1;1;serveur;débit délivré 92.42 % / 1 erreurs HTTP;fanoutP50;26.56
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-2;1;1;serveur;débit délivré 92.42 % / 1 erreurs HTTP;fanoutP99;141.824
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-2;1;1;serveur;débit délivré 92.42 % / 1 erreurs HTTP;ackP50;20.672
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-2;1;1;serveur;débit délivré 92.42 % / 1 erreurs HTTP;cpuPerMoveMs;0.7038994852078965
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-2;1;1;serveur;débit délivré 92.42 % / 1 erreurs HTTP;proxyMemMb;99.09301894736842
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-2;1;1;serveur;débit délivré 84.27 % / 3 erreurs HTTP;fanoutP50;36.992
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-2;1;1;serveur;débit délivré 84.27 % / 3 erreurs HTTP;fanoutP99;145.92
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-2;1;1;serveur;débit délivré 84.27 % / 3 erreurs HTTP;ackP50;28.352
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-2;1;1;serveur;débit délivré 84.27 % / 3 erreurs HTTP;cpuPerMoveMs;0.7127663657445118
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-2;1;1;serveur;débit délivré 84.27 % / 3 erreurs HTTP;proxyMemMb;99.15902138181818
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-2;1;1;valide;;fanoutP50;1.124
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-2;1;1;valide;;fanoutP99;15.392
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-2;1;1;valide;;ackP50;1.108
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-2;1;1;valide;;cpuPerMoveMs;2.1318688012921894
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-2;1;1;valide;;proxyMemMb;77.40258893150684
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-2;1;1;valide;;fanoutP50;1.132
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-2;1;1;valide;;fanoutP99;19.776
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-2;1;1;valide;;ackP50;1.06
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-2;1;1;valide;;cpuPerMoveMs;2.088843947344135
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-2;1;1;valide;;proxyMemMb;60.24661151773049
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-2;1;1;valide;;fanoutP50;1.108
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-2;1;1;valide;;fanoutP99;8.8
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-2;1;1;valide;;ackP50;1.022
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-2;1;1;valide;;cpuPerMoveMs;2.033818042817943
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-2;1;1;valide;;proxyMemMb;37.905005462068964
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-2;1;1;valide;;fanoutP50;1.18
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-2;1;1;valide;;fanoutP99;10.912
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-2;1;1;valide;;ackP50;1.148
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-2;1;1;valide;;cpuPerMoveMs;2.119426094386783
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-2;1;1;valide;;proxyMemMb;63.066435368421054
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-2;1;1;valide;;tlsP50;0
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-2;1;1;valide;;tlsP99;0
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-2;1;1;valide;;tlsP50;142.73725
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-2;1;1;valide;;tlsP99;443.646246
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-2;1;1;valide;;tlsP50;12.669699999999999
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-2;1;1;valide;;tlsP99;68.97247455
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-2;1;1;valide;;tlsP50;12.082411
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-2;1;1;valide;;tlsP99;82.96194317999999
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-2;1;1;valide;;tlsP50;45.594276
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-2;1;1;valide;;tlsP99;112.20319826
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-3;1;1;serveur;débit délivré 99.72 %;fanoutP50;2.744
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-3;1;1;serveur;débit délivré 99.72 %;fanoutP99;59.52
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-3;1;1;serveur;débit délivré 99.72 %;ackP50;2.504
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-3;1;1;serveur;débit délivré 99.72 %;cpuPerMoveMs;2.5683342611838698
+Q2;stair;{"tables":100,"rate":600};nginx-w2;q2-3;1;1;serveur;débit délivré 99.72 %;proxyMemMb;59.513299087719304
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-3;1;1;valide;;fanoutP50;2.104
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-3;1;1;valide;;fanoutP99;53.888
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-3;1;1;valide;;ackP50;1.964
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-3;1;1;valide;;cpuPerMoveMs;2.29003464278627
+Q2;stair;{"tables":500,"rate":600};nginx-w2;q2-3;1;1;valide;;proxyMemMb;163.61464814035088
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 10.94 % / 231 erreurs HTTP / 3600 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 10.94 % / 231 erreurs HTTP / 3600 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 10.94 % / 231 erreurs HTTP / 3600 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 10.94 % / 231 erreurs HTTP / 3600 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);cpuPerMoveMs;41.38741976893453
+Q2;stair;{"tables":1000,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 10.94 % / 231 erreurs HTTP / 3600 WebSockets fermées / proxy arrêté en partie : 2 processus tués (OOM);proxyMemMb;42.68094060606061
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 40.92 % / 308 erreurs HTTP;fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 40.92 % / 308 erreurs HTTP;fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 40.92 % / 308 erreurs HTTP;ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 40.92 % / 308 erreurs HTTP;cpuPerMoveMs;10.937277649549658
+Q2;stair;{"tables":1500,"rate":600};nginx-w2;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table L7PVL) : 426 WebSocket attendu / débit délivré 40.92 % / 308 erreurs HTTP;proxyMemMb;86.1914156521739
+Q2;stair;{"tables":100,"rate":600};direct;q2-3;1;1;valide;;fanoutP50;1.716
+Q2;stair;{"tables":100,"rate":600};direct;q2-3;1;1;valide;;fanoutP99;48
+Q2;stair;{"tables":100,"rate":600};direct;q2-3;1;1;valide;;ackP50;1.564
+Q2;stair;{"tables":100,"rate":600};direct;q2-3;1;1;valide;;cpuPerMoveMs;2.1090300165516007
+Q2;stair;{"tables":500,"rate":600};direct;q2-3;1;1;valide;;fanoutP50;1.092
+Q2;stair;{"tables":500,"rate":600};direct;q2-3;1;1;valide;;fanoutP99;10.592
+Q2;stair;{"tables":500,"rate":600};direct;q2-3;1;1;valide;;ackP50;1.076
+Q2;stair;{"tables":500,"rate":600};direct;q2-3;1;1;valide;;cpuPerMoveMs;1.9172744552397087
+Q2;stair;{"tables":1000,"rate":600};direct;q2-3;1;1;valide;;fanoutP50;2.504
+Q2;stair;{"tables":1000,"rate":600};direct;q2-3;1;1;valide;;fanoutP99;50.048
+Q2;stair;{"tables":1000,"rate":600};direct;q2-3;1;1;valide;;ackP50;2.328
+Q2;stair;{"tables":1000,"rate":600};direct;q2-3;1;1;valide;;cpuPerMoveMs;2.246360500225907
+Q2;stair;{"tables":1500,"rate":600};direct;q2-3;1;1;valide;;fanoutP50;1.084
+Q2;stair;{"tables":1500,"rate":600};direct;q2-3;1;1;valide;;fanoutP99;49.28
+Q2;stair;{"tables":1500,"rate":600};direct;q2-3;1;1;valide;;ackP50;1.076
+Q2;stair;{"tables":1500,"rate":600};direct;q2-3;1;1;valide;;cpuPerMoveMs;1.9333282998808172
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-3;1;1;valide;;fanoutP50;2.696
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-3;1;1;valide;;fanoutP99;26.56
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-3;1;1;valide;;ackP50;2.488
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-3;1;1;valide;;cpuPerMoveMs;2.338062596569105
+Q2;stair;{"tables":100,"rate":600};caddy-prod;q2-3;1;1;valide;;proxyMemMb;74.57848496551725
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-3;1;1;serveur;2 erreurs HTTP;fanoutP50;3.56
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-3;1;1;serveur;2 erreurs HTTP;fanoutP99;34.432
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-3;1;1;serveur;2 erreurs HTTP;ackP50;3.432
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-3;1;1;serveur;2 erreurs HTTP;cpuPerMoveMs;3.335873722834082
+Q2;stair;{"tables":500,"rate":600};caddy-prod;q2-3;1;1;serveur;2 erreurs HTTP;proxyMemMb;234.42302432653062
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 1 erreurs HTTP / 2345 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 1 erreurs HTTP / 2345 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 1 erreurs HTTP / 2345 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / 1 erreurs HTTP / 2345 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};caddy-prod;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table 957BA) : réseau : TypeError: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch() / débit délivré 0.00 % / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP50;2.696
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP99;36.224
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-3;1;1;valide;;ackP50;2.264
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-3;1;1;valide;;cpuPerMoveMs;2.406999023623679
+Q2;stair;{"tables":100,"rate":600};haproxy-t2;q2-3;1;1;valide;;proxyMemMb;38.591303344262286
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP50;2.36
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP99;200.192
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-3;1;1;valide;;ackP50;2.168
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-3;1;1;valide;;cpuPerMoveMs;2.505588463376729
+Q2;stair;{"tables":500,"rate":600};haproxy-t2;q2-3;1;1;valide;;proxyMemMb;95.53389037037037
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-3;1;3;mesure;mise en place en retard;fanoutP50;1.468
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-3;1;3;mesure;mise en place en retard;fanoutP99;16.832
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-3;1;3;mesure;mise en place en retard;ackP50;1.46
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-3;1;3;mesure;mise en place en retard;cpuPerMoveMs;2.2860572459482342
+Q2;stair;{"tables":1000,"rate":600};haproxy-t2;q2-3;1;3;mesure;mise en place en retard;proxyMemMb;168.3026602666667
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP50;2.104
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-3;1;1;valide;;fanoutP99;105.728
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-3;1;1;valide;;ackP50;1.876
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-3;1;1;valide;;cpuPerMoveMs;2.3312691090663265
+Q2;stair;{"tables":1500,"rate":600};haproxy-t2;q2-3;1;1;valide;;proxyMemMb;239.60055606557376
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-3;1;1;valide;;fanoutP50;3
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-3;1;1;valide;;fanoutP99;87.808
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-3;1;1;valide;;ackP50;2.584
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-3;1;1;valide;;cpuPerMoveMs;2.5819159916605976
+Q2;stair;{"tables":100,"rate":600};pingora-http;q2-3;1;1;valide;;proxyMemMb;60.32278068965517
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 1960 WebSockets fermées / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 1960 WebSockets fermées / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 1960 WebSockets fermées / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / 1960 WebSockets fermées / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1000,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);fanoutP99;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);ackP50;NaN
+Q2;stair;{"tables":1500,"rate":600};pingora-http;q2-3;1;1;serveur;étape interrompue : Error: WebSocket refusée (table BS9DZ) : réseau : TypeError: ECONNREFUSED: Unable to connect. Is the computer able to access the url? / débit délivré 0.00 % / proxy arrêté (OOM true);cpuPerMoveMs;Infinity
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-3;1;2;valide;;fanoutP50;2.776
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-3;1;2;valide;;fanoutP99;140.8
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-3;1;2;valide;;ackP50;2.408
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-3;1;2;valide;;cpuPerMoveMs;1.6203200440885637
+Q2;knee;{"tables":250,"rate":1000};nginx-w2;q2-3;1;2;valide;;proxyMemMb;99.09716764444445
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-3;1;3;serveur;débit délivré 99.30 %;fanoutP50;9.056
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-3;1;3;serveur;débit délivré 99.30 %;fanoutP99;156.16
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-3;1;3;serveur;débit délivré 99.30 %;ackP50;7.056
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-3;1;3;serveur;débit délivré 99.30 %;cpuPerMoveMs;1.2032554420675545
+Q2;knee;{"tables":250,"rate":1500};nginx-w2;q2-3;1;3;serveur;débit délivré 99.30 %;proxyMemMb;98.85348730434784
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-3;1;3;serveur;débit délivré 90.75 %;fanoutP50;50.304
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-3;1;3;serveur;débit délivré 90.75 %;fanoutP99;176.64
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-3;1;3;serveur;débit délivré 90.75 %;ackP50;40.064
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-3;1;3;serveur;débit délivré 90.75 %;cpuPerMoveMs;1.050722408371488
+Q2;knee;{"tables":250,"rate":2000};nginx-w2;q2-3;1;3;serveur;débit délivré 90.75 %;proxyMemMb;98.95766817391305
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-3;1;3;serveur;débit délivré 85.96 % / 2 erreurs HTTP;fanoutP50;50.56
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-3;1;3;serveur;débit délivré 85.96 % / 2 erreurs HTTP;fanoutP99;188.928
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-3;1;3;serveur;débit délivré 85.96 % / 2 erreurs HTTP;ackP50;39.04
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-3;1;3;serveur;débit délivré 85.96 % / 2 erreurs HTTP;cpuPerMoveMs;0.9787181145436405
+Q2;knee;{"tables":250,"rate":2300};nginx-w2;q2-3;1;3;serveur;débit délivré 85.96 % / 2 erreurs HTTP;proxyMemMb;98.80055466666666
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-3;1;3;mesure;débit délivré 73.29 % / générateur saturé (L1) : p99,9 commun non retenu / 3 erreurs HTTP;fanoutP50;65.792
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-3;1;3;mesure;débit délivré 73.29 % / générateur saturé (L1) : p99,9 commun non retenu / 3 erreurs HTTP;fanoutP99;222.72
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-3;1;3;mesure;débit délivré 73.29 % / générateur saturé (L1) : p99,9 commun non retenu / 3 erreurs HTTP;ackP50;50.048
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-3;1;3;mesure;débit délivré 73.29 % / générateur saturé (L1) : p99,9 commun non retenu / 3 erreurs HTTP;cpuPerMoveMs;1.0121587126385527
+Q2;knee;{"tables":250,"rate":2600};nginx-w2;q2-3;1;3;mesure;débit délivré 73.29 % / générateur saturé (L1) : p99,9 commun non retenu / 3 erreurs HTTP;proxyMemMb;98.85678191304348
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-3;1;3;serveur;débit délivré 48.68 % / 7 erreurs HTTP;fanoutP50;113.92
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-3;1;3;serveur;débit délivré 48.68 % / 7 erreurs HTTP;fanoutP99;347.136
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-3;1;3;serveur;débit délivré 48.68 % / 7 erreurs HTTP;ackP50;86.272
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-3;1;3;serveur;débit délivré 48.68 % / 7 erreurs HTTP;cpuPerMoveMs;1.3942012295443065
+Q2;knee;{"tables":250,"rate":2900};nginx-w2;q2-3;1;3;serveur;débit délivré 48.68 % / 7 erreurs HTTP;proxyMemMb;98.90107977142856
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-3;1;3;mesure;débit délivré 56.22 % / sonde : boucle d'événements p99 1.002 ms / 6 erreurs HTTP;fanoutP50;88.32
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-3;1;3;mesure;débit délivré 56.22 % / sonde : boucle d'événements p99 1.002 ms / 6 erreurs HTTP;fanoutP99;232.96
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-3;1;3;mesure;débit délivré 56.22 % / sonde : boucle d'événements p99 1.002 ms / 6 erreurs HTTP;ackP50;67.84
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-3;1;3;mesure;débit délivré 56.22 % / sonde : boucle d'événements p99 1.002 ms / 6 erreurs HTTP;cpuPerMoveMs;1.0825688303185277
+Q2;knee;{"tables":250,"rate":3200};nginx-w2;q2-3;1;3;mesure;débit délivré 56.22 % / sonde : boucle d'événements p99 1.002 ms / 6 erreurs HTTP;proxyMemMb;98.9144945116279
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-3;1;1;serveur;débit délivré 95.35 %;fanoutP50;3.128
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-3;1;1;serveur;débit délivré 95.35 %;fanoutP99;361.472
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-3;1;1;serveur;débit délivré 95.35 %;ackP50;2.68
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-3;1;1;serveur;débit délivré 95.35 %;cpuPerMoveMs;1.8453580696738743
+Q2;knee;{"tables":250,"rate":1000};haproxy-t2;q2-3;1;1;serveur;débit délivré 95.35 %;proxyMemMb;59.67767218604651
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-3;1;1;serveur;débit délivré 81.26 %;fanoutP50;72.448
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-3;1;1;serveur;débit délivré 81.26 %;fanoutP99;338.944
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-3;1;1;serveur;débit délivré 81.26 %;ackP50;59.52
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-3;1;1;serveur;débit délivré 81.26 %;cpuPerMoveMs;1.6192524723844588
+Q2;knee;{"tables":250,"rate":1500};haproxy-t2;q2-3;1;1;serveur;débit délivré 81.26 %;proxyMemMb;59.775692799999995
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-3;1;1;serveur;débit délivré 65.18 % / 3 erreurs HTTP;fanoutP50;114.432
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-3;1;1;serveur;débit délivré 65.18 % / 3 erreurs HTTP;fanoutP99;297.984
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-3;1;1;serveur;débit délivré 65.18 % / 3 erreurs HTTP;ackP50;87.808
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-3;1;1;serveur;débit délivré 65.18 % / 3 erreurs HTTP;cpuPerMoveMs;1.549330738097014
+Q2;knee;{"tables":250,"rate":2000};haproxy-t2;q2-3;1;1;serveur;débit délivré 65.18 % / 3 erreurs HTTP;proxyMemMb;59.76087405714286
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-3;1;1;serveur;débit délivré 68.84 % / 8 erreurs HTTP;fanoutP50;88.32
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-3;1;1;serveur;débit délivré 68.84 % / 8 erreurs HTTP;fanoutP99;258.56
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-3;1;1;serveur;débit délivré 68.84 % / 8 erreurs HTTP;ackP50;66.816
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-3;1;1;serveur;débit délivré 68.84 % / 8 erreurs HTTP;cpuPerMoveMs;1.2832048221791625
+Q2;knee;{"tables":250,"rate":2300};haproxy-t2;q2-3;1;1;serveur;débit délivré 68.84 % / 8 erreurs HTTP;proxyMemMb;59.76032492307692
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-3;1;1;serveur;débit délivré 67.36 % / 6 erreurs HTTP;fanoutP50;77.056
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-3;1;1;serveur;débit délivré 67.36 % / 6 erreurs HTTP;fanoutP99;246.272
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-3;1;1;serveur;débit délivré 67.36 % / 6 erreurs HTTP;ackP50;60.288
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-3;1;1;serveur;débit délivré 67.36 % / 6 erreurs HTTP;cpuPerMoveMs;1.1299349760531603
+Q2;knee;{"tables":250,"rate":2600};haproxy-t2;q2-3;1;1;serveur;débit délivré 67.36 % / 6 erreurs HTTP;proxyMemMb;59.70183964444445
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-3;1;1;serveur;débit délivré 59.90 % / 4 erreurs HTTP;fanoutP50;84.736
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-3;1;1;serveur;débit délivré 59.90 % / 4 erreurs HTTP;fanoutP99;287.744
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-3;1;1;serveur;débit délivré 59.90 % / 4 erreurs HTTP;ackP50;64.896
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-3;1;1;serveur;débit délivré 59.90 % / 4 erreurs HTTP;cpuPerMoveMs;1.1299664230744266
+Q2;knee;{"tables":250,"rate":2900};haproxy-t2;q2-3;1;1;serveur;débit délivré 59.90 % / 4 erreurs HTTP;proxyMemMb;59.720317155555556
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-3;1;1;serveur;débit délivré 58.14 % / 9 erreurs HTTP;fanoutP50;83.712
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-3;1;1;serveur;débit délivré 58.14 % / 9 erreurs HTTP;fanoutP99;228.864
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-3;1;1;serveur;débit délivré 58.14 % / 9 erreurs HTTP;ackP50;63.872
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-3;1;1;serveur;débit délivré 58.14 % / 9 erreurs HTTP;cpuPerMoveMs;1.062820558735605
+Q2;knee;{"tables":250,"rate":3200};haproxy-t2;q2-3;1;1;serveur;débit délivré 58.14 % / 9 erreurs HTTP;proxyMemMb;59.75814243902439
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-3;1;1;serveur;débit délivré 95.46 %;fanoutP50;5.584
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-3;1;1;serveur;débit délivré 95.46 %;fanoutP99;396.288
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-3;1;1;serveur;débit délivré 95.46 %;ackP50;4.528
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-3;1;1;serveur;débit délivré 95.46 %;cpuPerMoveMs;1.8607439948714568
+Q2;knee;{"tables":250,"rate":1000};pingora-http;q2-3;1;1;serveur;débit délivré 95.46 %;proxyMemMb;141.9317343255814
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-3;1;1;serveur;débit délivré 81.63 % / 3 erreurs HTTP;fanoutP50;92.416
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-3;1;1;serveur;débit délivré 81.63 % / 3 erreurs HTTP;fanoutP99;306.176
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-3;1;1;serveur;débit délivré 81.63 % / 3 erreurs HTTP;ackP50;71.936
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-3;1;1;serveur;débit délivré 81.63 % / 3 erreurs HTTP;cpuPerMoveMs;1.6454837642242488
+Q2;knee;{"tables":250,"rate":1500};pingora-http;q2-3;1;1;serveur;débit délivré 81.63 % / 3 erreurs HTTP;proxyMemMb;144.6705152
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-3;1;1;serveur;débit délivré 63.28 % / 20 erreurs HTTP;fanoutP50;110.848
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-3;1;1;serveur;débit délivré 63.28 % / 20 erreurs HTTP;fanoutP99;363.52
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-3;1;1;serveur;débit délivré 63.28 % / 20 erreurs HTTP;ackP50;86.784
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-3;1;1;serveur;débit délivré 63.28 % / 20 erreurs HTTP;cpuPerMoveMs;1.562221458420015
+Q2;knee;{"tables":250,"rate":2000};pingora-http;q2-3;1;1;serveur;débit délivré 63.28 % / 20 erreurs HTTP;proxyMemMb;146.0070938947368
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-3;1;1;serveur;débit délivré 70.04 % / 20 erreurs HTTP;fanoutP50;84.736
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-3;1;1;serveur;débit délivré 70.04 % / 20 erreurs HTTP;fanoutP99;258.56
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-3;1;1;serveur;débit délivré 70.04 % / 20 erreurs HTTP;ackP50;68.352
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-3;1;1;serveur;débit délivré 70.04 % / 20 erreurs HTTP;cpuPerMoveMs;1.2775691860014955
+Q2;knee;{"tables":250,"rate":2300};pingora-http;q2-3;1;1;serveur;débit délivré 70.04 % / 20 erreurs HTTP;proxyMemMb;147.286016
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-3;1;1;serveur;débit délivré 61.52 % / 35 erreurs HTTP;fanoutP50;92.416
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-3;1;1;serveur;débit délivré 61.52 % / 35 erreurs HTTP;fanoutP99;279.552
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-3;1;1;serveur;débit délivré 61.52 % / 35 erreurs HTTP;ackP50;70.912
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-3;1;1;serveur;débit délivré 61.52 % / 35 erreurs HTTP;cpuPerMoveMs;1.2852998756417993
+Q2;knee;{"tables":250,"rate":2600};pingora-http;q2-3;1;1;serveur;débit délivré 61.52 % / 35 erreurs HTTP;proxyMemMb;147.52693527272726
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-3;1;1;serveur;débit délivré 53.81 % / 54 erreurs HTTP;fanoutP50;101.12
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-3;1;1;serveur;débit délivré 53.81 % / 54 erreurs HTTP;fanoutP99;281.6
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-3;1;1;serveur;débit délivré 53.81 % / 54 erreurs HTTP;ackP50;77.568
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-3;1;1;serveur;débit délivré 53.81 % / 54 erreurs HTTP;cpuPerMoveMs;1.2916606507959343
+Q2;knee;{"tables":250,"rate":2900};pingora-http;q2-3;1;1;serveur;débit délivré 53.81 % / 54 erreurs HTTP;proxyMemMb;149.4209810731707
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-3;1;1;serveur;débit délivré 48.14 % / 52 erreurs HTTP;fanoutP50;108.288
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-3;1;1;serveur;débit délivré 48.14 % / 52 erreurs HTTP;fanoutP99;287.744
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-3;1;1;serveur;débit délivré 48.14 % / 52 erreurs HTTP;ackP50;81.152
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-3;1;1;serveur;débit délivré 48.14 % / 52 erreurs HTTP;cpuPerMoveMs;1.3276532153485114
+Q2;knee;{"tables":250,"rate":3200};pingora-http;q2-3;1;1;serveur;débit délivré 48.14 % / 52 erreurs HTTP;proxyMemMb;149.63963345454545
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-3;1;2;valide;;fanoutP50;3.752
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-3;1;2;valide;;fanoutP99;89.344
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-3;1;2;valide;;ackP50;3.464
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-3;1;2;valide;;cpuPerMoveMs;1.709440395760906
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;q2-3;1;2;valide;;proxyMemMb;157.51512436363637
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-3;1;3;serveur;débit délivré 94.03 %;fanoutP50;42.624
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-3;1;3;serveur;débit délivré 94.03 %;fanoutP99;217.6
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-3;1;3;serveur;débit délivré 94.03 %;ackP50;32.704
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-3;1;3;serveur;débit délivré 94.03 %;cpuPerMoveMs;1.3789783934790787
+Q2;knee;{"tables":250,"rate":1500};caddy-prod;q2-3;1;3;serveur;débit délivré 94.03 %;proxyMemMb;164.4836864
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-3;1;3;mesure;débit délivré 83.45 % / générateur saturé (L1) : p99,9 commun non retenu / 1 erreurs HTTP;fanoutP50;62.848
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-3;1;3;mesure;débit délivré 83.45 % / générateur saturé (L1) : p99,9 commun non retenu / 1 erreurs HTTP;fanoutP99;227.84
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-3;1;3;mesure;débit délivré 83.45 % / générateur saturé (L1) : p99,9 commun non retenu / 1 erreurs HTTP;ackP50;47.232
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-3;1;3;mesure;débit délivré 83.45 % / générateur saturé (L1) : p99,9 commun non retenu / 1 erreurs HTTP;cpuPerMoveMs;1.1811736529260273
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;q2-3;1;3;mesure;débit délivré 83.45 % / générateur saturé (L1) : p99,9 commun non retenu / 1 erreurs HTTP;proxyMemMb;170.52143330232556
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-3;1;3;serveur;débit délivré 75.60 % / 2 erreurs HTTP;fanoutP50;72.96
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-3;1;3;serveur;débit délivré 75.60 % / 2 erreurs HTTP;fanoutP99;232.96
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-3;1;3;serveur;débit délivré 75.60 % / 2 erreurs HTTP;ackP50;53.12
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-3;1;3;serveur;débit délivré 75.60 % / 2 erreurs HTTP;cpuPerMoveMs;1.1333386121919897
+Q2;knee;{"tables":250,"rate":2300};caddy-prod;q2-3;1;3;serveur;débit délivré 75.60 % / 2 erreurs HTTP;proxyMemMb;171.49904372093022
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-3;1;3;serveur;débit délivré 59.66 % / 1 erreurs HTTP;fanoutP50;97.024
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-3;1;3;serveur;débit délivré 59.66 % / 1 erreurs HTTP;fanoutP99;281.6
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-3;1;3;serveur;débit délivré 59.66 % / 1 erreurs HTTP;ackP50;73.984
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-3;1;3;serveur;débit délivré 59.66 % / 1 erreurs HTTP;cpuPerMoveMs;1.270463377095163
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;q2-3;1;3;serveur;débit délivré 59.66 % / 1 erreurs HTTP;proxyMemMb;171.688448
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-3;1;3;mesure;débit délivré 63.00 % / générateur saturé (L1) : p99,9 commun non retenu / 2 erreurs HTTP;fanoutP50;79.616
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-3;1;3;mesure;débit délivré 63.00 % / générateur saturé (L1) : p99,9 commun non retenu / 2 erreurs HTTP;fanoutP99;246.272
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-3;1;3;mesure;débit délivré 63.00 % / générateur saturé (L1) : p99,9 commun non retenu / 2 erreurs HTTP;ackP50;59.008
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-3;1;3;mesure;débit délivré 63.00 % / générateur saturé (L1) : p99,9 commun non retenu / 2 erreurs HTTP;cpuPerMoveMs;1.0803669779018803
+Q2;knee;{"tables":250,"rate":2900};caddy-prod;q2-3;1;3;mesure;débit délivré 63.00 % / générateur saturé (L1) : p99,9 commun non retenu / 2 erreurs HTTP;proxyMemMb;173.48149638095236
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-3;1;3;serveur;débit délivré 54.25 % / 2 erreurs HTTP;fanoutP50;89.344
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-3;1;3;serveur;débit délivré 54.25 % / 2 erreurs HTTP;fanoutP99;249.344
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-3;1;3;serveur;débit délivré 54.25 % / 2 erreurs HTTP;ackP50;67.328
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-3;1;3;serveur;débit délivré 54.25 % / 2 erreurs HTTP;cpuPerMoveMs;1.1307067130897426
+Q2;knee;{"tables":250,"rate":3200};caddy-prod;q2-3;1;3;serveur;débit délivré 54.25 % / 2 erreurs HTTP;proxyMemMb;173.5753015652174
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-3;1;1;valide;;fanoutP50;1.732
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-3;1;1;valide;;fanoutP99;40.32
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-3;1;1;valide;;ackP50;1.596
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-3;1;1;valide;;cpuPerMoveMs;2.4089754984366842
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};haproxy-t2;q2-3;1;1;valide;;proxyMemMb;37.854305947826084
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-3;1;1;valide;;fanoutP50;1.796
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-3;1;1;valide;;fanoutP99;44.672
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-3;1;1;valide;;ackP50;1.66
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-3;1;1;valide;;cpuPerMoveMs;2.4537358717793114
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};nginx-w2;q2-3;1;1;valide;;proxyMemMb;60.262236884955755
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-3;1;2;valide;;fanoutP50;1.9
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-3;1;2;valide;;fanoutP99;90.368
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-3;1;2;valide;;ackP50;1.82
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-3;1;2;valide;;cpuPerMoveMs;2.485043450025426
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;q2-3;1;2;valide;;proxyMemMb;74.91605370434783
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-3;1;1;valide;;fanoutP50;2.328
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-3;1;1;valide;;fanoutP99;87.296
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-3;1;1;valide;;ackP50;2.2
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-3;1;1;valide;;cpuPerMoveMs;2.539956123097407
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};pingora-http;q2-3;1;1;valide;;proxyMemMb;63.51172266666666
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-3;1;1;valide;;tlsP50;465.187809
+Q2;storm;{"connections":2000,"windowS":2};pingora-http;q2-3;1;1;valide;;tlsP99;1120.37994274
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-3;1;1;valide;;tlsP50;617.467841
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;q2-3;1;1;valide;;tlsP99;1540.039344
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-3;1;1;valide;;tlsP50;684.9664065
+Q2;storm;{"connections":2000,"windowS":2};haproxy-t2;q2-3;1;1;valide;;tlsP99;1541.75739035
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-3;1;1;valide;;tlsP50;0
+Q2;storm;{"connections":2000,"windowS":2};direct;q2-3;1;1;valide;;tlsP99;0
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-3;1;1;valide;;tlsP50;709.748387
+Q2;storm;{"connections":2000,"windowS":2};nginx-w2;q2-3;1;1;valide;;tlsP99;1344.527305

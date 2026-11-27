@@ -1,0 +1,61 @@
+question;scénario;point;config;vm;bloc;essai;état;raisons;mesure;valeur
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;fanoutP50;0.201
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;fanoutP99;0.3045
+Q1;micro;{"tables":100,"rate":1000};direct;local;1;1;valide;;ackP50;0.163
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;local;1;1;valide;;fanoutP50;0.3545
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;local;1;1;valide;;fanoutP99;0.5255
+Q1;micro;{"tables":100,"rate":1000};pingora-relay;local;1;1;valide;;ackP50;0.2885
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;fanoutP50;0.3345
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;fanoutP99;0.4305
+Q1;micro;{"tables":100,"rate":1000};pingora-relay-rustls;local;1;1;valide;;ackP50;0.2845
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;fanoutP50;0.3545
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;fanoutP99;0.5975
+Q1;micro;{"tables":100,"rate":1000};tokio-relay-mt2;local;1;1;valide;;ackP50;0.3485
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;fanoutP50;0.4145
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;fanoutP99;0.6775
+Q1;micro;{"tables":100,"rate":1000};pingora-http;local;1;1;valide;;ackP50;0.3645
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;local;1;1;mesure;vérification du proxy;fanoutP50;0.3725
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;local;1;1;mesure;vérification du proxy;fanoutP99;0.6375
+Q1;micro;{"tables":100,"rate":1000};caddy-prod;local;1;1;mesure;vérification du proxy;ackP50;0.3485
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;fanoutP50;0.3045
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;fanoutP99;0.4165
+Q1;micro;{"tables":100,"rate":1000};nginx-w2;local;1;1;valide;;ackP50;0.2685
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;local;1;1;valide;;fanoutP50;0.3245
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;local;1;1;valide;;fanoutP99;0.4725
+Q1;micro;{"tables":100,"rate":1000};haproxy-t2;local;1;1;valide;;ackP50;0.2945
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;fanoutP50;0.3305
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;fanoutP99;0.4645
+Q1;micro;{"tables":100,"rate":4000};pingora-relay-rustls;local;1;1;valide;;ackP50;0.2745
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;local;1;1;mesure;vérification du proxy;fanoutP50;0.3485
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;local;1;1;mesure;vérification du proxy;fanoutP99;0.4965
+Q1;micro;{"tables":100,"rate":4000};caddy-prod;local;1;1;mesure;vérification du proxy;ackP50;0.3005
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;local;1;1;valide;;fanoutP50;0.3545
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;local;1;1;valide;;fanoutP99;0.4245
+Q1;micro;{"tables":100,"rate":4000};pingora-relay;local;1;1;valide;;ackP50;0.2825
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;fanoutP50;0.3065
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;fanoutP99;0.4145
+Q1;micro;{"tables":100,"rate":4000};nginx-w2;local;1;1;valide;;ackP50;0.2685
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;fanoutP50;0.203
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;fanoutP99;0.2805
+Q1;micro;{"tables":100,"rate":4000};direct;local;1;1;valide;;ackP50;0.168
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;fanoutP50;0.3865
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;fanoutP99;0.4805
+Q1;micro;{"tables":100,"rate":4000};pingora-http;local;1;1;valide;;ackP50;0.3325
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;local;1;1;valide;;fanoutP50;0.3305
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;local;1;1;valide;;fanoutP99;0.6175
+Q1;micro;{"tables":100,"rate":4000};haproxy-t2;local;1;1;valide;;ackP50;0.3005
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;fanoutP50;0.3405
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;fanoutP99;0.4945
+Q1;micro;{"tables":100,"rate":4000};tokio-relay-mt2;local;1;1;valide;;ackP50;0.3265
+Q2;steady;{"tables":100,"rate":600};direct;local;1;1;valide;;fanoutP50;0.281
+Q2;steady;{"tables":100,"rate":600};direct;local;1;1;valide;;fanoutP99;0.774
+Q2;steady;{"tables":100,"rate":600};direct;local;1;1;valide;;ackP50;0.254
+Q2;steady;{"tables":100,"rate":600};caddy-prod;local;1;1;valide;;fanoutP50;0.514
+Q2;steady;{"tables":100,"rate":600};caddy-prod;local;1;1;valide;;fanoutP99;1.06
+Q2;steady;{"tables":100,"rate":600};caddy-prod;local;1;1;valide;;ackP50;0.546
+Q2;steady;{"tables":1000,"rate":600};direct;local;1;1;valide;;fanoutP50;0.289
+Q2;steady;{"tables":1000,"rate":600};direct;local;1;1;valide;;fanoutP99;0.93
+Q2;steady;{"tables":1000,"rate":600};direct;local;1;1;valide;;ackP50;0.261
+Q2;steady;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;fanoutP50;0.522
+Q2;steady;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;fanoutP99;1.516
+Q2;steady;{"tables":1000,"rate":600};caddy-prod;local;1;1;valide;;ackP50;0.554

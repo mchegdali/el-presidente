@@ -1,0 +1,7 @@
+{
+  "images": "bun run images.ts --q1-sut root@62.238.5.124 --q1-sut-ip 10.0.0.10 --q1-gen root@62.238.15.131 --q1-gen-ip 10.0.0.11 --q2-suts 10.0.0.22,10.0.0.24,10.0.0.26 --helper root@46.62.162.189 --helper-ip 10.0.0.23",
+  "q1": "bun run run.ts --question Q1 --vm q1 --cores 4 --skip-build --blocks 5 --until HH:MM --sut root@62.238.5.124 --sut-ip 10.0.0.10 --gen root@62.238.15.131 --gen-ip 10.0.0.11",
+  "q2-1": "bun run run.ts --question Q2 --vm q2-1 --cores 2 --skip-build --blocks 5 --until HH:MM --sut root@46.62.166.31 --sut-ip 10.0.0.22 --gen root@46.62.162.189 --gen-ip 10.0.0.23",
+  "q2-2": "bun run run.ts --question Q2 --vm q2-2 --cores 2 --skip-build --blocks 5 --until HH:MM --sut root@62.238.10.184 --sut-ip 10.0.0.24 --gen root@62.238.13.26 --gen-ip 10.0.0.25",
+  "q2-3": "bun run run.ts --question Q2 --vm q2-3 --cores 2 --skip-build --blocks 5 --until HH:MM --sut root@62.238.5.22 --sut-ip 10.0.0.26 --gen root@2.29.17.94 --gen-ip 10.0.0.27"
+}

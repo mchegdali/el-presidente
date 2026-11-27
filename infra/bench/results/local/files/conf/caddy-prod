@@ -1,0 +1,31 @@
+# Caddy du banc = Caddyfile de production (infra/images/Caddyfile), à deux différences près,
+# sans effet sur le chemin d'une requête : certificat auto-signé du banc au lieu d'ACME, et pas
+# de redirection HTTP → HTTPS. Mêmes protocoles (h1, h2, h3), mêmes en-têtes, même amont.
+# GOMAXPROCS, GOGC, GOMEMLIMIT : variables d'environnement du conteneur (matrix.ts).
+{
+	admin off
+	persist_config off
+	skip_install_trust
+	auto_https disable_redirects
+	servers {
+		protocols h1 h2 h3
+	}
+}
+
+:443 {
+	tls /certs/bench.crt /certs/bench.key {
+		protocols tls1.3
+	}
+
+	header {
+		Strict-Transport-Security "max-age=63072000; includeSubDomains"
+		-Server
+	}
+
+	respond /metrics 404
+
+	reverse_proxy unix//run/presidente/api.sock {
+		header_up X-Real-IP {remote_host}
+		header_up X-Real-Port {remote_port}
+	}
+}

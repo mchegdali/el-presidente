@@ -1,0 +1,95 @@
+question;scénario;point;config;vm;bloc;essai;état;raisons;mesure;valeur
+Q2;knee;{"tables":250,"rate":1000};direct;local;1;1;valide;;fanoutP50;0.277
+Q2;knee;{"tables":250,"rate":1000};direct;local;1;1;valide;;fanoutP99;0.582
+Q2;knee;{"tables":250,"rate":1000};direct;local;1;1;valide;;ackP50;0.246
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;fanoutP50;0.469
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;fanoutP99;0.838
+Q2;knee;{"tables":250,"rate":1000};caddy-prod;local;1;1;valide;;ackP50;0.489
+Q2;knee;{"tables":250,"rate":1400};direct;local;1;1;valide;;fanoutP50;0.269
+Q2;knee;{"tables":250,"rate":1400};direct;local;1;1;valide;;fanoutP99;0.77
+Q2;knee;{"tables":250,"rate":1400};direct;local;1;1;valide;;ackP50;0.239
+Q2;knee;{"tables":250,"rate":1400};caddy-prod;local;1;1;valide;;fanoutP50;0.481
+Q2;knee;{"tables":250,"rate":1400};caddy-prod;local;1;1;valide;;fanoutP99;1.156
+Q2;knee;{"tables":250,"rate":1400};caddy-prod;local;1;1;valide;;ackP50;0.514
+Q2;knee;{"tables":250,"rate":1800};direct;local;1;1;valide;;fanoutP50;0.245
+Q2;knee;{"tables":250,"rate":1800};direct;local;1;1;valide;;fanoutP99;0.786
+Q2;knee;{"tables":250,"rate":1800};direct;local;1;1;valide;;ackP50;0.22
+Q2;knee;{"tables":250,"rate":1800};caddy-prod;local;1;1;valide;;fanoutP50;0.441
+Q2;knee;{"tables":250,"rate":1800};caddy-prod;local;1;1;valide;;fanoutP99;0.958
+Q2;knee;{"tables":250,"rate":1800};caddy-prod;local;1;1;valide;;ackP50;0.471
+Q2;knee;{"tables":250,"rate":2000};direct;local;1;1;valide;;fanoutP50;0.229
+Q2;knee;{"tables":250,"rate":2000};direct;local;1;1;valide;;fanoutP99;0.67
+Q2;knee;{"tables":250,"rate":2000};direct;local;1;1;valide;;ackP50;0.209
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;fanoutP50;0.441
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;fanoutP99;1.036
+Q2;knee;{"tables":250,"rate":2000};caddy-prod;local;1;1;valide;;ackP50;0.471
+Q2;knee;{"tables":250,"rate":2200};caddy-prod;local;1;1;valide;;fanoutP50;0.435
+Q2;knee;{"tables":250,"rate":2200};caddy-prod;local;1;1;valide;;fanoutP99;1.892
+Q2;knee;{"tables":250,"rate":2200};caddy-prod;local;1;1;valide;;ackP50;0.461
+Q2;knee;{"tables":250,"rate":2200};direct;local;1;1;valide;;fanoutP50;0.221
+Q2;knee;{"tables":250,"rate":2200};direct;local;1;1;valide;;fanoutP99;1.34
+Q2;knee;{"tables":250,"rate":2200};direct;local;1;1;valide;;ackP50;0.199
+Q2;knee;{"tables":250,"rate":2400};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.092 ms;fanoutP50;0.443
+Q2;knee;{"tables":250,"rate":2400};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.092 ms;fanoutP99;0.966
+Q2;knee;{"tables":250,"rate":2400};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.092 ms;ackP50;0.471
+Q2;knee;{"tables":250,"rate":2400};direct;local;1;1;valide;;fanoutP50;0.239
+Q2;knee;{"tables":250,"rate":2400};direct;local;1;1;valide;;fanoutP99;0.726
+Q2;knee;{"tables":250,"rate":2400};direct;local;1;1;valide;;ackP50;0.214
+Q2;knee;{"tables":250,"rate":2600};direct;local;1;1;valide;;fanoutP50;0.238
+Q2;knee;{"tables":250,"rate":2600};direct;local;1;1;valide;;fanoutP99;0.782
+Q2;knee;{"tables":250,"rate":2600};direct;local;1;1;valide;;ackP50;0.214
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;fanoutP50;0.445
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;fanoutP99;1.412
+Q2;knee;{"tables":250,"rate":2600};caddy-prod;local;1;1;valide;;ackP50;0.473
+Q2;knee;{"tables":250,"rate":2800};caddy-prod;local;1;1;valide;;fanoutP50;0.447
+Q2;knee;{"tables":250,"rate":2800};caddy-prod;local;1;1;valide;;fanoutP99;1.01
+Q2;knee;{"tables":250,"rate":2800};caddy-prod;local;1;1;valide;;ackP50;0.475
+Q2;knee;{"tables":250,"rate":2800};direct;local;1;1;valide;;fanoutP50;0.237
+Q2;knee;{"tables":250,"rate":2800};direct;local;1;1;valide;;fanoutP99;1.644
+Q2;knee;{"tables":250,"rate":2800};direct;local;1;1;valide;;ackP50;0.212
+Q2;knee;{"tables":250,"rate":3000};caddy-prod;local;1;1;valide;;fanoutP50;0.453
+Q2;knee;{"tables":250,"rate":3000};caddy-prod;local;1;1;valide;;fanoutP99;1.068
+Q2;knee;{"tables":250,"rate":3000};caddy-prod;local;1;1;valide;;ackP50;0.481
+Q2;knee;{"tables":250,"rate":3000};direct;local;1;1;valide;;fanoutP50;0.234
+Q2;knee;{"tables":250,"rate":3000};direct;local;1;1;valide;;fanoutP99;0.742
+Q2;knee;{"tables":250,"rate":3000};direct;local;1;1;valide;;ackP50;0.208
+Q2;memory;{"tables":100,"rate":100};direct;local;1;1;valide;;fanoutP50;0.305
+Q2;memory;{"tables":100,"rate":100};direct;local;1;1;valide;;fanoutP99;1.148
+Q2;memory;{"tables":100,"rate":100};direct;local;1;1;valide;;ackP50;0.275
+Q2;memory;{"tables":100,"rate":100};caddy-prod;local;1;1;valide;;fanoutP50;0.534
+Q2;memory;{"tables":100,"rate":100};caddy-prod;local;1;1;valide;;fanoutP99;1.628
+Q2;memory;{"tables":100,"rate":100};caddy-prod;local;1;1;valide;;ackP50;0.574
+Q2;memory;{"tables":250,"rate":100};caddy-prod;local;1;1;valide;;fanoutP50;0.499
+Q2;memory;{"tables":250,"rate":100};caddy-prod;local;1;1;valide;;fanoutP99;0.862
+Q2;memory;{"tables":250,"rate":100};caddy-prod;local;1;1;valide;;ackP50;0.522
+Q2;memory;{"tables":250,"rate":100};direct;local;1;1;valide;;fanoutP50;0.273
+Q2;memory;{"tables":250,"rate":100};direct;local;1;1;valide;;fanoutP99;0.514
+Q2;memory;{"tables":250,"rate":100};direct;local;1;1;valide;;ackP50;0.248
+Q2;memory;{"tables":500,"rate":100};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;fanoutP50;0.654
+Q2;memory;{"tables":500,"rate":100};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;fanoutP99;1.108
+Q2;memory;{"tables":500,"rate":100};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.022 ms;ackP50;0.65
+Q2;memory;{"tables":500,"rate":100};direct;local;1;1;valide;;fanoutP50;0.405
+Q2;memory;{"tables":500,"rate":100};direct;local;1;1;valide;;fanoutP99;1.532
+Q2;memory;{"tables":500,"rate":100};direct;local;1;1;valide;;ackP50;0.345
+Q2;memory;{"tables":1000,"rate":100};caddy-prod;local;1;1;valide;;fanoutP50;0.538
+Q2;memory;{"tables":1000,"rate":100};caddy-prod;local;1;1;valide;;fanoutP99;0.918
+Q2;memory;{"tables":1000,"rate":100};caddy-prod;local;1;1;valide;;ackP50;0.586
+Q2;memory;{"tables":1000,"rate":100};direct;local;1;1;valide;;fanoutP50;0.341
+Q2;memory;{"tables":1000,"rate":100};direct;local;1;1;valide;;fanoutP99;0.714
+Q2;memory;{"tables":1000,"rate":100};direct;local;1;1;valide;;ackP50;0.319
+Q2;memory;{"tables":1500,"rate":100};direct;local;1;1;valide;;fanoutP50;0.315
+Q2;memory;{"tables":1500,"rate":100};direct;local;1;1;valide;;fanoutP99;0.69
+Q2;memory;{"tables":1500,"rate":100};direct;local;1;1;valide;;ackP50;0.299
+Q2;memory;{"tables":1500,"rate":100};caddy-prod;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;fanoutP50;0.526
+Q2;memory;{"tables":1500,"rate":100};caddy-prod;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;fanoutP99;0.822
+Q2;memory;{"tables":1500,"rate":100};caddy-prod;local;1;1;mesure;générateur saturé (L1) : p99,9 commun non retenu;ackP50;0.57
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;fanoutP50;0.526
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;fanoutP99;1.356
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};caddy-prod;local;1;1;mesure;sonde : boucle d'événements p99 1.076 ms;ackP50;0.562
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};direct;local;1;1;valide;;fanoutP50;0.285
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};direct;local;1;1;valide;;fanoutP99;0.966
+Q2;slow-readers;{"tables":100,"rate":600,"slowShare":0.05};direct;local;1;1;valide;;ackP50;0.252
+Q2;storm;{"connections":2000,"windowS":2};direct;local;1;1;valide;;tlsP50;0
+Q2;storm;{"connections":2000,"windowS":2};direct;local;1;1;valide;;tlsP99;0
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;local;1;1;valide;;tlsP50;0.8671925
+Q2;storm;{"connections":2000,"windowS":2};caddy-prod;local;1;1;valide;;tlsP99;1.0808265499999998
